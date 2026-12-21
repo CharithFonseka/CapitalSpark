@@ -19,7 +19,7 @@ const additionalCapitals = {
 
 export function createMatcher(countries) {
   const entries = countries.flatMap(country => [country.capital, ...country.aliases]
-        .map(answer => ({
+    .map(answer => ({
       code: country.code,
       answer: normalize(answer),
       city: additionalCapitals[country.code]?.includes(answer) ? normalize(answer) : normalize(country.capital)

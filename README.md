@@ -82,7 +82,7 @@ npm test
 npm run build
 ```
 
-For browser recognition evidence and the manual exhibition validation procedure, see [Speech recognition testing](docs/speech-testing.md).
+For browser recognition evidence and procedures, see [Speech recognition testing](docs/speech-testing.md) and the [initial benchmark results](docs/benchmark-summary.md). The full synthetic benchmark accepted 175 of 195 answers (89.74%); live child speech accuracy remains to be measured.
 
 ## Project structure
 

@@ -10,7 +10,8 @@ const base = import.meta.env.BASE_URL;
 const current = () => countries.find(country => country.code === $('country').value);
 
 function controls() {
-  for (const id of ['country', 'random', 'next', 'mic', 'devices', 'duration', 'clear']) $(id).disabled = active;
+  for (const id of ['country', 'random', 'next']) $(id).disabled = active || !grammar;
+  for (const id of ['mic', 'devices', 'duration', 'clear']) $(id).disabled = active;
   $('listen').disabled = !ready || active;
   $('audio').disabled = !ready || active;
   $('run-file').disabled = !ready || active || !$('audio').files.length;
@@ -25,6 +26,15 @@ function displayCountry() {
   $('flag').alt = country.name + ' flag';
   $('aliases').textContent = country.aliases.length ? 'Accepted alternatives: ' + country.aliases.join(', ') : '';
   $('notes').textContent = country.notes ?? '';
+  const report = vocabulary.get(country.code);
+  const missing = report?.answers.filter(answer => answer.missingWords.length) ?? [];
+  const unsupported = report?.answers.every(answer => answer.missingWords.length);
+  $('coverage').textContent = unsupported
+    ? 'Model vocabulary: no complete answer. Automatic recognition is unreliable for this country.'
+    : missing.length
+      ? 'Model vocabulary: some accepted forms unavailable (' + missing.map(answer => answer.answer).join(', ') + ').'
+      : 'Model vocabulary: all accepted forms available.';
+  $('coverage').classList.toggle('needs-review', Boolean(unsupported || missing.length));
 }
 
 async function load() {
@@ -32,7 +42,7 @@ async function load() {
   controls();
   $('retry').hidden = true;
   try {
-    if (!countries.length) {
+    if (!grammar) {
       const response = await fetch(base + 'countries.json');
       if (!response.ok) throw new Error('Cannot load country dataset.');
       countries = (await response.json()).filter(country => country.enabled);
@@ -42,9 +52,11 @@ async function load() {
       const unsupported = new Set([...vocabulary.values()].flatMap(record => record.answers.filter(answer => answer.missingWords.length).map(answer => answer.phrase)));
       grammar = buildGrammar(countries).filter(phrase => !unsupported.has(phrase));
       match = createMatcher(countries);
+      $('country').replaceChildren();
       for (const country of countries) $('country').add(new Option(country.name, country.code));
       $('country').value = 'jp';
       displayCountry();
+      controls();
     }
     const seconds = await engine.load(base + 'models/vosk-model-small-en-us-0.15.tar.gz', status => $('model-status').textContent = status);
     $('model-status').textContent = 'Model ready · ' + seconds.toFixed(1) + ' s · ' + countries.length + ' countries';

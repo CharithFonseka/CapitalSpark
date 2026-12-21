@@ -4,6 +4,10 @@
 
 This milestone tests local Vosk inference with all country and capital data, rather than implementing the full game. The final acceptance target remains at least 90% correct answers from 50 live answers by several children on the exhibition laptop.
 
+## Recorded results
+
+See [initial browser benchmark and model decision](benchmark-summary.md) for measured results and the full CSV.
+
 ## Test types
 
 - Automated matching: all 195 capitals and 103 aliases, normalization, unknown input, incorrect input and multi-country answers.

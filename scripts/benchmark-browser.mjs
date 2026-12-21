@@ -22,7 +22,7 @@ const browser = spawn(chrome, [
   '--headless=new', '--disable-gpu', '--no-first-run', '--no-default-browser-check',
   '--disable-background-networking', '--remote-debugging-port=0', '--user-data-dir=' + profile,
   '--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream',
-  '--use-file-for-fake-audio-capture=' + resolve(fixtures, 'jp.wav') + '%noloop', 'about:blank'
+  '--use-file-for-fake-audio-capture=' + resolve(fixtures, 'jp.wav'), 'about:blank'
 ], { stdio: 'ignore', windowsHide: true });
 let socket;
 let messageId = 0;
@@ -98,10 +98,16 @@ try {
   if (!startup.includes('Model ready')) throw new Error(startup);
   console.log(startup);
 
+  await evaluate("document.querySelector('#country').value='lk'; document.querySelector('#country').dispatchEvent(new Event('change'))");
+  const coverage = await evaluate("document.querySelector('#coverage').textContent");
+  if (!coverage.includes('no complete answer')) throw new Error('Missing Sri Lanka model vocabulary warning');
+  await evaluate("document.querySelector('#country').value='jp'; document.querySelector('#country').dispatchEvent(new Event('change'))");
+
   await evaluate("document.querySelector('#duration').value='4'; document.querySelector('#listen').click()");
   await until(() => evaluate("!document.querySelector('#listen').disabled"), 20000);
   const microphone = await evaluate("({transcript:document.querySelector('#final').textContent, verdict:document.querySelector('#verdict').textContent})");
   console.log('Simulated microphone:', microphone);
+  if (microphone.verdict !== 'Correct') throw new Error('Simulated microphone did not recognize Tokyo');
 
   const results = [];
   for (const country of countries) {
