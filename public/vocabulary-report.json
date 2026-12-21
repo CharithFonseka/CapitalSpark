@@ -1,0 +1,2762 @@
+[
+  {
+    "code": "af",
+    "name": "Afghanistan",
+    "answers": [
+      {
+        "answer": "Kabul",
+        "phrase": "kabul",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "al",
+    "name": "Albania",
+    "answers": [
+      {
+        "answer": "Tirana",
+        "phrase": "tirana",
+        "missingWords": []
+      },
+      {
+        "answer": "Tiranë",
+        "phrase": "tirane",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "dz",
+    "name": "Algeria",
+    "answers": [
+      {
+        "answer": "Algiers",
+        "phrase": "algiers",
+        "missingWords": []
+      },
+      {
+        "answer": "Alger",
+        "phrase": "alger",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ad",
+    "name": "Andorra",
+    "answers": [
+      {
+        "answer": "Andorra la Vella",
+        "phrase": "andorra la vella",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ao",
+    "name": "Angola",
+    "answers": [
+      {
+        "answer": "Luanda",
+        "phrase": "luanda",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ag",
+    "name": "Antigua and Barbuda",
+    "answers": [
+      {
+        "answer": "Saint John's",
+        "phrase": "saint johns",
+        "missingWords": []
+      },
+      {
+        "answer": "St John's",
+        "phrase": "st johns",
+        "missingWords": []
+      },
+      {
+        "answer": "St. John's",
+        "phrase": "st johns",
+        "missingWords": []
+      },
+      {
+        "answer": "Saint Johns",
+        "phrase": "saint johns",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ar",
+    "name": "Argentina",
+    "answers": [
+      {
+        "answer": "Buenos Aires",
+        "phrase": "buenos aires",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "am",
+    "name": "Armenia",
+    "answers": [
+      {
+        "answer": "Yerevan",
+        "phrase": "yerevan",
+        "missingWords": []
+      },
+      {
+        "answer": "Erevan",
+        "phrase": "erevan",
+        "missingWords": [
+          "erevan"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "au",
+    "name": "Australia",
+    "answers": [
+      {
+        "answer": "Canberra",
+        "phrase": "canberra",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "at",
+    "name": "Austria",
+    "answers": [
+      {
+        "answer": "Vienna",
+        "phrase": "vienna",
+        "missingWords": []
+      },
+      {
+        "answer": "Wien",
+        "phrase": "wien",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "az",
+    "name": "Azerbaijan",
+    "answers": [
+      {
+        "answer": "Baku",
+        "phrase": "baku",
+        "missingWords": []
+      },
+      {
+        "answer": "Bakı",
+        "phrase": "bakı",
+        "missingWords": [
+          "bakı"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "bs",
+    "name": "Bahamas",
+    "answers": [
+      {
+        "answer": "Nassau",
+        "phrase": "nassau",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "bh",
+    "name": "Bahrain",
+    "answers": [
+      {
+        "answer": "Manama",
+        "phrase": "manama",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "bd",
+    "name": "Bangladesh",
+    "answers": [
+      {
+        "answer": "Dhaka",
+        "phrase": "dhaka",
+        "missingWords": []
+      },
+      {
+        "answer": "Dacca",
+        "phrase": "dacca",
+        "missingWords": [
+          "dacca"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "bb",
+    "name": "Barbados",
+    "answers": [
+      {
+        "answer": "Bridgetown",
+        "phrase": "bridgetown",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "by",
+    "name": "Belarus",
+    "answers": [
+      {
+        "answer": "Minsk",
+        "phrase": "minsk",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "be",
+    "name": "Belgium",
+    "answers": [
+      {
+        "answer": "Brussels",
+        "phrase": "brussels",
+        "missingWords": []
+      },
+      {
+        "answer": "Bruxelles",
+        "phrase": "bruxelles",
+        "missingWords": []
+      },
+      {
+        "answer": "Brussel",
+        "phrase": "brussel",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "bz",
+    "name": "Belize",
+    "answers": [
+      {
+        "answer": "Belmopan",
+        "phrase": "belmopan",
+        "missingWords": [
+          "belmopan"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "bj",
+    "name": "Benin",
+    "answers": [
+      {
+        "answer": "Porto-Novo",
+        "phrase": "porto novo",
+        "missingWords": []
+      },
+      {
+        "answer": "Porto Novo",
+        "phrase": "porto novo",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "bt",
+    "name": "Bhutan",
+    "answers": [
+      {
+        "answer": "Thimphu",
+        "phrase": "thimphu",
+        "missingWords": []
+      },
+      {
+        "answer": "Thimpu",
+        "phrase": "thimpu",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "bo",
+    "name": "Bolivia",
+    "answers": [
+      {
+        "answer": "Sucre",
+        "phrase": "sucre",
+        "missingWords": []
+      },
+      {
+        "answer": "La Paz",
+        "phrase": "la paz",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ba",
+    "name": "Bosnia and Herzegovina",
+    "answers": [
+      {
+        "answer": "Sarajevo",
+        "phrase": "sarajevo",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "bw",
+    "name": "Botswana",
+    "answers": [
+      {
+        "answer": "Gaborone",
+        "phrase": "gaborone",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "br",
+    "name": "Brazil",
+    "answers": [
+      {
+        "answer": "Brasília",
+        "phrase": "brasilia",
+        "missingWords": []
+      },
+      {
+        "answer": "Brasilia",
+        "phrase": "brasilia",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "bn",
+    "name": "Brunei",
+    "answers": [
+      {
+        "answer": "Bandar Seri Begawan",
+        "phrase": "bandar seri begawan",
+        "missingWords": [
+          "begawan"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "bg",
+    "name": "Bulgaria",
+    "answers": [
+      {
+        "answer": "Sofia",
+        "phrase": "sofia",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "bf",
+    "name": "Burkina Faso",
+    "answers": [
+      {
+        "answer": "Ouagadougou",
+        "phrase": "ouagadougou",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "bi",
+    "name": "Burundi",
+    "answers": [
+      {
+        "answer": "Gitega",
+        "phrase": "gitega",
+        "missingWords": [
+          "gitega"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "cv",
+    "name": "Cabo Verde",
+    "answers": [
+      {
+        "answer": "Praia",
+        "phrase": "praia",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "kh",
+    "name": "Cambodia",
+    "answers": [
+      {
+        "answer": "Phnom Penh",
+        "phrase": "phnom penh",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "cm",
+    "name": "Cameroon",
+    "answers": [
+      {
+        "answer": "Yaoundé",
+        "phrase": "yaounde",
+        "missingWords": []
+      },
+      {
+        "answer": "Yaounde",
+        "phrase": "yaounde",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ca",
+    "name": "Canada",
+    "answers": [
+      {
+        "answer": "Ottawa",
+        "phrase": "ottawa",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "cf",
+    "name": "Central African Republic",
+    "answers": [
+      {
+        "answer": "Bangui",
+        "phrase": "bangui",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "td",
+    "name": "Chad",
+    "answers": [
+      {
+        "answer": "N'Djamena",
+        "phrase": "ndjamena",
+        "missingWords": []
+      },
+      {
+        "answer": "Ndjamena",
+        "phrase": "ndjamena",
+        "missingWords": []
+      },
+      {
+        "answer": "N Djamena",
+        "phrase": "n djamena",
+        "missingWords": [
+          "djamena"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "cl",
+    "name": "Chile",
+    "answers": [
+      {
+        "answer": "Santiago",
+        "phrase": "santiago",
+        "missingWords": []
+      },
+      {
+        "answer": "Santiago de Chile",
+        "phrase": "santiago de chile",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "cn",
+    "name": "China",
+    "answers": [
+      {
+        "answer": "Beijing",
+        "phrase": "beijing",
+        "missingWords": []
+      },
+      {
+        "answer": "Peking",
+        "phrase": "peking",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "co",
+    "name": "Colombia",
+    "answers": [
+      {
+        "answer": "Bogotá",
+        "phrase": "bogota",
+        "missingWords": []
+      },
+      {
+        "answer": "Bogota",
+        "phrase": "bogota",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "km",
+    "name": "Comoros",
+    "answers": [
+      {
+        "answer": "Moroni",
+        "phrase": "moroni",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "cr",
+    "name": "Costa Rica",
+    "answers": [
+      {
+        "answer": "San José",
+        "phrase": "san jose",
+        "missingWords": []
+      },
+      {
+        "answer": "San Jose",
+        "phrase": "san jose",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ci",
+    "name": "Côte d'Ivoire",
+    "answers": [
+      {
+        "answer": "Yamoussoukro",
+        "phrase": "yamoussoukro",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "hr",
+    "name": "Croatia",
+    "answers": [
+      {
+        "answer": "Zagreb",
+        "phrase": "zagreb",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "cu",
+    "name": "Cuba",
+    "answers": [
+      {
+        "answer": "Havana",
+        "phrase": "havana",
+        "missingWords": []
+      },
+      {
+        "answer": "La Habana",
+        "phrase": "la habana",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "cy",
+    "name": "Cyprus",
+    "answers": [
+      {
+        "answer": "Nicosia",
+        "phrase": "nicosia",
+        "missingWords": []
+      },
+      {
+        "answer": "Lefkosia",
+        "phrase": "lefkosia",
+        "missingWords": [
+          "lefkosia"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "cz",
+    "name": "Czechia",
+    "answers": [
+      {
+        "answer": "Prague",
+        "phrase": "prague",
+        "missingWords": []
+      },
+      {
+        "answer": "Praha",
+        "phrase": "praha",
+        "missingWords": [
+          "praha"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "cd",
+    "name": "Democratic Republic of the Congo",
+    "answers": [
+      {
+        "answer": "Kinshasa",
+        "phrase": "kinshasa",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "dk",
+    "name": "Denmark",
+    "answers": [
+      {
+        "answer": "Copenhagen",
+        "phrase": "copenhagen",
+        "missingWords": []
+      },
+      {
+        "answer": "København",
+        "phrase": "københavn",
+        "missingWords": [
+          "københavn"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "dj",
+    "name": "Djibouti",
+    "answers": [
+      {
+        "answer": "Djibouti",
+        "phrase": "djibouti",
+        "missingWords": []
+      },
+      {
+        "answer": "Djibouti City",
+        "phrase": "djibouti city",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "dm",
+    "name": "Dominica",
+    "answers": [
+      {
+        "answer": "Roseau",
+        "phrase": "roseau",
+        "missingWords": [
+          "roseau"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "do",
+    "name": "Dominican Republic",
+    "answers": [
+      {
+        "answer": "Santo Domingo",
+        "phrase": "santo domingo",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ec",
+    "name": "Ecuador",
+    "answers": [
+      {
+        "answer": "Quito",
+        "phrase": "quito",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "eg",
+    "name": "Egypt",
+    "answers": [
+      {
+        "answer": "Cairo",
+        "phrase": "cairo",
+        "missingWords": []
+      },
+      {
+        "answer": "Al Qahira",
+        "phrase": "al qahira",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sv",
+    "name": "El Salvador",
+    "answers": [
+      {
+        "answer": "San Salvador",
+        "phrase": "san salvador",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "gq",
+    "name": "Equatorial Guinea",
+    "answers": [
+      {
+        "answer": "Ciudad de la Paz",
+        "phrase": "ciudad de la paz",
+        "missingWords": []
+      },
+      {
+        "answer": "Ciudad de Paz",
+        "phrase": "ciudad de paz",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "er",
+    "name": "Eritrea",
+    "answers": [
+      {
+        "answer": "Asmara",
+        "phrase": "asmara",
+        "missingWords": []
+      },
+      {
+        "answer": "Asmera",
+        "phrase": "asmera",
+        "missingWords": [
+          "asmera"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "ee",
+    "name": "Estonia",
+    "answers": [
+      {
+        "answer": "Tallinn",
+        "phrase": "tallinn",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sz",
+    "name": "Eswatini",
+    "answers": [
+      {
+        "answer": "Mbabane",
+        "phrase": "mbabane",
+        "missingWords": []
+      },
+      {
+        "answer": "Lobamba",
+        "phrase": "lobamba",
+        "missingWords": [
+          "lobamba"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "et",
+    "name": "Ethiopia",
+    "answers": [
+      {
+        "answer": "Addis Ababa",
+        "phrase": "addis ababa",
+        "missingWords": []
+      },
+      {
+        "answer": "Addis Abeba",
+        "phrase": "addis abeba",
+        "missingWords": [
+          "abeba"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "fj",
+    "name": "Fiji",
+    "answers": [
+      {
+        "answer": "Suva",
+        "phrase": "suva",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "fi",
+    "name": "Finland",
+    "answers": [
+      {
+        "answer": "Helsinki",
+        "phrase": "helsinki",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "fr",
+    "name": "France",
+    "answers": [
+      {
+        "answer": "Paris",
+        "phrase": "paris",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ga",
+    "name": "Gabon",
+    "answers": [
+      {
+        "answer": "Libreville",
+        "phrase": "libreville",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "gm",
+    "name": "Gambia",
+    "answers": [
+      {
+        "answer": "Banjul",
+        "phrase": "banjul",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ge",
+    "name": "Georgia",
+    "answers": [
+      {
+        "answer": "Tbilisi",
+        "phrase": "tbilisi",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "de",
+    "name": "Germany",
+    "answers": [
+      {
+        "answer": "Berlin",
+        "phrase": "berlin",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "gh",
+    "name": "Ghana",
+    "answers": [
+      {
+        "answer": "Accra",
+        "phrase": "accra",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "gr",
+    "name": "Greece",
+    "answers": [
+      {
+        "answer": "Athens",
+        "phrase": "athens",
+        "missingWords": []
+      },
+      {
+        "answer": "Athina",
+        "phrase": "athina",
+        "missingWords": [
+          "athina"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "gd",
+    "name": "Grenada",
+    "answers": [
+      {
+        "answer": "Saint George's",
+        "phrase": "saint georges",
+        "missingWords": []
+      },
+      {
+        "answer": "St George's",
+        "phrase": "st georges",
+        "missingWords": []
+      },
+      {
+        "answer": "St. George's",
+        "phrase": "st georges",
+        "missingWords": []
+      },
+      {
+        "answer": "Saint Georges",
+        "phrase": "saint georges",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "gt",
+    "name": "Guatemala",
+    "answers": [
+      {
+        "answer": "Guatemala City",
+        "phrase": "guatemala city",
+        "missingWords": []
+      },
+      {
+        "answer": "Ciudad de Guatemala",
+        "phrase": "ciudad de guatemala",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "gn",
+    "name": "Guinea",
+    "answers": [
+      {
+        "answer": "Conakry",
+        "phrase": "conakry",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "gw",
+    "name": "Guinea-Bissau",
+    "answers": [
+      {
+        "answer": "Bissau",
+        "phrase": "bissau",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "gy",
+    "name": "Guyana",
+    "answers": [
+      {
+        "answer": "Georgetown",
+        "phrase": "georgetown",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ht",
+    "name": "Haiti",
+    "answers": [
+      {
+        "answer": "Port-au-Prince",
+        "phrase": "port au prince",
+        "missingWords": []
+      },
+      {
+        "answer": "Port au Prince",
+        "phrase": "port au prince",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "hn",
+    "name": "Honduras",
+    "answers": [
+      {
+        "answer": "Tegucigalpa",
+        "phrase": "tegucigalpa",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "hu",
+    "name": "Hungary",
+    "answers": [
+      {
+        "answer": "Budapest",
+        "phrase": "budapest",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "is",
+    "name": "Iceland",
+    "answers": [
+      {
+        "answer": "Reykjavík",
+        "phrase": "reykjavik",
+        "missingWords": []
+      },
+      {
+        "answer": "Reykjavik",
+        "phrase": "reykjavik",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "in",
+    "name": "India",
+    "answers": [
+      {
+        "answer": "New Delhi",
+        "phrase": "new delhi",
+        "missingWords": []
+      },
+      {
+        "answer": "Delhi",
+        "phrase": "delhi",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "id",
+    "name": "Indonesia",
+    "answers": [
+      {
+        "answer": "Jakarta",
+        "phrase": "jakarta",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ir",
+    "name": "Iran",
+    "answers": [
+      {
+        "answer": "Tehran",
+        "phrase": "tehran",
+        "missingWords": []
+      },
+      {
+        "answer": "Teheran",
+        "phrase": "teheran",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "iq",
+    "name": "Iraq",
+    "answers": [
+      {
+        "answer": "Baghdad",
+        "phrase": "baghdad",
+        "missingWords": []
+      },
+      {
+        "answer": "Bagdad",
+        "phrase": "bagdad",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ie",
+    "name": "Ireland",
+    "answers": [
+      {
+        "answer": "Dublin",
+        "phrase": "dublin",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "il",
+    "name": "Israel",
+    "answers": [
+      {
+        "answer": "Jerusalem",
+        "phrase": "jerusalem",
+        "missingWords": []
+      },
+      {
+        "answer": "West Jerusalem",
+        "phrase": "west jerusalem",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "it",
+    "name": "Italy",
+    "answers": [
+      {
+        "answer": "Rome",
+        "phrase": "rome",
+        "missingWords": []
+      },
+      {
+        "answer": "Roma",
+        "phrase": "roma",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "jm",
+    "name": "Jamaica",
+    "answers": [
+      {
+        "answer": "Kingston",
+        "phrase": "kingston",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "jp",
+    "name": "Japan",
+    "answers": [
+      {
+        "answer": "Tokyo",
+        "phrase": "tokyo",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "jo",
+    "name": "Jordan",
+    "answers": [
+      {
+        "answer": "Amman",
+        "phrase": "amman",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "kz",
+    "name": "Kazakhstan",
+    "answers": [
+      {
+        "answer": "Astana",
+        "phrase": "astana",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ke",
+    "name": "Kenya",
+    "answers": [
+      {
+        "answer": "Nairobi",
+        "phrase": "nairobi",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ki",
+    "name": "Kiribati",
+    "answers": [
+      {
+        "answer": "South Tarawa",
+        "phrase": "south tarawa",
+        "missingWords": []
+      },
+      {
+        "answer": "Tarawa",
+        "phrase": "tarawa",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "kw",
+    "name": "Kuwait",
+    "answers": [
+      {
+        "answer": "Kuwait City",
+        "phrase": "kuwait city",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "kg",
+    "name": "Kyrgyzstan",
+    "answers": [
+      {
+        "answer": "Bishkek",
+        "phrase": "bishkek",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "la",
+    "name": "Laos",
+    "answers": [
+      {
+        "answer": "Vientiane",
+        "phrase": "vientiane",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "lv",
+    "name": "Latvia",
+    "answers": [
+      {
+        "answer": "Riga",
+        "phrase": "riga",
+        "missingWords": []
+      },
+      {
+        "answer": "Rīga",
+        "phrase": "riga",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "lb",
+    "name": "Lebanon",
+    "answers": [
+      {
+        "answer": "Beirut",
+        "phrase": "beirut",
+        "missingWords": []
+      },
+      {
+        "answer": "Beyrouth",
+        "phrase": "beyrouth",
+        "missingWords": [
+          "beyrouth"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "ls",
+    "name": "Lesotho",
+    "answers": [
+      {
+        "answer": "Maseru",
+        "phrase": "maseru",
+        "missingWords": [
+          "maseru"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "lr",
+    "name": "Liberia",
+    "answers": [
+      {
+        "answer": "Monrovia",
+        "phrase": "monrovia",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ly",
+    "name": "Libya",
+    "answers": [
+      {
+        "answer": "Tripoli",
+        "phrase": "tripoli",
+        "missingWords": []
+      },
+      {
+        "answer": "Tarabulus",
+        "phrase": "tarabulus",
+        "missingWords": [
+          "tarabulus"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "li",
+    "name": "Liechtenstein",
+    "answers": [
+      {
+        "answer": "Vaduz",
+        "phrase": "vaduz",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "lt",
+    "name": "Lithuania",
+    "answers": [
+      {
+        "answer": "Vilnius",
+        "phrase": "vilnius",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "lu",
+    "name": "Luxembourg",
+    "answers": [
+      {
+        "answer": "Luxembourg City",
+        "phrase": "luxembourg city",
+        "missingWords": []
+      },
+      {
+        "answer": "Luxembourg",
+        "phrase": "luxembourg",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mg",
+    "name": "Madagascar",
+    "answers": [
+      {
+        "answer": "Antananarivo",
+        "phrase": "antananarivo",
+        "missingWords": []
+      },
+      {
+        "answer": "Tananarive",
+        "phrase": "tananarive",
+        "missingWords": [
+          "tananarive"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "mw",
+    "name": "Malawi",
+    "answers": [
+      {
+        "answer": "Lilongwe",
+        "phrase": "lilongwe",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "my",
+    "name": "Malaysia",
+    "answers": [
+      {
+        "answer": "Kuala Lumpur",
+        "phrase": "kuala lumpur",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mv",
+    "name": "Maldives",
+    "answers": [
+      {
+        "answer": "Malé",
+        "phrase": "male",
+        "missingWords": []
+      },
+      {
+        "answer": "Male",
+        "phrase": "male",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ml",
+    "name": "Mali",
+    "answers": [
+      {
+        "answer": "Bamako",
+        "phrase": "bamako",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mt",
+    "name": "Malta",
+    "answers": [
+      {
+        "answer": "Valletta",
+        "phrase": "valletta",
+        "missingWords": []
+      },
+      {
+        "answer": "La Valletta",
+        "phrase": "la valletta",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mh",
+    "name": "Marshall Islands",
+    "answers": [
+      {
+        "answer": "Majuro",
+        "phrase": "majuro",
+        "missingWords": [
+          "majuro"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "mr",
+    "name": "Mauritania",
+    "answers": [
+      {
+        "answer": "Nouakchott",
+        "phrase": "nouakchott",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mu",
+    "name": "Mauritius",
+    "answers": [
+      {
+        "answer": "Port Louis",
+        "phrase": "port louis",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mx",
+    "name": "Mexico",
+    "answers": [
+      {
+        "answer": "Mexico City",
+        "phrase": "mexico city",
+        "missingWords": []
+      },
+      {
+        "answer": "Ciudad de México",
+        "phrase": "ciudad de mexico",
+        "missingWords": []
+      },
+      {
+        "answer": "Ciudad de Mexico",
+        "phrase": "ciudad de mexico",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "fm",
+    "name": "Micronesia",
+    "answers": [
+      {
+        "answer": "Palikir",
+        "phrase": "palikir",
+        "missingWords": [
+          "palikir"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "md",
+    "name": "Moldova",
+    "answers": [
+      {
+        "answer": "Chișinău",
+        "phrase": "chisinau",
+        "missingWords": []
+      },
+      {
+        "answer": "Chisinau",
+        "phrase": "chisinau",
+        "missingWords": []
+      },
+      {
+        "answer": "Kishinev",
+        "phrase": "kishinev",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mc",
+    "name": "Monaco",
+    "answers": [
+      {
+        "answer": "Monaco",
+        "phrase": "monaco",
+        "missingWords": []
+      },
+      {
+        "answer": "Monaco City",
+        "phrase": "monaco city",
+        "missingWords": []
+      },
+      {
+        "answer": "Monaco-Ville",
+        "phrase": "monaco ville",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mn",
+    "name": "Mongolia",
+    "answers": [
+      {
+        "answer": "Ulaanbaatar",
+        "phrase": "ulaanbaatar",
+        "missingWords": []
+      },
+      {
+        "answer": "Ulan Bator",
+        "phrase": "ulan bator",
+        "missingWords": []
+      },
+      {
+        "answer": "Ulanbaatar",
+        "phrase": "ulanbaatar",
+        "missingWords": [
+          "ulanbaatar"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "me",
+    "name": "Montenegro",
+    "answers": [
+      {
+        "answer": "Podgorica",
+        "phrase": "podgorica",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ma",
+    "name": "Morocco",
+    "answers": [
+      {
+        "answer": "Rabat",
+        "phrase": "rabat",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mz",
+    "name": "Mozambique",
+    "answers": [
+      {
+        "answer": "Maputo",
+        "phrase": "maputo",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mm",
+    "name": "Myanmar",
+    "answers": [
+      {
+        "answer": "Naypyidaw",
+        "phrase": "naypyidaw",
+        "missingWords": []
+      },
+      {
+        "answer": "Nay Pyi Taw",
+        "phrase": "nay pyi taw",
+        "missingWords": []
+      },
+      {
+        "answer": "Nay Pyi Daw",
+        "phrase": "nay pyi daw",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "na",
+    "name": "Namibia",
+    "answers": [
+      {
+        "answer": "Windhoek",
+        "phrase": "windhoek",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "nr",
+    "name": "Nauru",
+    "answers": [
+      {
+        "answer": "Yaren",
+        "phrase": "yaren",
+        "missingWords": [
+          "yaren"
+        ]
+      },
+      {
+        "answer": "Yaren District",
+        "phrase": "yaren district",
+        "missingWords": [
+          "yaren"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "np",
+    "name": "Nepal",
+    "answers": [
+      {
+        "answer": "Kathmandu",
+        "phrase": "kathmandu",
+        "missingWords": []
+      },
+      {
+        "answer": "Katmandu",
+        "phrase": "katmandu",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "nl",
+    "name": "Netherlands",
+    "answers": [
+      {
+        "answer": "Amsterdam",
+        "phrase": "amsterdam",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "nz",
+    "name": "New Zealand",
+    "answers": [
+      {
+        "answer": "Wellington",
+        "phrase": "wellington",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ni",
+    "name": "Nicaragua",
+    "answers": [
+      {
+        "answer": "Managua",
+        "phrase": "managua",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ne",
+    "name": "Niger",
+    "answers": [
+      {
+        "answer": "Niamey",
+        "phrase": "niamey",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ng",
+    "name": "Nigeria",
+    "answers": [
+      {
+        "answer": "Abuja",
+        "phrase": "abuja",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "kp",
+    "name": "North Korea",
+    "answers": [
+      {
+        "answer": "Pyongyang",
+        "phrase": "pyongyang",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "mk",
+    "name": "North Macedonia",
+    "answers": [
+      {
+        "answer": "Skopje",
+        "phrase": "skopje",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "no",
+    "name": "Norway",
+    "answers": [
+      {
+        "answer": "Oslo",
+        "phrase": "oslo",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "om",
+    "name": "Oman",
+    "answers": [
+      {
+        "answer": "Muscat",
+        "phrase": "muscat",
+        "missingWords": []
+      },
+      {
+        "answer": "Masqat",
+        "phrase": "masqat",
+        "missingWords": [
+          "masqat"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "pk",
+    "name": "Pakistan",
+    "answers": [
+      {
+        "answer": "Islamabad",
+        "phrase": "islamabad",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "pw",
+    "name": "Palau",
+    "answers": [
+      {
+        "answer": "Ngerulmud",
+        "phrase": "ngerulmud",
+        "missingWords": [
+          "ngerulmud"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "ps",
+    "name": "Palestine",
+    "answers": [
+      {
+        "answer": "East Jerusalem",
+        "phrase": "east jerusalem",
+        "missingWords": []
+      },
+      {
+        "answer": "Al Quds",
+        "phrase": "al quds",
+        "missingWords": []
+      },
+      {
+        "answer": "Al-Quds al-Sharif",
+        "phrase": "al quds al sharif",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "pa",
+    "name": "Panama",
+    "answers": [
+      {
+        "answer": "Panama City",
+        "phrase": "panama city",
+        "missingWords": []
+      },
+      {
+        "answer": "Ciudad de Panamá",
+        "phrase": "ciudad de panama",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "pg",
+    "name": "Papua New Guinea",
+    "answers": [
+      {
+        "answer": "Port Moresby",
+        "phrase": "port moresby",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "py",
+    "name": "Paraguay",
+    "answers": [
+      {
+        "answer": "Asunción",
+        "phrase": "asuncion",
+        "missingWords": []
+      },
+      {
+        "answer": "Asuncion",
+        "phrase": "asuncion",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "pe",
+    "name": "Peru",
+    "answers": [
+      {
+        "answer": "Lima",
+        "phrase": "lima",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ph",
+    "name": "Philippines",
+    "answers": [
+      {
+        "answer": "Manila",
+        "phrase": "manila",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "pl",
+    "name": "Poland",
+    "answers": [
+      {
+        "answer": "Warsaw",
+        "phrase": "warsaw",
+        "missingWords": []
+      },
+      {
+        "answer": "Warszawa",
+        "phrase": "warszawa",
+        "missingWords": [
+          "warszawa"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "pt",
+    "name": "Portugal",
+    "answers": [
+      {
+        "answer": "Lisbon",
+        "phrase": "lisbon",
+        "missingWords": []
+      },
+      {
+        "answer": "Lisboa",
+        "phrase": "lisboa",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "qa",
+    "name": "Qatar",
+    "answers": [
+      {
+        "answer": "Doha",
+        "phrase": "doha",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "cg",
+    "name": "Republic of the Congo",
+    "answers": [
+      {
+        "answer": "Brazzaville",
+        "phrase": "brazzaville",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ro",
+    "name": "Romania",
+    "answers": [
+      {
+        "answer": "Bucharest",
+        "phrase": "bucharest",
+        "missingWords": []
+      },
+      {
+        "answer": "București",
+        "phrase": "bucuresti",
+        "missingWords": [
+          "bucuresti"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "ru",
+    "name": "Russia",
+    "answers": [
+      {
+        "answer": "Moscow",
+        "phrase": "moscow",
+        "missingWords": []
+      },
+      {
+        "answer": "Moskva",
+        "phrase": "moskva",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "rw",
+    "name": "Rwanda",
+    "answers": [
+      {
+        "answer": "Kigali",
+        "phrase": "kigali",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "kn",
+    "name": "Saint Kitts and Nevis",
+    "answers": [
+      {
+        "answer": "Basseterre",
+        "phrase": "basseterre",
+        "missingWords": [
+          "basseterre"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "lc",
+    "name": "Saint Lucia",
+    "answers": [
+      {
+        "answer": "Castries",
+        "phrase": "castries",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "vc",
+    "name": "Saint Vincent and the Grenadines",
+    "answers": [
+      {
+        "answer": "Kingstown",
+        "phrase": "kingstown",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ws",
+    "name": "Samoa",
+    "answers": [
+      {
+        "answer": "Apia",
+        "phrase": "apia",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sm",
+    "name": "San Marino",
+    "answers": [
+      {
+        "answer": "San Marino",
+        "phrase": "san marino",
+        "missingWords": []
+      },
+      {
+        "answer": "City of San Marino",
+        "phrase": "city of san marino",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "st",
+    "name": "São Tomé and Príncipe",
+    "answers": [
+      {
+        "answer": "São Tomé",
+        "phrase": "sao tome",
+        "missingWords": []
+      },
+      {
+        "answer": "Sao Tome",
+        "phrase": "sao tome",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sa",
+    "name": "Saudi Arabia",
+    "answers": [
+      {
+        "answer": "Riyadh",
+        "phrase": "riyadh",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sn",
+    "name": "Senegal",
+    "answers": [
+      {
+        "answer": "Dakar",
+        "phrase": "dakar",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "rs",
+    "name": "Serbia",
+    "answers": [
+      {
+        "answer": "Belgrade",
+        "phrase": "belgrade",
+        "missingWords": []
+      },
+      {
+        "answer": "Beograd",
+        "phrase": "beograd",
+        "missingWords": [
+          "beograd"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "sc",
+    "name": "Seychelles",
+    "answers": [
+      {
+        "answer": "Victoria",
+        "phrase": "victoria",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sl",
+    "name": "Sierra Leone",
+    "answers": [
+      {
+        "answer": "Freetown",
+        "phrase": "freetown",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sg",
+    "name": "Singapore",
+    "answers": [
+      {
+        "answer": "Singapore",
+        "phrase": "singapore",
+        "missingWords": []
+      },
+      {
+        "answer": "Singapore City",
+        "phrase": "singapore city",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sk",
+    "name": "Slovakia",
+    "answers": [
+      {
+        "answer": "Bratislava",
+        "phrase": "bratislava",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "si",
+    "name": "Slovenia",
+    "answers": [
+      {
+        "answer": "Ljubljana",
+        "phrase": "ljubljana",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sb",
+    "name": "Solomon Islands",
+    "answers": [
+      {
+        "answer": "Honiara",
+        "phrase": "honiara",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "so",
+    "name": "Somalia",
+    "answers": [
+      {
+        "answer": "Mogadishu",
+        "phrase": "mogadishu",
+        "missingWords": []
+      },
+      {
+        "answer": "Muqdisho",
+        "phrase": "muqdisho",
+        "missingWords": [
+          "muqdisho"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "za",
+    "name": "South Africa",
+    "answers": [
+      {
+        "answer": "Pretoria",
+        "phrase": "pretoria",
+        "missingWords": []
+      },
+      {
+        "answer": "Cape Town",
+        "phrase": "cape town",
+        "missingWords": []
+      },
+      {
+        "answer": "Bloemfontein",
+        "phrase": "bloemfontein",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "kr",
+    "name": "South Korea",
+    "answers": [
+      {
+        "answer": "Seoul",
+        "phrase": "seoul",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ss",
+    "name": "South Sudan",
+    "answers": [
+      {
+        "answer": "Juba",
+        "phrase": "juba",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "es",
+    "name": "Spain",
+    "answers": [
+      {
+        "answer": "Madrid",
+        "phrase": "madrid",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "lk",
+    "name": "Sri Lanka",
+    "answers": [
+      {
+        "answer": "Sri Jayawardenepura Kotte",
+        "phrase": "sri jayawardenepura kotte",
+        "missingWords": [
+          "jayawardenepura",
+          "kotte"
+        ]
+      },
+      {
+        "answer": "Kotte",
+        "phrase": "kotte",
+        "missingWords": [
+          "kotte"
+        ]
+      },
+      {
+        "answer": "Sri Jayewardenepura Kotte",
+        "phrase": "sri jayewardenepura kotte",
+        "missingWords": [
+          "jayewardenepura",
+          "kotte"
+        ]
+      },
+      {
+        "answer": "Sri Jayawardhanapura Kotte",
+        "phrase": "sri jayawardhanapura kotte",
+        "missingWords": [
+          "jayawardhanapura",
+          "kotte"
+        ]
+      },
+      {
+        "answer": "Sri Jayawardenapura Kotte",
+        "phrase": "sri jayawardenapura kotte",
+        "missingWords": [
+          "jayawardenapura",
+          "kotte"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "sd",
+    "name": "Sudan",
+    "answers": [
+      {
+        "answer": "Khartoum",
+        "phrase": "khartoum",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sr",
+    "name": "Suriname",
+    "answers": [
+      {
+        "answer": "Paramaribo",
+        "phrase": "paramaribo",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "se",
+    "name": "Sweden",
+    "answers": [
+      {
+        "answer": "Stockholm",
+        "phrase": "stockholm",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ch",
+    "name": "Switzerland",
+    "answers": [
+      {
+        "answer": "Bern",
+        "phrase": "bern",
+        "missingWords": []
+      },
+      {
+        "answer": "Berne",
+        "phrase": "berne",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "sy",
+    "name": "Syria",
+    "answers": [
+      {
+        "answer": "Damascus",
+        "phrase": "damascus",
+        "missingWords": []
+      },
+      {
+        "answer": "Dimashq",
+        "phrase": "dimashq",
+        "missingWords": [
+          "dimashq"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "tj",
+    "name": "Tajikistan",
+    "answers": [
+      {
+        "answer": "Dushanbe",
+        "phrase": "dushanbe",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "tz",
+    "name": "Tanzania",
+    "answers": [
+      {
+        "answer": "Dodoma",
+        "phrase": "dodoma",
+        "missingWords": [
+          "dodoma"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "th",
+    "name": "Thailand",
+    "answers": [
+      {
+        "answer": "Bangkok",
+        "phrase": "bangkok",
+        "missingWords": []
+      },
+      {
+        "answer": "Krung Thep",
+        "phrase": "krung thep",
+        "missingWords": [
+          "krung",
+          "thep"
+        ]
+      },
+      {
+        "answer": "Krung Thep Maha Nakhon",
+        "phrase": "krung thep maha nakhon",
+        "missingWords": [
+          "krung",
+          "thep"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "tl",
+    "name": "Timor-Leste",
+    "answers": [
+      {
+        "answer": "Dili",
+        "phrase": "dili",
+        "missingWords": []
+      },
+      {
+        "answer": "Díli",
+        "phrase": "dili",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "tg",
+    "name": "Togo",
+    "answers": [
+      {
+        "answer": "Lomé",
+        "phrase": "lome",
+        "missingWords": []
+      },
+      {
+        "answer": "Lome",
+        "phrase": "lome",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "to",
+    "name": "Tonga",
+    "answers": [
+      {
+        "answer": "Nukuʻalofa",
+        "phrase": "nukualofa",
+        "missingWords": [
+          "nukualofa"
+        ]
+      },
+      {
+        "answer": "Nuku'alofa",
+        "phrase": "nukualofa",
+        "missingWords": [
+          "nukualofa"
+        ]
+      },
+      {
+        "answer": "Nukualofa",
+        "phrase": "nukualofa",
+        "missingWords": [
+          "nukualofa"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "tt",
+    "name": "Trinidad and Tobago",
+    "answers": [
+      {
+        "answer": "Port of Spain",
+        "phrase": "port of spain",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "tn",
+    "name": "Tunisia",
+    "answers": [
+      {
+        "answer": "Tunis",
+        "phrase": "tunis",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "tr",
+    "name": "Türkiye",
+    "answers": [
+      {
+        "answer": "Ankara",
+        "phrase": "ankara",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "tm",
+    "name": "Turkmenistan",
+    "answers": [
+      {
+        "answer": "Ashgabat",
+        "phrase": "ashgabat",
+        "missingWords": []
+      },
+      {
+        "answer": "Ashkhabad",
+        "phrase": "ashkhabad",
+        "missingWords": [
+          "ashkhabad"
+        ]
+      },
+      {
+        "answer": "Aşgabat",
+        "phrase": "asgabat",
+        "missingWords": [
+          "asgabat"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "tv",
+    "name": "Tuvalu",
+    "answers": [
+      {
+        "answer": "Funafuti",
+        "phrase": "funafuti",
+        "missingWords": [
+          "funafuti"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "ug",
+    "name": "Uganda",
+    "answers": [
+      {
+        "answer": "Kampala",
+        "phrase": "kampala",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ua",
+    "name": "Ukraine",
+    "answers": [
+      {
+        "answer": "Kyiv",
+        "phrase": "kyiv",
+        "missingWords": []
+      },
+      {
+        "answer": "Kiev",
+        "phrase": "kiev",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ae",
+    "name": "United Arab Emirates",
+    "answers": [
+      {
+        "answer": "Abu Dhabi",
+        "phrase": "abu dhabi",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "gb",
+    "name": "United Kingdom",
+    "answers": [
+      {
+        "answer": "London",
+        "phrase": "london",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "us",
+    "name": "United States",
+    "answers": [
+      {
+        "answer": "Washington D.C.",
+        "phrase": "washington d c",
+        "missingWords": []
+      },
+      {
+        "answer": "Washington",
+        "phrase": "washington",
+        "missingWords": []
+      },
+      {
+        "answer": "Washington DC",
+        "phrase": "washington dc",
+        "missingWords": []
+      },
+      {
+        "answer": "Washington D C",
+        "phrase": "washington d c",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "uy",
+    "name": "Uruguay",
+    "answers": [
+      {
+        "answer": "Montevideo",
+        "phrase": "montevideo",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "uz",
+    "name": "Uzbekistan",
+    "answers": [
+      {
+        "answer": "Tashkent",
+        "phrase": "tashkent",
+        "missingWords": []
+      },
+      {
+        "answer": "Toshkent",
+        "phrase": "toshkent",
+        "missingWords": [
+          "toshkent"
+        ]
+      }
+    ]
+  },
+  {
+    "code": "vu",
+    "name": "Vanuatu",
+    "answers": [
+      {
+        "answer": "Port Vila",
+        "phrase": "port vila",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "va",
+    "name": "Vatican City",
+    "answers": [
+      {
+        "answer": "Vatican City",
+        "phrase": "vatican city",
+        "missingWords": []
+      },
+      {
+        "answer": "Vatican",
+        "phrase": "vatican",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ve",
+    "name": "Venezuela",
+    "answers": [
+      {
+        "answer": "Caracas",
+        "phrase": "caracas",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "vn",
+    "name": "Vietnam",
+    "answers": [
+      {
+        "answer": "Hanoi",
+        "phrase": "hanoi",
+        "missingWords": []
+      },
+      {
+        "answer": "Ha Noi",
+        "phrase": "ha noi",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "ye",
+    "name": "Yemen",
+    "answers": [
+      {
+        "answer": "Sana'a",
+        "phrase": "sanaa",
+        "missingWords": []
+      },
+      {
+        "answer": "Sanaa",
+        "phrase": "sanaa",
+        "missingWords": []
+      },
+      {
+        "answer": "Sana’a",
+        "phrase": "sanaa",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "zm",
+    "name": "Zambia",
+    "answers": [
+      {
+        "answer": "Lusaka",
+        "phrase": "lusaka",
+        "missingWords": []
+      }
+    ]
+  },
+  {
+    "code": "zw",
+    "name": "Zimbabwe",
+    "answers": [
+      {
+        "answer": "Harare",
+        "phrase": "harare",
+        "missingWords": []
+      }
+    ]
+  }
+]

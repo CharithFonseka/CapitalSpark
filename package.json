@@ -1,0 +1,26 @@
+{
+  "name": "capitalspark",
+  "version": "1.0.0",
+  "description": "Offline Vosk speech recognition prototype for CapitalSpark",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "benchmark": "node scripts/benchmark-browser.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CharithFonseka/CapitalSpark.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/CharithFonseka/CapitalSpark/issues"
+  },
+  "homepage": "https://github.com/CharithFonseka/CapitalSpark#readme",
+  "dependencies": {
+    "vite": "8.4.5",
+    "vosk-browser": "0.0.8"
+  },
+  "private": true
+}

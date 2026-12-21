@@ -1,0 +1,29 @@
+import fs from 'node:fs';
+import { normalize } from '../src/answers.js';
+
+const graphPath = process.argv[2];
+if (!graphPath) throw new Error('Usage: node scripts/audit-vocabulary.mjs path/to/graph/Gr.fst');
+const graph = fs.readFileSync(graphPath);
+const countries = JSON.parse(fs.readFileSync(new URL('../public/countries.json', import.meta.url), 'utf8'));
+
+// The compiled OpenFst graph contains length-prefixed UTF-8 symbol table entries.
+function containsWord(word) {
+  const bytes = Buffer.from(word, 'utf8');
+  const length = Buffer.alloc(4);
+  length.writeInt32LE(bytes.length);
+  return graph.includes(Buffer.concat([length, bytes]));
+}
+
+const report = countries.map(country => ({
+  code: country.code,
+  name: country.name,
+  answers: [country.capital, ...country.aliases].map(answer => ({
+    answer,
+    phrase: normalize(answer),
+    missingWords: normalize(answer).split(' ').filter(word => !containsWord(word)),
+  })),
+}));
+fs.writeFileSync(new URL('../public/vocabulary-report.json', import.meta.url), JSON.stringify(report, null, 2) + '\n');
+const unsupported = report.filter(country => country.answers.every(answer => answer.missingWords.length));
+console.log(report.length + ' countries checked; ' + unsupported.length + ' have no complete answer in the graph vocabulary.');
+console.log(unsupported.map(country => country.name + ': ' + country.answers[0].missingWords.join(', ')).join('\n'));

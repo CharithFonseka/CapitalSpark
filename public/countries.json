@@ -1,0 +1,1763 @@
+[
+  {
+    "code": "af",
+    "name": "Afghanistan",
+    "capital": "Kabul",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/af.svg"
+  },
+  {
+    "code": "al",
+    "name": "Albania",
+    "capital": "Tirana",
+    "aliases": [
+      "Tiranë"
+    ],
+    "enabled": true,
+    "flag": "flags/al.svg"
+  },
+  {
+    "code": "dz",
+    "name": "Algeria",
+    "capital": "Algiers",
+    "aliases": [
+      "Alger"
+    ],
+    "enabled": true,
+    "flag": "flags/dz.svg"
+  },
+  {
+    "code": "ad",
+    "name": "Andorra",
+    "capital": "Andorra la Vella",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ad.svg"
+  },
+  {
+    "code": "ao",
+    "name": "Angola",
+    "capital": "Luanda",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ao.svg"
+  },
+  {
+    "code": "ag",
+    "name": "Antigua and Barbuda",
+    "capital": "Saint John's",
+    "aliases": [
+      "St John's",
+      "St. John's",
+      "Saint Johns"
+    ],
+    "enabled": true,
+    "flag": "flags/ag.svg"
+  },
+  {
+    "code": "ar",
+    "name": "Argentina",
+    "capital": "Buenos Aires",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ar.svg"
+  },
+  {
+    "code": "am",
+    "name": "Armenia",
+    "capital": "Yerevan",
+    "aliases": [
+      "Erevan"
+    ],
+    "enabled": true,
+    "flag": "flags/am.svg"
+  },
+  {
+    "code": "au",
+    "name": "Australia",
+    "capital": "Canberra",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/au.svg"
+  },
+  {
+    "code": "at",
+    "name": "Austria",
+    "capital": "Vienna",
+    "aliases": [
+      "Wien"
+    ],
+    "enabled": true,
+    "flag": "flags/at.svg"
+  },
+  {
+    "code": "az",
+    "name": "Azerbaijan",
+    "capital": "Baku",
+    "aliases": [
+      "Bakı"
+    ],
+    "enabled": true,
+    "flag": "flags/az.svg"
+  },
+  {
+    "code": "bs",
+    "name": "Bahamas",
+    "capital": "Nassau",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/bs.svg"
+  },
+  {
+    "code": "bh",
+    "name": "Bahrain",
+    "capital": "Manama",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/bh.svg"
+  },
+  {
+    "code": "bd",
+    "name": "Bangladesh",
+    "capital": "Dhaka",
+    "aliases": [
+      "Dacca"
+    ],
+    "enabled": true,
+    "flag": "flags/bd.svg"
+  },
+  {
+    "code": "bb",
+    "name": "Barbados",
+    "capital": "Bridgetown",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/bb.svg"
+  },
+  {
+    "code": "by",
+    "name": "Belarus",
+    "capital": "Minsk",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/by.svg"
+  },
+  {
+    "code": "be",
+    "name": "Belgium",
+    "capital": "Brussels",
+    "aliases": [
+      "Bruxelles",
+      "Brussel"
+    ],
+    "enabled": true,
+    "flag": "flags/be.svg"
+  },
+  {
+    "code": "bz",
+    "name": "Belize",
+    "capital": "Belmopan",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/bz.svg"
+  },
+  {
+    "code": "bj",
+    "name": "Benin",
+    "capital": "Porto-Novo",
+    "aliases": [
+      "Porto Novo"
+    ],
+    "enabled": true,
+    "flag": "flags/bj.svg",
+    "notes": "Porto-Novo is the official capital; Cotonou is the seat of government."
+  },
+  {
+    "code": "bt",
+    "name": "Bhutan",
+    "capital": "Thimphu",
+    "aliases": [
+      "Thimpu"
+    ],
+    "enabled": true,
+    "flag": "flags/bt.svg"
+  },
+  {
+    "code": "bo",
+    "name": "Bolivia",
+    "capital": "Sucre",
+    "aliases": [
+      "La Paz"
+    ],
+    "enabled": true,
+    "flag": "flags/bo.svg",
+    "notes": "Sucre is the constitutional capital; La Paz is the seat of government and is accepted for this quiz."
+  },
+  {
+    "code": "ba",
+    "name": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ba.svg"
+  },
+  {
+    "code": "bw",
+    "name": "Botswana",
+    "capital": "Gaborone",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/bw.svg"
+  },
+  {
+    "code": "br",
+    "name": "Brazil",
+    "capital": "Brasília",
+    "aliases": [
+      "Brasilia"
+    ],
+    "enabled": true,
+    "flag": "flags/br.svg"
+  },
+  {
+    "code": "bn",
+    "name": "Brunei",
+    "capital": "Bandar Seri Begawan",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/bn.svg"
+  },
+  {
+    "code": "bg",
+    "name": "Bulgaria",
+    "capital": "Sofia",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/bg.svg"
+  },
+  {
+    "code": "bf",
+    "name": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/bf.svg"
+  },
+  {
+    "code": "bi",
+    "name": "Burundi",
+    "capital": "Gitega",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/bi.svg"
+  },
+  {
+    "code": "cv",
+    "name": "Cabo Verde",
+    "capital": "Praia",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/cv.svg"
+  },
+  {
+    "code": "kh",
+    "name": "Cambodia",
+    "capital": "Phnom Penh",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/kh.svg"
+  },
+  {
+    "code": "cm",
+    "name": "Cameroon",
+    "capital": "Yaoundé",
+    "aliases": [
+      "Yaounde"
+    ],
+    "enabled": true,
+    "flag": "flags/cm.svg"
+  },
+  {
+    "code": "ca",
+    "name": "Canada",
+    "capital": "Ottawa",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ca.svg"
+  },
+  {
+    "code": "cf",
+    "name": "Central African Republic",
+    "capital": "Bangui",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/cf.svg"
+  },
+  {
+    "code": "td",
+    "name": "Chad",
+    "capital": "N'Djamena",
+    "aliases": [
+      "Ndjamena",
+      "N Djamena"
+    ],
+    "enabled": true,
+    "flag": "flags/td.svg"
+  },
+  {
+    "code": "cl",
+    "name": "Chile",
+    "capital": "Santiago",
+    "aliases": [
+      "Santiago de Chile"
+    ],
+    "enabled": true,
+    "flag": "flags/cl.svg"
+  },
+  {
+    "code": "cn",
+    "name": "China",
+    "capital": "Beijing",
+    "aliases": [
+      "Peking"
+    ],
+    "enabled": true,
+    "flag": "flags/cn.svg"
+  },
+  {
+    "code": "co",
+    "name": "Colombia",
+    "capital": "Bogotá",
+    "aliases": [
+      "Bogota"
+    ],
+    "enabled": true,
+    "flag": "flags/co.svg"
+  },
+  {
+    "code": "km",
+    "name": "Comoros",
+    "capital": "Moroni",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/km.svg"
+  },
+  {
+    "code": "cr",
+    "name": "Costa Rica",
+    "capital": "San José",
+    "aliases": [
+      "San Jose"
+    ],
+    "enabled": true,
+    "flag": "flags/cr.svg"
+  },
+  {
+    "code": "ci",
+    "name": "Côte d'Ivoire",
+    "capital": "Yamoussoukro",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ci.svg",
+    "notes": "Yamoussoukro is the official capital; Abidjan is a major administrative and commercial centre."
+  },
+  {
+    "code": "hr",
+    "name": "Croatia",
+    "capital": "Zagreb",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/hr.svg"
+  },
+  {
+    "code": "cu",
+    "name": "Cuba",
+    "capital": "Havana",
+    "aliases": [
+      "La Habana"
+    ],
+    "enabled": true,
+    "flag": "flags/cu.svg"
+  },
+  {
+    "code": "cy",
+    "name": "Cyprus",
+    "capital": "Nicosia",
+    "aliases": [
+      "Lefkosia"
+    ],
+    "enabled": true,
+    "flag": "flags/cy.svg"
+  },
+  {
+    "code": "cz",
+    "name": "Czechia",
+    "capital": "Prague",
+    "aliases": [
+      "Praha"
+    ],
+    "enabled": true,
+    "flag": "flags/cz.svg"
+  },
+  {
+    "code": "cd",
+    "name": "Democratic Republic of the Congo",
+    "capital": "Kinshasa",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/cd.svg"
+  },
+  {
+    "code": "dk",
+    "name": "Denmark",
+    "capital": "Copenhagen",
+    "aliases": [
+      "København"
+    ],
+    "enabled": true,
+    "flag": "flags/dk.svg"
+  },
+  {
+    "code": "dj",
+    "name": "Djibouti",
+    "capital": "Djibouti",
+    "aliases": [
+      "Djibouti City"
+    ],
+    "enabled": true,
+    "flag": "flags/dj.svg"
+  },
+  {
+    "code": "dm",
+    "name": "Dominica",
+    "capital": "Roseau",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/dm.svg"
+  },
+  {
+    "code": "do",
+    "name": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/do.svg"
+  },
+  {
+    "code": "ec",
+    "name": "Ecuador",
+    "capital": "Quito",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ec.svg"
+  },
+  {
+    "code": "eg",
+    "name": "Egypt",
+    "capital": "Cairo",
+    "aliases": [
+      "Al Qahira"
+    ],
+    "enabled": true,
+    "flag": "flags/eg.svg"
+  },
+  {
+    "code": "sv",
+    "name": "El Salvador",
+    "capital": "San Salvador",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/sv.svg"
+  },
+  {
+    "code": "gq",
+    "name": "Equatorial Guinea",
+    "capital": "Ciudad de la Paz",
+    "aliases": [
+      "Ciudad de Paz"
+    ],
+    "enabled": true,
+    "flag": "flags/gq.svg",
+    "notes": "Ciudad de la Paz became the capital on 2 January 2026; Malabo is the former capital."
+  },
+  {
+    "code": "er",
+    "name": "Eritrea",
+    "capital": "Asmara",
+    "aliases": [
+      "Asmera"
+    ],
+    "enabled": true,
+    "flag": "flags/er.svg"
+  },
+  {
+    "code": "ee",
+    "name": "Estonia",
+    "capital": "Tallinn",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ee.svg"
+  },
+  {
+    "code": "sz",
+    "name": "Eswatini",
+    "capital": "Mbabane",
+    "aliases": [
+      "Lobamba"
+    ],
+    "enabled": true,
+    "flag": "flags/sz.svg",
+    "notes": "Mbabane is administrative; Lobamba is royal and legislative. Both are accepted."
+  },
+  {
+    "code": "et",
+    "name": "Ethiopia",
+    "capital": "Addis Ababa",
+    "aliases": [
+      "Addis Abeba"
+    ],
+    "enabled": true,
+    "flag": "flags/et.svg"
+  },
+  {
+    "code": "fj",
+    "name": "Fiji",
+    "capital": "Suva",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/fj.svg"
+  },
+  {
+    "code": "fi",
+    "name": "Finland",
+    "capital": "Helsinki",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/fi.svg"
+  },
+  {
+    "code": "fr",
+    "name": "France",
+    "capital": "Paris",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/fr.svg"
+  },
+  {
+    "code": "ga",
+    "name": "Gabon",
+    "capital": "Libreville",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ga.svg"
+  },
+  {
+    "code": "gm",
+    "name": "Gambia",
+    "capital": "Banjul",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/gm.svg"
+  },
+  {
+    "code": "ge",
+    "name": "Georgia",
+    "capital": "Tbilisi",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ge.svg"
+  },
+  {
+    "code": "de",
+    "name": "Germany",
+    "capital": "Berlin",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/de.svg"
+  },
+  {
+    "code": "gh",
+    "name": "Ghana",
+    "capital": "Accra",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/gh.svg"
+  },
+  {
+    "code": "gr",
+    "name": "Greece",
+    "capital": "Athens",
+    "aliases": [
+      "Athina"
+    ],
+    "enabled": true,
+    "flag": "flags/gr.svg"
+  },
+  {
+    "code": "gd",
+    "name": "Grenada",
+    "capital": "Saint George's",
+    "aliases": [
+      "St George's",
+      "St. George's",
+      "Saint Georges"
+    ],
+    "enabled": true,
+    "flag": "flags/gd.svg"
+  },
+  {
+    "code": "gt",
+    "name": "Guatemala",
+    "capital": "Guatemala City",
+    "aliases": [
+      "Ciudad de Guatemala"
+    ],
+    "enabled": true,
+    "flag": "flags/gt.svg"
+  },
+  {
+    "code": "gn",
+    "name": "Guinea",
+    "capital": "Conakry",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/gn.svg"
+  },
+  {
+    "code": "gw",
+    "name": "Guinea-Bissau",
+    "capital": "Bissau",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/gw.svg"
+  },
+  {
+    "code": "gy",
+    "name": "Guyana",
+    "capital": "Georgetown",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/gy.svg"
+  },
+  {
+    "code": "ht",
+    "name": "Haiti",
+    "capital": "Port-au-Prince",
+    "aliases": [
+      "Port au Prince"
+    ],
+    "enabled": true,
+    "flag": "flags/ht.svg"
+  },
+  {
+    "code": "hn",
+    "name": "Honduras",
+    "capital": "Tegucigalpa",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/hn.svg"
+  },
+  {
+    "code": "hu",
+    "name": "Hungary",
+    "capital": "Budapest",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/hu.svg"
+  },
+  {
+    "code": "is",
+    "name": "Iceland",
+    "capital": "Reykjavík",
+    "aliases": [
+      "Reykjavik"
+    ],
+    "enabled": true,
+    "flag": "flags/is.svg"
+  },
+  {
+    "code": "in",
+    "name": "India",
+    "capital": "New Delhi",
+    "aliases": [
+      "Delhi"
+    ],
+    "enabled": true,
+    "flag": "flags/in.svg"
+  },
+  {
+    "code": "id",
+    "name": "Indonesia",
+    "capital": "Jakarta",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/id.svg",
+    "notes": "Jakarta remains the capital pending the presidential decree transferring the capital to Nusantara."
+  },
+  {
+    "code": "ir",
+    "name": "Iran",
+    "capital": "Tehran",
+    "aliases": [
+      "Teheran"
+    ],
+    "enabled": true,
+    "flag": "flags/ir.svg"
+  },
+  {
+    "code": "iq",
+    "name": "Iraq",
+    "capital": "Baghdad",
+    "aliases": [
+      "Bagdad"
+    ],
+    "enabled": true,
+    "flag": "flags/iq.svg"
+  },
+  {
+    "code": "ie",
+    "name": "Ireland",
+    "capital": "Dublin",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ie.svg"
+  },
+  {
+    "code": "il",
+    "name": "Israel",
+    "capital": "Jerusalem",
+    "aliases": [
+      "West Jerusalem"
+    ],
+    "enabled": true,
+    "flag": "flags/il.svg",
+    "notes": "Israel designates Jerusalem its capital. The international status of Jerusalem remains disputed."
+  },
+  {
+    "code": "it",
+    "name": "Italy",
+    "capital": "Rome",
+    "aliases": [
+      "Roma"
+    ],
+    "enabled": true,
+    "flag": "flags/it.svg"
+  },
+  {
+    "code": "jm",
+    "name": "Jamaica",
+    "capital": "Kingston",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/jm.svg"
+  },
+  {
+    "code": "jp",
+    "name": "Japan",
+    "capital": "Tokyo",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/jp.svg"
+  },
+  {
+    "code": "jo",
+    "name": "Jordan",
+    "capital": "Amman",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/jo.svg"
+  },
+  {
+    "code": "kz",
+    "name": "Kazakhstan",
+    "capital": "Astana",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/kz.svg"
+  },
+  {
+    "code": "ke",
+    "name": "Kenya",
+    "capital": "Nairobi",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ke.svg"
+  },
+  {
+    "code": "ki",
+    "name": "Kiribati",
+    "capital": "South Tarawa",
+    "aliases": [
+      "Tarawa"
+    ],
+    "enabled": true,
+    "flag": "flags/ki.svg"
+  },
+  {
+    "code": "kw",
+    "name": "Kuwait",
+    "capital": "Kuwait City",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/kw.svg"
+  },
+  {
+    "code": "kg",
+    "name": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/kg.svg"
+  },
+  {
+    "code": "la",
+    "name": "Laos",
+    "capital": "Vientiane",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/la.svg"
+  },
+  {
+    "code": "lv",
+    "name": "Latvia",
+    "capital": "Riga",
+    "aliases": [
+      "Rīga"
+    ],
+    "enabled": true,
+    "flag": "flags/lv.svg"
+  },
+  {
+    "code": "lb",
+    "name": "Lebanon",
+    "capital": "Beirut",
+    "aliases": [
+      "Beyrouth"
+    ],
+    "enabled": true,
+    "flag": "flags/lb.svg"
+  },
+  {
+    "code": "ls",
+    "name": "Lesotho",
+    "capital": "Maseru",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ls.svg"
+  },
+  {
+    "code": "lr",
+    "name": "Liberia",
+    "capital": "Monrovia",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/lr.svg"
+  },
+  {
+    "code": "ly",
+    "name": "Libya",
+    "capital": "Tripoli",
+    "aliases": [
+      "Tarabulus"
+    ],
+    "enabled": true,
+    "flag": "flags/ly.svg"
+  },
+  {
+    "code": "li",
+    "name": "Liechtenstein",
+    "capital": "Vaduz",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/li.svg"
+  },
+  {
+    "code": "lt",
+    "name": "Lithuania",
+    "capital": "Vilnius",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/lt.svg"
+  },
+  {
+    "code": "lu",
+    "name": "Luxembourg",
+    "capital": "Luxembourg City",
+    "aliases": [
+      "Luxembourg"
+    ],
+    "enabled": true,
+    "flag": "flags/lu.svg"
+  },
+  {
+    "code": "mg",
+    "name": "Madagascar",
+    "capital": "Antananarivo",
+    "aliases": [
+      "Tananarive"
+    ],
+    "enabled": true,
+    "flag": "flags/mg.svg"
+  },
+  {
+    "code": "mw",
+    "name": "Malawi",
+    "capital": "Lilongwe",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/mw.svg"
+  },
+  {
+    "code": "my",
+    "name": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/my.svg",
+    "notes": "Kuala Lumpur is the capital; Putrajaya is the federal administrative centre."
+  },
+  {
+    "code": "mv",
+    "name": "Maldives",
+    "capital": "Malé",
+    "aliases": [
+      "Male"
+    ],
+    "enabled": true,
+    "flag": "flags/mv.svg"
+  },
+  {
+    "code": "ml",
+    "name": "Mali",
+    "capital": "Bamako",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ml.svg"
+  },
+  {
+    "code": "mt",
+    "name": "Malta",
+    "capital": "Valletta",
+    "aliases": [
+      "La Valletta"
+    ],
+    "enabled": true,
+    "flag": "flags/mt.svg"
+  },
+  {
+    "code": "mh",
+    "name": "Marshall Islands",
+    "capital": "Majuro",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/mh.svg"
+  },
+  {
+    "code": "mr",
+    "name": "Mauritania",
+    "capital": "Nouakchott",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/mr.svg"
+  },
+  {
+    "code": "mu",
+    "name": "Mauritius",
+    "capital": "Port Louis",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/mu.svg"
+  },
+  {
+    "code": "mx",
+    "name": "Mexico",
+    "capital": "Mexico City",
+    "aliases": [
+      "Ciudad de México",
+      "Ciudad de Mexico"
+    ],
+    "enabled": true,
+    "flag": "flags/mx.svg"
+  },
+  {
+    "code": "fm",
+    "name": "Micronesia",
+    "capital": "Palikir",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/fm.svg"
+  },
+  {
+    "code": "md",
+    "name": "Moldova",
+    "capital": "Chișinău",
+    "aliases": [
+      "Chisinau",
+      "Kishinev"
+    ],
+    "enabled": true,
+    "flag": "flags/md.svg"
+  },
+  {
+    "code": "mc",
+    "name": "Monaco",
+    "capital": "Monaco",
+    "aliases": [
+      "Monaco City",
+      "Monaco-Ville"
+    ],
+    "enabled": true,
+    "flag": "flags/mc.svg",
+    "notes": "Monaco is a city-state; Monaco and Monaco-Ville are accepted for this quiz."
+  },
+  {
+    "code": "mn",
+    "name": "Mongolia",
+    "capital": "Ulaanbaatar",
+    "aliases": [
+      "Ulan Bator",
+      "Ulanbaatar"
+    ],
+    "enabled": true,
+    "flag": "flags/mn.svg"
+  },
+  {
+    "code": "me",
+    "name": "Montenegro",
+    "capital": "Podgorica",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/me.svg"
+  },
+  {
+    "code": "ma",
+    "name": "Morocco",
+    "capital": "Rabat",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ma.svg"
+  },
+  {
+    "code": "mz",
+    "name": "Mozambique",
+    "capital": "Maputo",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/mz.svg"
+  },
+  {
+    "code": "mm",
+    "name": "Myanmar",
+    "capital": "Naypyidaw",
+    "aliases": [
+      "Nay Pyi Taw",
+      "Nay Pyi Daw"
+    ],
+    "enabled": true,
+    "flag": "flags/mm.svg"
+  },
+  {
+    "code": "na",
+    "name": "Namibia",
+    "capital": "Windhoek",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/na.svg"
+  },
+  {
+    "code": "nr",
+    "name": "Nauru",
+    "capital": "Yaren",
+    "aliases": [
+      "Yaren District"
+    ],
+    "enabled": true,
+    "flag": "flags/nr.svg",
+    "notes": "Nauru has no official capital. Yaren District is the seat of government and the conventional quiz answer."
+  },
+  {
+    "code": "np",
+    "name": "Nepal",
+    "capital": "Kathmandu",
+    "aliases": [
+      "Katmandu"
+    ],
+    "enabled": true,
+    "flag": "flags/np.svg"
+  },
+  {
+    "code": "nl",
+    "name": "Netherlands",
+    "capital": "Amsterdam",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/nl.svg",
+    "notes": "Amsterdam is the capital; The Hague is the seat of government."
+  },
+  {
+    "code": "nz",
+    "name": "New Zealand",
+    "capital": "Wellington",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/nz.svg"
+  },
+  {
+    "code": "ni",
+    "name": "Nicaragua",
+    "capital": "Managua",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ni.svg"
+  },
+  {
+    "code": "ne",
+    "name": "Niger",
+    "capital": "Niamey",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ne.svg"
+  },
+  {
+    "code": "ng",
+    "name": "Nigeria",
+    "capital": "Abuja",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ng.svg"
+  },
+  {
+    "code": "kp",
+    "name": "North Korea",
+    "capital": "Pyongyang",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/kp.svg"
+  },
+  {
+    "code": "mk",
+    "name": "North Macedonia",
+    "capital": "Skopje",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/mk.svg"
+  },
+  {
+    "code": "no",
+    "name": "Norway",
+    "capital": "Oslo",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/no.svg"
+  },
+  {
+    "code": "om",
+    "name": "Oman",
+    "capital": "Muscat",
+    "aliases": [
+      "Masqat"
+    ],
+    "enabled": true,
+    "flag": "flags/om.svg"
+  },
+  {
+    "code": "pk",
+    "name": "Pakistan",
+    "capital": "Islamabad",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/pk.svg"
+  },
+  {
+    "code": "pw",
+    "name": "Palau",
+    "capital": "Ngerulmud",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/pw.svg"
+  },
+  {
+    "code": "ps",
+    "name": "Palestine",
+    "capital": "East Jerusalem",
+    "aliases": [
+      "Al Quds",
+      "Al-Quds al-Sharif"
+    ],
+    "enabled": true,
+    "flag": "flags/ps.svg",
+    "notes": "East Jerusalem is the claimed capital. Ramallah is the administrative seat. The status of Jerusalem remains disputed."
+  },
+  {
+    "code": "pa",
+    "name": "Panama",
+    "capital": "Panama City",
+    "aliases": [
+      "Ciudad de Panamá"
+    ],
+    "enabled": true,
+    "flag": "flags/pa.svg"
+  },
+  {
+    "code": "pg",
+    "name": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/pg.svg"
+  },
+  {
+    "code": "py",
+    "name": "Paraguay",
+    "capital": "Asunción",
+    "aliases": [
+      "Asuncion"
+    ],
+    "enabled": true,
+    "flag": "flags/py.svg"
+  },
+  {
+    "code": "pe",
+    "name": "Peru",
+    "capital": "Lima",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/pe.svg"
+  },
+  {
+    "code": "ph",
+    "name": "Philippines",
+    "capital": "Manila",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ph.svg"
+  },
+  {
+    "code": "pl",
+    "name": "Poland",
+    "capital": "Warsaw",
+    "aliases": [
+      "Warszawa"
+    ],
+    "enabled": true,
+    "flag": "flags/pl.svg"
+  },
+  {
+    "code": "pt",
+    "name": "Portugal",
+    "capital": "Lisbon",
+    "aliases": [
+      "Lisboa"
+    ],
+    "enabled": true,
+    "flag": "flags/pt.svg"
+  },
+  {
+    "code": "qa",
+    "name": "Qatar",
+    "capital": "Doha",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/qa.svg"
+  },
+  {
+    "code": "cg",
+    "name": "Republic of the Congo",
+    "capital": "Brazzaville",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/cg.svg"
+  },
+  {
+    "code": "ro",
+    "name": "Romania",
+    "capital": "Bucharest",
+    "aliases": [
+      "București"
+    ],
+    "enabled": true,
+    "flag": "flags/ro.svg"
+  },
+  {
+    "code": "ru",
+    "name": "Russia",
+    "capital": "Moscow",
+    "aliases": [
+      "Moskva"
+    ],
+    "enabled": true,
+    "flag": "flags/ru.svg"
+  },
+  {
+    "code": "rw",
+    "name": "Rwanda",
+    "capital": "Kigali",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/rw.svg"
+  },
+  {
+    "code": "kn",
+    "name": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/kn.svg"
+  },
+  {
+    "code": "lc",
+    "name": "Saint Lucia",
+    "capital": "Castries",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/lc.svg"
+  },
+  {
+    "code": "vc",
+    "name": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/vc.svg"
+  },
+  {
+    "code": "ws",
+    "name": "Samoa",
+    "capital": "Apia",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ws.svg"
+  },
+  {
+    "code": "sm",
+    "name": "San Marino",
+    "capital": "San Marino",
+    "aliases": [
+      "City of San Marino"
+    ],
+    "enabled": true,
+    "flag": "flags/sm.svg"
+  },
+  {
+    "code": "st",
+    "name": "São Tomé and Príncipe",
+    "capital": "São Tomé",
+    "aliases": [
+      "Sao Tome"
+    ],
+    "enabled": true,
+    "flag": "flags/st.svg"
+  },
+  {
+    "code": "sa",
+    "name": "Saudi Arabia",
+    "capital": "Riyadh",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/sa.svg"
+  },
+  {
+    "code": "sn",
+    "name": "Senegal",
+    "capital": "Dakar",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/sn.svg"
+  },
+  {
+    "code": "rs",
+    "name": "Serbia",
+    "capital": "Belgrade",
+    "aliases": [
+      "Beograd"
+    ],
+    "enabled": true,
+    "flag": "flags/rs.svg"
+  },
+  {
+    "code": "sc",
+    "name": "Seychelles",
+    "capital": "Victoria",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/sc.svg"
+  },
+  {
+    "code": "sl",
+    "name": "Sierra Leone",
+    "capital": "Freetown",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/sl.svg"
+  },
+  {
+    "code": "sg",
+    "name": "Singapore",
+    "capital": "Singapore",
+    "aliases": [
+      "Singapore City"
+    ],
+    "enabled": true,
+    "flag": "flags/sg.svg"
+  },
+  {
+    "code": "sk",
+    "name": "Slovakia",
+    "capital": "Bratislava",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/sk.svg"
+  },
+  {
+    "code": "si",
+    "name": "Slovenia",
+    "capital": "Ljubljana",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/si.svg"
+  },
+  {
+    "code": "sb",
+    "name": "Solomon Islands",
+    "capital": "Honiara",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/sb.svg"
+  },
+  {
+    "code": "so",
+    "name": "Somalia",
+    "capital": "Mogadishu",
+    "aliases": [
+      "Muqdisho"
+    ],
+    "enabled": true,
+    "flag": "flags/so.svg"
+  },
+  {
+    "code": "za",
+    "name": "South Africa",
+    "capital": "Pretoria",
+    "aliases": [
+      "Cape Town",
+      "Bloemfontein"
+    ],
+    "enabled": true,
+    "flag": "flags/za.svg",
+    "notes": "Pretoria is the administrative capital; Cape Town is legislative and Bloemfontein is judicial. All three are accepted."
+  },
+  {
+    "code": "kr",
+    "name": "South Korea",
+    "capital": "Seoul",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/kr.svg"
+  },
+  {
+    "code": "ss",
+    "name": "South Sudan",
+    "capital": "Juba",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ss.svg"
+  },
+  {
+    "code": "es",
+    "name": "Spain",
+    "capital": "Madrid",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/es.svg"
+  },
+  {
+    "code": "lk",
+    "name": "Sri Lanka",
+    "capital": "Sri Jayawardenepura Kotte",
+    "aliases": [
+      "Kotte",
+      "Sri Jayewardenepura Kotte",
+      "Sri Jayawardhanapura Kotte",
+      "Sri Jayawardenapura Kotte"
+    ],
+    "enabled": true,
+    "flag": "flags/lk.svg",
+    "notes": "The quiz uses the legislative capital and accepts Kotte. Colombo is excluded per the requirements."
+  },
+  {
+    "code": "sd",
+    "name": "Sudan",
+    "capital": "Khartoum",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/sd.svg"
+  },
+  {
+    "code": "sr",
+    "name": "Suriname",
+    "capital": "Paramaribo",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/sr.svg"
+  },
+  {
+    "code": "se",
+    "name": "Sweden",
+    "capital": "Stockholm",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/se.svg"
+  },
+  {
+    "code": "ch",
+    "name": "Switzerland",
+    "capital": "Bern",
+    "aliases": [
+      "Berne"
+    ],
+    "enabled": true,
+    "flag": "flags/ch.svg",
+    "notes": "Bern is the federal city and de facto capital."
+  },
+  {
+    "code": "sy",
+    "name": "Syria",
+    "capital": "Damascus",
+    "aliases": [
+      "Dimashq"
+    ],
+    "enabled": true,
+    "flag": "flags/sy.svg"
+  },
+  {
+    "code": "tj",
+    "name": "Tajikistan",
+    "capital": "Dushanbe",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/tj.svg"
+  },
+  {
+    "code": "tz",
+    "name": "Tanzania",
+    "capital": "Dodoma",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/tz.svg"
+  },
+  {
+    "code": "th",
+    "name": "Thailand",
+    "capital": "Bangkok",
+    "aliases": [
+      "Krung Thep",
+      "Krung Thep Maha Nakhon"
+    ],
+    "enabled": true,
+    "flag": "flags/th.svg"
+  },
+  {
+    "code": "tl",
+    "name": "Timor-Leste",
+    "capital": "Dili",
+    "aliases": [
+      "Díli"
+    ],
+    "enabled": true,
+    "flag": "flags/tl.svg"
+  },
+  {
+    "code": "tg",
+    "name": "Togo",
+    "capital": "Lomé",
+    "aliases": [
+      "Lome"
+    ],
+    "enabled": true,
+    "flag": "flags/tg.svg"
+  },
+  {
+    "code": "to",
+    "name": "Tonga",
+    "capital": "Nukuʻalofa",
+    "aliases": [
+      "Nuku'alofa",
+      "Nukualofa"
+    ],
+    "enabled": true,
+    "flag": "flags/to.svg"
+  },
+  {
+    "code": "tt",
+    "name": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/tt.svg"
+  },
+  {
+    "code": "tn",
+    "name": "Tunisia",
+    "capital": "Tunis",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/tn.svg"
+  },
+  {
+    "code": "tr",
+    "name": "Türkiye",
+    "capital": "Ankara",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/tr.svg"
+  },
+  {
+    "code": "tm",
+    "name": "Turkmenistan",
+    "capital": "Ashgabat",
+    "aliases": [
+      "Ashkhabad",
+      "Aşgabat"
+    ],
+    "enabled": true,
+    "flag": "flags/tm.svg"
+  },
+  {
+    "code": "tv",
+    "name": "Tuvalu",
+    "capital": "Funafuti",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/tv.svg"
+  },
+  {
+    "code": "ug",
+    "name": "Uganda",
+    "capital": "Kampala",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ug.svg"
+  },
+  {
+    "code": "ua",
+    "name": "Ukraine",
+    "capital": "Kyiv",
+    "aliases": [
+      "Kiev"
+    ],
+    "enabled": true,
+    "flag": "flags/ua.svg"
+  },
+  {
+    "code": "ae",
+    "name": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ae.svg"
+  },
+  {
+    "code": "gb",
+    "name": "United Kingdom",
+    "capital": "London",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/gb.svg"
+  },
+  {
+    "code": "us",
+    "name": "United States",
+    "capital": "Washington D.C.",
+    "aliases": [
+      "Washington",
+      "Washington DC",
+      "Washington D C"
+    ],
+    "enabled": true,
+    "flag": "flags/us.svg"
+  },
+  {
+    "code": "uy",
+    "name": "Uruguay",
+    "capital": "Montevideo",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/uy.svg"
+  },
+  {
+    "code": "uz",
+    "name": "Uzbekistan",
+    "capital": "Tashkent",
+    "aliases": [
+      "Toshkent"
+    ],
+    "enabled": true,
+    "flag": "flags/uz.svg"
+  },
+  {
+    "code": "vu",
+    "name": "Vanuatu",
+    "capital": "Port Vila",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/vu.svg"
+  },
+  {
+    "code": "va",
+    "name": "Vatican City",
+    "capital": "Vatican City",
+    "aliases": [
+      "Vatican"
+    ],
+    "enabled": true,
+    "flag": "flags/va.svg",
+    "notes": "Vatican City is a city-state and represents the Holy See in the 195-state count."
+  },
+  {
+    "code": "ve",
+    "name": "Venezuela",
+    "capital": "Caracas",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/ve.svg"
+  },
+  {
+    "code": "vn",
+    "name": "Vietnam",
+    "capital": "Hanoi",
+    "aliases": [
+      "Ha Noi"
+    ],
+    "enabled": true,
+    "flag": "flags/vn.svg"
+  },
+  {
+    "code": "ye",
+    "name": "Yemen",
+    "capital": "Sana'a",
+    "aliases": [
+      "Sanaa",
+      "Sana’a"
+    ],
+    "enabled": true,
+    "flag": "flags/ye.svg",
+    "notes": "Sana’a is the constitutional capital; Aden has served as the temporary seat of the internationally recognized government."
+  },
+  {
+    "code": "zm",
+    "name": "Zambia",
+    "capital": "Lusaka",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/zm.svg"
+  },
+  {
+    "code": "zw",
+    "name": "Zimbabwe",
+    "capital": "Harare",
+    "aliases": [],
+    "enabled": true,
+    "flag": "flags/zw.svg"
+  }
+]
