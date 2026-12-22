@@ -1,0 +1,13 @@
+"mode","fixture","transcript","expected","actual","verdict"
+"lookup-capital","country-lk","sri lanka","Sri Jayawardenepura Kotte","Sri Jayawardenepura Kotte","Match found"
+"lookup-capital","country-jp","japan","Tokyo","Tokyo","Match found"
+"lookup-country","lk-kotte","kotte","Sri Lanka","Sri Lanka","Match found"
+"lookup-country","jp","tokyo","Japan","Japan","Match found"
+"lookup-country","gb","london","United Kingdom","United Kingdom","Match found"
+"quiz-country","country-lk","sri lanka","Correct","Correct","Correct"
+"quiz-country","country-in","india","Wrong","Wrong","Wrong"
+"typed lookup-country","Sri Jayawardenepura Kotte",,"Sri Lanka","Sri Lanka",
+"typed lookup-country","Kotte",,"Sri Lanka","Sri Lanka",
+"typed lookup-country","Belmopan",,"Belize","Belize",
+"typed lookup-country","Colombo",,"","",
+"typed lookup-capital","Sri Lanka",,"Sri Jayawardenepura Kotte","Sri Jayawardenepura Kotte",

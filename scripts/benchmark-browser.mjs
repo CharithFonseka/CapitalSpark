@@ -15,6 +15,7 @@ const vocabulary = JSON.parse(await readFile('public/' + models[modelId].vocabul
 const limit = Number(process.env.BENCHMARK_LIMIT) || data.length;
 const focusOnly = process.env.BENCHMARK_FOCUS_ONLY === '1';
 const lookupOnly = process.env.BENCHMARK_LOOKUP_ONLY === '1';
+const offline = process.env.BENCHMARK_OFFLINE === '1';
 const countries = focusOnly || lookupOnly ? [] : data.slice(0, limit);
 const output = resolve('test-results');
 const profile = resolve(output, 'chrome-profile-' + Date.now());
@@ -104,6 +105,14 @@ try {
   if (!startup.includes('Model ready')) throw new Error(startup);
   console.log(startup);
 
+  if (offline) {
+    await until(() => evaluate("document.querySelector('#offline-status').textContent === 'Ready for offline use'"), 180000);
+    await new Promise(resolve => server.httpServer.close(resolve));
+    await call('Page.reload');
+    await until(() => evaluate("document.querySelector('#model-status')?.textContent.startsWith('Model ready')"), 120000);
+    console.log('Reloaded with the local web server stopped.');
+  }
+
   await evaluate("document.querySelector('#country').value='lk'; document.querySelector('#country').dispatchEvent(new Event('change'))");
   const coverage = await evaluate("document.querySelector('#coverage').textContent");
   const sriLanka = vocabulary.find(country => country.code === 'lk');
@@ -184,8 +193,8 @@ try {
     lookupTests.push({ mode: 'typed lookup-capital', fixture: 'Sri Lanka', expected: sriLankaCountry.capital, actual: typed });
   }
   const externalRequests = requests.filter(url => !url.startsWith(baseUrl) && !url.startsWith('blob:') && !url.startsWith('data:'));
-  const report = { model: modelId, startup, microphone, results, focus, lookupTests, externalRequests };
-  const reportName = 'speech-benchmark-' + modelId + (lookupOnly ? '-lookup' : focusOnly ? '-focus' : '') + '.json';
+  const report = { model: modelId, startup, microphone, results, focus, lookupTests, externalRequests, offline };
+  const reportName = 'speech-benchmark-' + modelId + (lookupOnly ? '-lookup' : focusOnly ? '-focus' : '') + (offline ? '-offline' : '') + '.json';
   await writeFile(resolve(output, reportName), JSON.stringify(report, null, 2) + '\n');
   console.log('Report saved to test-results/' + reportName);
   if (externalRequests.length) throw new Error('Unexpected external app requests: ' + externalRequests.join(', '));

@@ -14,19 +14,7 @@ cd CapitalSpark
 npm ci
 ```
 
-The country dataset, flags and approximately 40 MB Vosk model are already included in the repository. No runtime API key or model download is required.
-
-### Optional larger English model
-
-The speech lab also supports Vosk's `vosk-model-en-us-0.22-lgraph` dynamic-graph model. Install it once while connected, then run the app locally:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File scripts/install-lgraph-model.ps1
-npm run build
-npm run preview -- --port 4173
-```
-
-Select **US English 0.22 dynamic graph** from the Recognition model menu, or open `http://127.0.0.1:4173/?model=lgraph`. The small model remains the default for a fresh clone. The installer checks the downloaded archive's SHA-256, repackages it for Vosk Browser and generates its vocabulary report. It also accepts `-Archive C:\path\to\vosk-model-en-us-0.22-lgraph.zip` for installation from an existing local ZIP. The larger archive is approximately 125 MiB and is installed locally instead of stored as a large Git object. After the one-time installation and build, both model choices run without an internet connection.
+The country dataset, flags and small Vosk model are included in the repository. The improved **US English 0.22 dynamic graph** model is selected by default. The first `npm run dev` or `npm run build` retrieves the official model ZIP, verifies its SHA-256 checksum, and packages it into three deployment assets below 50 MB each. A previously installed verified model archive is reused automatically. Subsequent runs use the generated local model parts. Vosk receives the compressed archive through a stable local URL. The small model remains selectable in the Recognition model menu.
 
 For development:
 
@@ -41,7 +29,13 @@ npm run build
 npm run preview -- --port 4173
 ```
 
-On Windows, double-click **start.bat** after installation to build and launch the local preview. Keep the terminal running. The preview uses localhost (a secure browser context for microphone permissions) and can operate with Wi-Fi disconnected after setup. The eventual HTTPS-hosted PWA and service worker are planned for a later milestone.
+On Windows, double-click **start.bat** after installation to build and launch the local preview. Keep the terminal running. The preview uses localhost, a secure browser context for microphone permissions, and can operate with Wi-Fi disconnected.
+
+### Deploy to Vercel
+
+Import the CapitalSpark repository into Vercel using the Git integration. Use the Vite framework, the repository root as the root directory, `npm run build` as the build command, and `dist` as the output directory. `vercel.json` supplies these settings. The build retrieves and validates the official improved model once before generating the static deployment. Git deployment includes both recognition models, the flags and the dataset without an extra model installation command or API key. Allow time for the approximately 125 MiB model download during the first build.
+
+On the deployed HTTPS website, keep the tab open while **Preparing offline files** is displayed. The first visit downloads the static app assets and both speech models (approximately 170 MiB total). Once **Ready for offline use** appears, the site can reload from the local browser cache and recognize speech when disconnected. Test this on the exhibition laptop before the event. Clearing the site's browser data requires downloading the files again.
 
 ## Using the speech lab
 

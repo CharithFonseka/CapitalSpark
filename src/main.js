@@ -17,7 +17,7 @@ const modes = {
 };
 const mode = () => modes[$('mode').value];
 const requestedModel = new URLSearchParams(location.search).get('model');
-const modelId = Object.hasOwn(models, requestedModel) ? requestedModel : 'small';
+const modelId = Object.hasOwn(models, requestedModel) ? requestedModel : 'lgraph';
 const selectedModel = models[modelId];
 for (const [id, model] of Object.entries(models)) $('model-select').add(new Option(model.name, id));
 $('model-select').value = modelId;
@@ -56,11 +56,12 @@ function displayCountry() {
   const report = vocabulary.get(country.code);
   const forms = countryAnswer ? report?.countryAnswers : report?.answers;
   const missing = forms?.filter(answer => answer.missingWords.length) ?? [];
+  const available = forms?.filter(answer => !answer.missingWords.length).map(answer => answer.answer) ?? [];
   const unsupported = forms?.every(answer => answer.missingWords.length);
   $('coverage').textContent = unsupported
     ? 'Model vocabulary: no complete answer. Automatic recognition is unreliable for this country.'
     : missing.length
-      ? 'Model vocabulary: some accepted forms unavailable (' + missing.map(answer => answer.answer).join(', ') + ').'
+      ? 'Voice vocabulary supports: ' + available.join(', ') + '. Longer or alternative forms may be misrecognized. All accepted names work in typed lookup.'
       : 'Model vocabulary: all accepted forms available.';
   $('coverage').classList.toggle('needs-review', Boolean(unsupported || missing.length));
 }
@@ -110,12 +111,7 @@ async function load() {
       vocabulary = new Map((await vocabularyResponse.json()).map(record => [record.code, record]));
       configureMode();
     }
-    if (selectedModel.optional) {
-      const response = await fetch(base + selectedModel.archive, { method: 'HEAD' });
-      if (!response.ok || response.headers.get('content-type')?.includes('text/html')) {
-        throw new Error('Install the optional model using the setup script before rebuilding.');
-      }
-    }
+    await prepareOfflineController();
     const seconds = await engine.load(base + selectedModel.archive, status => $('model-status').textContent = status);
     $('model-status').textContent = 'Model ready · ' + seconds.toFixed(1) + ' s · ' + countries.length + ' countries';
     ready = true;
@@ -125,6 +121,42 @@ async function load() {
   } finally {
     controls();
   }
+}
+
+let offlineController;
+let offlinePreparationStarted = false;
+
+async function prepareOfflineController() {
+  if (import.meta.env.DEV) {
+    $('offline-status').textContent = 'Local development server';
+    return;
+  }
+  if (!('serviceWorker' in navigator)) throw new Error('Open the app using HTTPS or localhost in a supported browser.');
+  if (!offlineController) {
+    $('offline-status').textContent = 'Preparing offline storage…';
+    await navigator.serviceWorker.register(base + 'sw.js');
+    await navigator.serviceWorker.ready;
+    if (!navigator.serviceWorker.controller) {
+      await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange', resolve, { once: true }));
+    }
+    offlineController = navigator.serviceWorker.controller;
+  }
+  if (offlinePreparationStarted) return;
+  offlinePreparationStarted = true;
+  const channel = new MessageChannel();
+  channel.port1.onmessage = ({ data }) => {
+    if (data.ready) {
+      $('offline-status').textContent = 'Ready for offline use';
+      channel.port1.close();
+    } else if (data.error) {
+      $('offline-status').textContent = 'Offline setup incomplete. Refresh while connected and try again.';
+      offlinePreparationStarted = false;
+      channel.port1.close();
+    } else {
+      $('offline-status').textContent = 'Preparing offline files · ' + data.completed + '/' + data.total;
+    }
+  };
+  offlineController.postMessage('prepare-offline', [channel.port2]);
 }
 
 async function devices() {

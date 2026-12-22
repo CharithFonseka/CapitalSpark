@@ -10,7 +10,7 @@ export class SpeechEngine {
     const model = new Model(new URL(url, location.href).href, 0);
     try {
       await new Promise((resolve, reject) => {
-        const timeout = setTimeout(() => reject(new Error('Model initialization timed out.')), 60000);
+        const timeout = setTimeout(() => reject(new Error('Model download or initialization timed out.')), 15 * 60 * 1000);
         model.on('load', message => {
           clearTimeout(timeout);
           if (message.result) resolve();

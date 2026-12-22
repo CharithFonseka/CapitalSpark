@@ -56,7 +56,7 @@ Six additional countries failed despite having an accepted phrase present in the
 
 ## Model choice and next verification
 
-The dynamic-graph model is the stronger accuracy candidate for CapitalSpark, particularly for Sri Lanka. The prototype offers both models. The approximately 125 MiB dynamic-graph archive is installed locally using `scripts/install-lgraph-model.ps1` and remains available for offline inference after installation. The small model is bundled with the repository and remains the fresh-install default.
+The dynamic-graph model is the stronger accuracy candidate for CapitalSpark, particularly for Sri Lanka. The larger model is selected by default and is prepared automatically from the verified official download or the previously installed archive. The approximately 125 MiB dynamic-graph model is served from three static archive pieces, allowing a Git-connected Vercel build and offline speech recognition after the initial browser cache is prepared.
 
 The 94.36% result measures acceptance of synthetic correct answers with a single adult computer-generated voice. Live child speech, microphone conditions, false acceptance rates, and end-of-speech latency still require evaluation during the 50-answer exhibition test. The larger model's file-processing time makes the two-second scoring target a priority for optimization and measurement before the quiz is deployed.
 

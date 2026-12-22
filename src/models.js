@@ -7,7 +7,8 @@ export const models = {
   lgraph: {
     name: 'US English 0.22 dynamic graph',
     archive: 'models/vosk-model-en-us-0.22-lgraph.tar.gz',
-    vocabulary: 'vocabulary-report-lgraph.json',
-    optional: true
+    vocabulary: 'vocabulary-report-lgraph.json'
   }
 };
+
+export const lgraphParts = [1, 2, 3].map(number => models.lgraph.archive + '.' + number);

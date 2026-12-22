@@ -27,16 +27,19 @@ npm run benchmark
 
 The benchmark opens an isolated headless Chrome profile, blocks HTTPS network requests at the test page, tests the actual microphone path with a fake audio device, and feeds one synthetic sample for each country into the speech lab. The JSON report is written to `test-results/speech-benchmark-small.json`. Set `CHROME_PATH` if Chrome is installed in a different location. Set `BENCHMARK_LIMIT` for a smaller country smoke run, or `FIXTURE_DIR` to use another synthetic fixture directory. The browser profile and generated WAV files are test artifacts ignored by Git. The full benchmark takes several minutes and includes seven additional Sri Lanka trials.
 
-To test the larger model against the same WAV files:
+To test the larger model against the same WAV files (the build prepares it automatically):
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File scripts/install-lgraph-model.ps1
 npm run build
 $env:BENCHMARK_MODEL = 'lgraph'
 npm run benchmark
 ```
 
 The larger model produces `test-results/speech-benchmark-lgraph.json`. Use `BENCHMARK_FOCUS_ONLY=1` to run just the Sri Lanka speech trials and simulated microphone, or set `BENCHMARK_MODEL=small` to select the original model. If reusing fixtures generated before the Sri Lanka extensions were added, run `scripts/generate-speech-fixtures.ps1 -OutputDirectory <fixture-directory> -FocusOnly` to generate the additional test cases while retaining the existing canonical capital file.
+
+Set `BENCHMARK_OFFLINE=1` alongside the desired benchmark mode to wait for the deployed cache to be ready, stop the local preview server, reload the app and run recognition from the cached assets.
+
+The production-build test using this option passed all 12 lookup and reverse-quiz cases after the preview server was stopped. The larger model recognized both Sri Lanka and Kotte, and no external app requests were observed. The [offline lookup results](offline-lookup-results.csv) record these trials.
 
 ### Two-way quiz and lookup
 
