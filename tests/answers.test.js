@@ -2,6 +2,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { answerNames, buildGrammar, createMatcher, createResolver, normalize } from '../src/answers.js';
+import { capitalPronunciations } from '../src/pronunciations.js';
 
 const countries = JSON.parse(readFileSync(new URL('../public/countries.json', import.meta.url)));
 const match = createMatcher(countries);
@@ -81,4 +82,37 @@ test('both models provide a country-name vocabulary report for every country', (
     assert.ok(report.every(country => country.countryAnswers.some(answer => !answer.missingWords.length)));
     assert.ok(buildGrammar(countries, 'country').includes('sri lanka'));
   }
+});
+
+test('dynamic-graph pronunciation phrases are available and resolve only to their own capital', () => {
+  const report = JSON.parse(readFileSync(new URL('../public/vocabulary-report-lgraph.json', import.meta.url)));
+  const adapted = createMatcher(countries, 'capital', capitalPronunciations);
+  const grammar = buildGrammar(countries, 'capital', capitalPronunciations);
+  for (const [code, phrases] of Object.entries(capitalPronunciations)) {
+    const reviewed = report.find(row => row.code === code).speechPronunciations;
+    assert.deepEqual(reviewed.map(row => row.phrase), phrases);
+    for (const phrase of reviewed) {
+      assert.deepEqual(phrase.missingWords, [], phrase.answer);
+      assert.ok(grammar.includes(phrase.phrase));
+      assert.equal(adapted(phrase.phrase, code).verdict, 'correct');
+      assert.equal(adapted('It is ' + phrase.phrase, code).verdict, 'correct');
+      for (const country of countries.filter(country => country.code !== code)) {
+        assert.equal(adapted(phrase.phrase, country.code).verdict, 'wrong');
+      }
+    }
+  }
+});
+
+test('speech-only pronunciation support preserves typed, mixed, and unrelated answer checks', () => {
+  const adapted = createMatcher(countries, 'capital', capitalPronunciations);
+  const typed = createResolver(countries);
+  assert.equal(typed('gite tega').status, 'unmatched');
+  assert.equal(adapted('gite tega', 'bi').verdict, 'correct');
+  assert.equal(adapted('I heard gite tega yesterday', 'bi').verdict, 'wrong');
+  assert.equal(adapted('gite tega or London', 'bi').verdict, 'wrong');
+  assert.equal(adapted('London or gite tega', 'gb').verdict, 'wrong');
+  assert.equal(adapted('ya un day or em baba ne', 'cm').verdict, 'wrong');
+  assert.equal(adapted('Colombo', 'lk').verdict, 'wrong');
+  assert.equal(adapted('Kuala Lumpur', 'to').verdict, 'wrong');
+  assert.equal(adapted('Tehran', 'nr').verdict, 'wrong');
 });

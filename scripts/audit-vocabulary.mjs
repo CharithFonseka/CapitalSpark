@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import { normalize, answerNames } from '../src/answers.js';
+import { capitalPronunciations } from '../src/pronunciations.js';
 
 const graphPath = process.argv[2];
 const outputPath = process.argv[3] || new URL('../public/vocabulary-report.json', import.meta.url);
@@ -26,6 +27,7 @@ const report = countries.map(country => ({
   name: country.name,
   answers: audit(answerNames(country)),
   countryAnswers: audit(answerNames(country, 'country')),
+  speechPronunciations: audit(capitalPronunciations[country.code] ?? []),
 }));
 fs.writeFileSync(outputPath, JSON.stringify(report, null, 2) + '\n');
 const unsupported = report.filter(country => country.answers.every(answer => answer.missingWords.length));

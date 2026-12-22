@@ -1,11 +1,11 @@
 import './style.css';
-import { answerNames, buildGrammar, createMatcher, createResolver } from './answers.js';
+import { answerNames, recognitionSettings, createMatcher, createResolver } from './answers.js';
 import { SpeechEngine } from './speech.js';
 import { models } from './models.js';
 
 const $ = id => document.getElementById(id);
 const engine = new SpeechEngine();
-let countries = [], vocabulary = new Map(), grammar, match, resolveName, active = false, ready = false, recording, timer;
+let countries = [], vocabulary = new Map(), grammar, match, resolveName, resolveSpeechName, active = false, ready = false, recording, timer;
 let history = [], transcript = [], started = 0;
 const base = import.meta.env.BASE_URL;
 const current = () => countries.find(country => country.code === $('country').value);
@@ -58,22 +58,30 @@ function displayCountry() {
   const missing = forms?.filter(answer => answer.missingWords.length) ?? [];
   const available = forms?.filter(answer => !answer.missingWords.length).map(answer => answer.answer) ?? [];
   const unsupported = forms?.every(answer => answer.missingWords.length);
-  $('coverage').textContent = unsupported
-    ? 'Model vocabulary: no complete answer. Automatic recognition is unreliable for this country.'
-    : missing.length
-      ? 'Voice vocabulary supports: ' + available.join(', ') + '. Longer or alternative forms may be misrecognized. All accepted names work in typed lookup.'
-      : 'Model vocabulary: all accepted forms available.';
-  $('coverage').classList.toggle('needs-review', Boolean(unsupported || missing.length));
+  const adapted = !countryAnswer && modelId === 'lgraph' && report?.speechPronunciations?.some(answer => !answer.missingWords.length);
+  let coverageText = 'Model vocabulary: all accepted forms available.';
+  if (unsupported) {
+    coverageText = adapted
+      ? 'Voice recognition uses pronunciation variants for this capital.'
+      : 'Model vocabulary: no complete answer. Automatic recognition is unreliable for this country.';
+  } else if (missing.length) {
+    coverageText = 'Voice vocabulary supports: ' + available.join(', ') + (adapted
+      ? '. Additional pronunciation variants are enabled.' : '. Longer or alternative forms may be misrecognized.') + ' All accepted names work in typed lookup.';
+  } else if (adapted) {
+    coverageText = 'Model vocabulary includes additional pronunciation variants.';
+  }
+  $('coverage').textContent = coverageText;
+  $('coverage').classList.toggle('needs-review', Boolean((unsupported || missing.length) && !adapted));
 }
 
 function configureMode() {
   const { kind, lookup, description } = mode();
-  const field = kind === 'country' ? 'countryAnswers' : 'answers';
-  const unsupported = new Set([...vocabulary.values()].flatMap(record =>
-    record[field].filter(answer => answer.missingWords.length).map(answer => answer.phrase)));
-  grammar = buildGrammar(countries, kind).filter(phrase => !unsupported.has(phrase));
-  match = createMatcher(countries, kind);
+  const settings = recognitionSettings(countries, kind, [...vocabulary.values()], modelId === 'lgraph');
+  const { speechForms } = settings;
+  grammar = settings.grammar;
+  match = createMatcher(countries, kind, speechForms);
   resolveName = createResolver(countries, kind);
+  resolveSpeechName = createResolver(countries, kind, speechForms);
   $('mode-description').textContent = description;
   $('question-controls').hidden = lookup;
   $('lookup-controls').hidden = !lookup;
@@ -231,7 +239,8 @@ function speakLocal(text) {
 }
 
 function finishLookup(recognized, source, seconds) {
-  const { status, matches } = resolveName(recognized);
+  const resolve = source === 'text' ? resolveName : resolveSpeechName;
+  const { status, matches } = resolve(recognized);
   const country = status === 'matched' ? countries.find(item => item.code === matches[0]) : undefined;
   const returnCapital = mode().kind === 'country';
   const answer = country ? (returnCapital ? country.capital : country.name) : '';

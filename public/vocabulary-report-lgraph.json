@@ -15,7 +15,8 @@
         "phrase": "afghanistan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "al",
@@ -38,7 +39,8 @@
         "phrase": "albania",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "dz",
@@ -61,7 +63,8 @@
         "phrase": "algeria",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ad",
@@ -79,7 +82,8 @@
         "phrase": "andorra",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ao",
@@ -97,7 +101,8 @@
         "phrase": "angola",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ag",
@@ -130,7 +135,8 @@
         "phrase": "antigua and barbuda",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ar",
@@ -148,7 +154,8 @@
         "phrase": "argentina",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "am",
@@ -173,7 +180,8 @@
         "phrase": "armenia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "au",
@@ -191,7 +199,8 @@
         "phrase": "australia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "at",
@@ -214,7 +223,8 @@
         "phrase": "austria",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "az",
@@ -239,7 +249,8 @@
         "phrase": "azerbaijan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bs",
@@ -257,7 +268,8 @@
         "phrase": "bahamas",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bh",
@@ -275,7 +287,8 @@
         "phrase": "bahrain",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bd",
@@ -298,7 +311,8 @@
         "phrase": "bangladesh",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bb",
@@ -316,7 +330,8 @@
         "phrase": "barbados",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "by",
@@ -334,7 +349,8 @@
         "phrase": "belarus",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "be",
@@ -362,7 +378,8 @@
         "phrase": "belgium",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bz",
@@ -380,7 +397,8 @@
         "phrase": "belize",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bj",
@@ -403,7 +421,8 @@
         "phrase": "benin",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bt",
@@ -426,7 +445,8 @@
         "phrase": "bhutan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bo",
@@ -449,7 +469,8 @@
         "phrase": "bolivia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ba",
@@ -467,7 +488,8 @@
         "phrase": "bosnia and herzegovina",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bw",
@@ -485,7 +507,8 @@
         "phrase": "botswana",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "br",
@@ -508,7 +531,8 @@
         "phrase": "brazil",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bn",
@@ -526,7 +550,8 @@
         "phrase": "brunei",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bg",
@@ -544,7 +569,8 @@
         "phrase": "bulgaria",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bf",
@@ -562,7 +588,8 @@
         "phrase": "burkina faso",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "bi",
@@ -580,6 +607,33 @@
       {
         "answer": "Burundi",
         "phrase": "burundi",
+        "missingWords": []
+      }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "gite tega",
+        "phrase": "gite tega",
+        "missingWords": []
+      },
+      {
+        "answer": "gee tay ga",
+        "phrase": "gee tay ga",
+        "missingWords": []
+      },
+      {
+        "answer": "gee te ga",
+        "phrase": "gee te ga",
+        "missingWords": []
+      },
+      {
+        "answer": "gita ga",
+        "phrase": "gita ga",
+        "missingWords": []
+      },
+      {
+        "answer": "gay tiga",
+        "phrase": "gay tiga",
         "missingWords": []
       }
     ]
@@ -605,7 +659,8 @@
         "phrase": "cape verde",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "kh",
@@ -623,7 +678,8 @@
         "phrase": "cambodia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cm",
@@ -646,6 +702,28 @@
         "phrase": "cameroon",
         "missingWords": []
       }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "ya un day",
+        "phrase": "ya un day",
+        "missingWords": []
+      },
+      {
+        "answer": "ya own day",
+        "phrase": "ya own day",
+        "missingWords": []
+      },
+      {
+        "answer": "ya oon day",
+        "phrase": "ya oon day",
+        "missingWords": []
+      },
+      {
+        "answer": "yah oon day",
+        "phrase": "yah oon day",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -664,7 +742,8 @@
         "phrase": "canada",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cf",
@@ -682,7 +761,8 @@
         "phrase": "central african republic",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "td",
@@ -712,7 +792,8 @@
         "phrase": "chad",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cl",
@@ -735,7 +816,8 @@
         "phrase": "chile",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cn",
@@ -758,7 +840,8 @@
         "phrase": "china",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "co",
@@ -781,7 +864,8 @@
         "phrase": "colombia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "km",
@@ -799,7 +883,8 @@
         "phrase": "comoros",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cr",
@@ -822,7 +907,8 @@
         "phrase": "costa rica",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ci",
@@ -847,7 +933,8 @@
         "phrase": "ivory coast",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "hr",
@@ -865,7 +952,8 @@
         "phrase": "croatia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cu",
@@ -888,7 +976,8 @@
         "phrase": "cuba",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cy",
@@ -913,7 +1002,8 @@
         "phrase": "cyprus",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cz",
@@ -941,7 +1031,8 @@
         "phrase": "czech republic",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cd",
@@ -979,7 +1070,8 @@
         "phrase": "congo kinshasa",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "dk",
@@ -1004,7 +1096,8 @@
         "phrase": "denmark",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "dj",
@@ -1027,7 +1120,8 @@
         "phrase": "djibouti",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "dm",
@@ -1045,7 +1139,8 @@
         "phrase": "dominica",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "do",
@@ -1063,7 +1158,8 @@
         "phrase": "dominican republic",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ec",
@@ -1081,7 +1177,8 @@
         "phrase": "ecuador",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "eg",
@@ -1104,7 +1201,8 @@
         "phrase": "egypt",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sv",
@@ -1122,7 +1220,8 @@
         "phrase": "el salvador",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gq",
@@ -1145,7 +1244,8 @@
         "phrase": "equatorial guinea",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "er",
@@ -1170,7 +1270,8 @@
         "phrase": "eritrea",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ee",
@@ -1188,7 +1289,8 @@
         "phrase": "estonia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sz",
@@ -1218,6 +1320,33 @@
         "phrase": "swaziland",
         "missingWords": []
       }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "m baba ne",
+        "phrase": "m baba ne",
+        "missingWords": []
+      },
+      {
+        "answer": "em baba ne",
+        "phrase": "em baba ne",
+        "missingWords": []
+      },
+      {
+        "answer": "em baba nay",
+        "phrase": "em baba nay",
+        "missingWords": []
+      },
+      {
+        "answer": "mba bane",
+        "phrase": "mba bane",
+        "missingWords": []
+      },
+      {
+        "answer": "em ba bah nay",
+        "phrase": "em ba bah nay",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1241,7 +1370,8 @@
         "phrase": "ethiopia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "fj",
@@ -1259,7 +1389,8 @@
         "phrase": "fiji",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "fi",
@@ -1277,7 +1408,8 @@
         "phrase": "finland",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "fr",
@@ -1295,7 +1427,8 @@
         "phrase": "france",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ga",
@@ -1313,7 +1446,8 @@
         "phrase": "gabon",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gm",
@@ -1331,7 +1465,8 @@
         "phrase": "gambia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ge",
@@ -1349,7 +1484,8 @@
         "phrase": "georgia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "de",
@@ -1367,7 +1503,8 @@
         "phrase": "germany",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gh",
@@ -1385,7 +1522,8 @@
         "phrase": "ghana",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gr",
@@ -1408,7 +1546,8 @@
         "phrase": "greece",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gd",
@@ -1441,7 +1580,8 @@
         "phrase": "grenada",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gt",
@@ -1464,7 +1604,8 @@
         "phrase": "guatemala",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gn",
@@ -1482,7 +1623,8 @@
         "phrase": "guinea",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gw",
@@ -1500,7 +1642,8 @@
         "phrase": "guinea bissau",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gy",
@@ -1518,7 +1661,8 @@
         "phrase": "guyana",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ht",
@@ -1541,7 +1685,8 @@
         "phrase": "haiti",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "hn",
@@ -1559,7 +1704,8 @@
         "phrase": "honduras",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "hu",
@@ -1577,7 +1723,8 @@
         "phrase": "hungary",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "is",
@@ -1600,7 +1747,8 @@
         "phrase": "iceland",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "in",
@@ -1623,7 +1771,8 @@
         "phrase": "india",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "id",
@@ -1641,7 +1790,8 @@
         "phrase": "indonesia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ir",
@@ -1664,7 +1814,8 @@
         "phrase": "iran",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "iq",
@@ -1687,7 +1838,8 @@
         "phrase": "iraq",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ie",
@@ -1705,7 +1857,8 @@
         "phrase": "ireland",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "il",
@@ -1728,7 +1881,8 @@
         "phrase": "israel",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "it",
@@ -1751,7 +1905,8 @@
         "phrase": "italy",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "jm",
@@ -1769,7 +1924,8 @@
         "phrase": "jamaica",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "jp",
@@ -1787,7 +1943,8 @@
         "phrase": "japan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "jo",
@@ -1805,7 +1962,8 @@
         "phrase": "jordan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "kz",
@@ -1823,7 +1981,8 @@
         "phrase": "kazakhstan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ke",
@@ -1841,7 +2000,8 @@
         "phrase": "kenya",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ki",
@@ -1864,7 +2024,8 @@
         "phrase": "kiribati",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "kw",
@@ -1882,7 +2043,8 @@
         "phrase": "kuwait",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "kg",
@@ -1900,7 +2062,8 @@
         "phrase": "kyrgyzstan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "la",
@@ -1918,7 +2081,8 @@
         "phrase": "laos",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "lv",
@@ -1941,7 +2105,8 @@
         "phrase": "latvia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "lb",
@@ -1966,7 +2131,8 @@
         "phrase": "lebanon",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ls",
@@ -1984,7 +2150,8 @@
         "phrase": "lesotho",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "lr",
@@ -2002,7 +2169,8 @@
         "phrase": "liberia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ly",
@@ -2027,7 +2195,8 @@
         "phrase": "libya",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "li",
@@ -2045,7 +2214,8 @@
         "phrase": "liechtenstein",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "lt",
@@ -2063,7 +2233,8 @@
         "phrase": "lithuania",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "lu",
@@ -2086,7 +2257,8 @@
         "phrase": "luxembourg",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mg",
@@ -2111,7 +2283,8 @@
         "phrase": "madagascar",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mw",
@@ -2129,7 +2302,8 @@
         "phrase": "malawi",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "my",
@@ -2147,7 +2321,8 @@
         "phrase": "malaysia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mv",
@@ -2170,7 +2345,8 @@
         "phrase": "maldives",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ml",
@@ -2188,7 +2364,8 @@
         "phrase": "mali",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mt",
@@ -2211,7 +2388,8 @@
         "phrase": "malta",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mh",
@@ -2229,7 +2407,8 @@
         "phrase": "marshall islands",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mr",
@@ -2247,7 +2426,8 @@
         "phrase": "mauritania",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mu",
@@ -2265,7 +2445,8 @@
         "phrase": "mauritius",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mx",
@@ -2293,7 +2474,8 @@
         "phrase": "mexico",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "fm",
@@ -2311,6 +2493,28 @@
       {
         "answer": "Micronesia",
         "phrase": "micronesia",
+        "missingWords": []
+      }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "pally keer",
+        "phrase": "pally keer",
+        "missingWords": []
+      },
+      {
+        "answer": "pali keer",
+        "phrase": "pali keer",
+        "missingWords": []
+      },
+      {
+        "answer": "pali kir",
+        "phrase": "pali kir",
+        "missingWords": []
+      },
+      {
+        "answer": "pal lee keer",
+        "phrase": "pal lee keer",
         "missingWords": []
       }
     ]
@@ -2341,6 +2545,68 @@
         "phrase": "moldova",
         "missingWords": []
       }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "key she now",
+        "phrase": "key she now",
+        "missingWords": []
+      },
+      {
+        "answer": "chi shi now",
+        "phrase": "chi shi now",
+        "missingWords": []
+      },
+      {
+        "answer": "kish i now",
+        "phrase": "kish i now",
+        "missingWords": []
+      },
+      {
+        "answer": "kishi now",
+        "phrase": "kishi now",
+        "missingWords": []
+      },
+      {
+        "answer": "ki shi now",
+        "phrase": "ki shi now",
+        "missingWords": []
+      },
+      {
+        "answer": "chi si now",
+        "phrase": "chi si now",
+        "missingWords": []
+      },
+      {
+        "answer": "chi shin ow",
+        "phrase": "chi shin ow",
+        "missingWords": []
+      },
+      {
+        "answer": "key shin ow",
+        "phrase": "key shin ow",
+        "missingWords": []
+      },
+      {
+        "answer": "ki shi nau",
+        "phrase": "ki shi nau",
+        "missingWords": []
+      },
+      {
+        "answer": "chi shin au",
+        "phrase": "chi shin au",
+        "missingWords": []
+      },
+      {
+        "answer": "ki shee now",
+        "phrase": "ki shee now",
+        "missingWords": []
+      },
+      {
+        "answer": "chi shin now",
+        "phrase": "chi shin now",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2369,7 +2635,8 @@
         "phrase": "monaco",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mn",
@@ -2399,7 +2666,8 @@
         "phrase": "mongolia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "me",
@@ -2417,7 +2685,8 @@
         "phrase": "montenegro",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ma",
@@ -2435,7 +2704,8 @@
         "phrase": "morocco",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mz",
@@ -2453,7 +2723,8 @@
         "phrase": "mozambique",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mm",
@@ -2486,7 +2757,8 @@
         "phrase": "burma",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "na",
@@ -2502,6 +2774,33 @@
       {
         "answer": "Namibia",
         "phrase": "namibia",
+        "missingWords": []
+      }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "wind hook",
+        "phrase": "wind hook",
+        "missingWords": []
+      },
+      {
+        "answer": "wind hoek",
+        "phrase": "wind hoek",
+        "missingWords": []
+      },
+      {
+        "answer": "vind hook",
+        "phrase": "vind hook",
+        "missingWords": []
+      },
+      {
+        "answer": "wind hoke",
+        "phrase": "wind hoke",
+        "missingWords": []
+      },
+      {
+        "answer": "wind hoak",
+        "phrase": "wind hoak",
         "missingWords": []
       }
     ]
@@ -2531,6 +2830,28 @@
         "phrase": "nauru",
         "missingWords": []
       }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "yar ren",
+        "phrase": "yar ren",
+        "missingWords": []
+      },
+      {
+        "answer": "yar en",
+        "phrase": "yar en",
+        "missingWords": []
+      },
+      {
+        "answer": "ya ren",
+        "phrase": "ya ren",
+        "missingWords": []
+      },
+      {
+        "answer": "yaron",
+        "phrase": "yaron",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2554,7 +2875,8 @@
         "phrase": "nepal",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "nl",
@@ -2572,7 +2894,8 @@
         "phrase": "netherlands",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "nz",
@@ -2590,7 +2913,8 @@
         "phrase": "new zealand",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ni",
@@ -2608,7 +2932,8 @@
         "phrase": "nicaragua",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ne",
@@ -2626,7 +2951,8 @@
         "phrase": "niger",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ng",
@@ -2644,7 +2970,8 @@
         "phrase": "nigeria",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "kp",
@@ -2667,7 +2994,8 @@
         "phrase": "democratic peoples republic of korea",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "mk",
@@ -2685,7 +3013,8 @@
         "phrase": "north macedonia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "no",
@@ -2703,7 +3032,8 @@
         "phrase": "norway",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "om",
@@ -2728,7 +3058,8 @@
         "phrase": "oman",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "pk",
@@ -2746,7 +3077,8 @@
         "phrase": "pakistan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "pw",
@@ -2764,6 +3096,33 @@
       {
         "answer": "Palau",
         "phrase": "palau",
+        "missingWords": []
+      }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "en ger ul mud",
+        "phrase": "en ger ul mud",
+        "missingWords": []
+      },
+      {
+        "answer": "en jer ul mud",
+        "phrase": "en jer ul mud",
+        "missingWords": []
+      },
+      {
+        "answer": "ger ul mud",
+        "phrase": "ger ul mud",
+        "missingWords": []
+      },
+      {
+        "answer": "en ger all mud",
+        "phrase": "en ger all mud",
+        "missingWords": []
+      },
+      {
+        "answer": "en jer all mud",
+        "phrase": "en jer all mud",
         "missingWords": []
       }
     ]
@@ -2799,7 +3158,8 @@
         "phrase": "state of palestine",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "pa",
@@ -2822,7 +3182,8 @@
         "phrase": "panama",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "pg",
@@ -2840,7 +3201,8 @@
         "phrase": "papua new guinea",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "py",
@@ -2863,6 +3225,33 @@
         "phrase": "paraguay",
         "missingWords": []
       }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "as soon see own",
+        "phrase": "as soon see own",
+        "missingWords": []
+      },
+      {
+        "answer": "as soon see on",
+        "phrase": "as soon see on",
+        "missingWords": []
+      },
+      {
+        "answer": "ah soon see on",
+        "phrase": "ah soon see on",
+        "missingWords": []
+      },
+      {
+        "answer": "asun sion",
+        "phrase": "asun sion",
+        "missingWords": []
+      },
+      {
+        "answer": "a soon see own",
+        "phrase": "a soon see own",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2881,7 +3270,8 @@
         "phrase": "peru",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ph",
@@ -2899,7 +3289,8 @@
         "phrase": "philippines",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "pl",
@@ -2922,7 +3313,8 @@
         "phrase": "poland",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "pt",
@@ -2945,7 +3337,8 @@
         "phrase": "portugal",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "qa",
@@ -2963,7 +3356,8 @@
         "phrase": "qatar",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "cg",
@@ -2991,7 +3385,8 @@
         "phrase": "congo brazzaville",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ro",
@@ -3014,7 +3409,8 @@
         "phrase": "romania",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ru",
@@ -3037,7 +3433,8 @@
         "phrase": "russia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "rw",
@@ -3055,7 +3452,8 @@
         "phrase": "rwanda",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "kn",
@@ -3073,7 +3471,8 @@
         "phrase": "saint kitts and nevis",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "lc",
@@ -3091,7 +3490,8 @@
         "phrase": "saint lucia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "vc",
@@ -3109,7 +3509,8 @@
         "phrase": "saint vincent and the grenadines",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ws",
@@ -3127,7 +3528,8 @@
         "phrase": "samoa",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sm",
@@ -3150,7 +3552,8 @@
         "phrase": "san marino",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "st",
@@ -3173,7 +3576,8 @@
         "phrase": "sao tome and principe",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sa",
@@ -3191,7 +3595,8 @@
         "phrase": "saudi arabia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sn",
@@ -3209,7 +3614,8 @@
         "phrase": "senegal",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "rs",
@@ -3232,7 +3638,8 @@
         "phrase": "serbia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sc",
@@ -3250,7 +3657,8 @@
         "phrase": "seychelles",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sl",
@@ -3268,7 +3676,8 @@
         "phrase": "sierra leone",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sg",
@@ -3291,7 +3700,8 @@
         "phrase": "singapore",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sk",
@@ -3309,7 +3719,8 @@
         "phrase": "slovakia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "si",
@@ -3327,7 +3738,8 @@
         "phrase": "slovenia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sb",
@@ -3345,7 +3757,8 @@
         "phrase": "solomon islands",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "so",
@@ -3370,7 +3783,8 @@
         "phrase": "somalia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "za",
@@ -3398,7 +3812,8 @@
         "phrase": "south africa",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "kr",
@@ -3421,7 +3836,8 @@
         "phrase": "republic of korea",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ss",
@@ -3439,7 +3855,8 @@
         "phrase": "south sudan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "es",
@@ -3457,7 +3874,8 @@
         "phrase": "spain",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "lk",
@@ -3503,6 +3921,23 @@
         "phrase": "sri lanka",
         "missingWords": []
       }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "sri jayawardena pura kotte",
+        "phrase": "sri jayawardena pura kotte",
+        "missingWords": []
+      },
+      {
+        "answer": "sri jaya warden e pura kotte",
+        "phrase": "sri jaya warden e pura kotte",
+        "missingWords": []
+      },
+      {
+        "answer": "sri jaya warden a pura kotte",
+        "phrase": "sri jaya warden a pura kotte",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -3521,7 +3956,8 @@
         "phrase": "sudan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sr",
@@ -3539,7 +3975,8 @@
         "phrase": "suriname",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "se",
@@ -3557,7 +3994,8 @@
         "phrase": "sweden",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ch",
@@ -3580,7 +4018,8 @@
         "phrase": "switzerland",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "sy",
@@ -3605,7 +4044,8 @@
         "phrase": "syria",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "tj",
@@ -3623,7 +4063,8 @@
         "phrase": "tajikistan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "tz",
@@ -3641,7 +4082,8 @@
         "phrase": "tanzania",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "th",
@@ -3669,7 +4111,8 @@
         "phrase": "thailand",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "tl",
@@ -3697,7 +4140,8 @@
         "phrase": "east timor",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "tg",
@@ -3718,6 +4162,23 @@
       {
         "answer": "Togo",
         "phrase": "togo",
+        "missingWords": []
+      }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "lo me",
+        "phrase": "lo me",
+        "missingWords": []
+      },
+      {
+        "answer": "low may",
+        "phrase": "low may",
+        "missingWords": []
+      },
+      {
+        "answer": "lo may",
+        "phrase": "lo may",
         "missingWords": []
       }
     ]
@@ -3754,6 +4215,58 @@
         "phrase": "tonga",
         "missingWords": []
       }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "nuku a lofa",
+        "phrase": "nuku a lofa",
+        "missingWords": []
+      },
+      {
+        "answer": "nuku a lo fa",
+        "phrase": "nuku a lo fa",
+        "missingWords": []
+      },
+      {
+        "answer": "new koo a low fa",
+        "phrase": "new koo a low fa",
+        "missingWords": []
+      },
+      {
+        "answer": "new ku a lo fa",
+        "phrase": "new ku a lo fa",
+        "missingWords": []
+      },
+      {
+        "answer": "nu ku a lofa",
+        "phrase": "nu ku a lofa",
+        "missingWords": []
+      },
+      {
+        "answer": "nook oo a lofa",
+        "phrase": "nook oo a lofa",
+        "missingWords": []
+      },
+      {
+        "answer": "nook wah lofa",
+        "phrase": "nook wah lofa",
+        "missingWords": []
+      },
+      {
+        "answer": "nook wa lofa",
+        "phrase": "nook wa lofa",
+        "missingWords": []
+      },
+      {
+        "answer": "nook u a lofa",
+        "phrase": "nook u a lofa",
+        "missingWords": []
+      },
+      {
+        "answer": "nuk u a lofa",
+        "phrase": "nuk u a lofa",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -3772,7 +4285,8 @@
         "phrase": "trinidad and tobago",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "tn",
@@ -3790,7 +4304,8 @@
         "phrase": "tunisia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "tr",
@@ -3813,7 +4328,8 @@
         "phrase": "turkey",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "tm",
@@ -3845,7 +4361,8 @@
         "phrase": "turkmenistan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "tv",
@@ -3863,7 +4380,8 @@
         "phrase": "tuvalu",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ug",
@@ -3881,7 +4399,8 @@
         "phrase": "uganda",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ua",
@@ -3904,7 +4423,8 @@
         "phrase": "ukraine",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ae",
@@ -3932,7 +4452,8 @@
         "phrase": "u a e",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "gb",
@@ -3970,7 +4491,8 @@
         "phrase": "britain",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "us",
@@ -4033,7 +4555,8 @@
         "phrase": "america",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "uy",
@@ -4051,7 +4574,8 @@
         "phrase": "uruguay",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "uz",
@@ -4076,7 +4600,8 @@
         "phrase": "uzbekistan",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "vu",
@@ -4094,7 +4619,8 @@
         "phrase": "vanuatu",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "va",
@@ -4127,7 +4653,8 @@
         "phrase": "vatican",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ve",
@@ -4145,7 +4672,8 @@
         "phrase": "venezuela",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "vn",
@@ -4168,7 +4696,8 @@
         "phrase": "vietnam",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "ye",
@@ -4196,6 +4725,28 @@
         "phrase": "yemen",
         "missingWords": []
       }
+    ],
+    "speechPronunciations": [
+      {
+        "answer": "sana a",
+        "phrase": "sana a",
+        "missingWords": []
+      },
+      {
+        "answer": "sa na",
+        "phrase": "sa na",
+        "missingWords": []
+      },
+      {
+        "answer": "sana",
+        "phrase": "sana",
+        "missingWords": []
+      },
+      {
+        "answer": "san ah",
+        "phrase": "san ah",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -4214,7 +4765,8 @@
         "phrase": "zambia",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   },
   {
     "code": "zw",
@@ -4232,6 +4784,7 @@
         "phrase": "zimbabwe",
         "missingWords": []
       }
-    ]
+    ],
+    "speechPronunciations": []
   }
 ]

@@ -16,7 +16,9 @@ const limit = Number(process.env.BENCHMARK_LIMIT) || data.length;
 const focusOnly = process.env.BENCHMARK_FOCUS_ONLY === '1';
 const lookupOnly = process.env.BENCHMARK_LOOKUP_ONLY === '1';
 const offline = process.env.BENCHMARK_OFFLINE === '1';
-const countries = focusOnly || lookupOnly ? [] : data.slice(0, limit);
+const selectedCodes = process.env.BENCHMARK_COUNTRY_CODES?.split(',').filter(Boolean);
+const validationFixtures = process.env.BENCHMARK_PRONUNCIATION_FIXTURES;
+const countries = focusOnly || lookupOnly ? [] : data.filter(country => !selectedCodes || selectedCodes.includes(country.code)).slice(0, limit);
 const output = resolve('test-results');
 const profile = resolve(output, 'chrome-profile-' + Date.now());
 if (!existsSync(chrome)) throw new Error('Set CHROME_PATH to the installed Chrome executable.');
@@ -127,8 +129,8 @@ try {
   console.log('Simulated microphone:', microphone);
   if (microphone.verdict !== 'Correct') console.warn('Simulated microphone did not recognize Tokyo');
 
-  async function recognize(country, fixture) {
-    const file = resolve(fixtures, fixture + '.wav');
+  async function recognize(country, fixture, directory = fixtures) {
+    const file = resolve(directory, fixture + '.wav');
     if (!existsSync(file)) throw new Error('Missing fixture: ' + file);
     await evaluate("document.querySelector('#country').value=" + JSON.stringify(country.code) +
       ";document.querySelector('#country').dispatchEvent(new Event('change'))");
@@ -192,9 +194,23 @@ try {
     const typed = await evaluate("document.querySelector('#lookup-text').value='Sri Lanka';document.querySelector('#lookup-submit').click();document.querySelector('#lookup-answer').textContent");
     lookupTests.push({ mode: 'typed lookup-capital', fixture: 'Sri Lanka', expected: sriLankaCountry.capital, actual: typed });
   }
+  const validationTests = [];
+  if (validationFixtures) {
+    const positives = ['bi', 'cm', 'sz', 'fm', 'md', 'nr', 'pw', 'py', 'tg', 'to', 'ye', 'lk'].map(code => [code, code + '-fast', true]);
+    const cases = [...positives, ['md', 'md-ascii', true], ['md', 'md-alt', true],
+      ['lk', 'lk-colombo', false], ['lk', 'negative-london', false], ['jp', 'negative-two', false],
+      ['to', 'negative-kuala', false], ['nr', 'negative-tehran', false], ['bi', 'negative-unknown', false],
+      ['cm', 'negative-yaounde-mb', false], ['sz', 'negative-yaounde-mb', false]];
+    for (const [code, fixture, shouldAccept] of cases) {
+      const result = await recognize(data.find(country => country.code === code), fixture, validationFixtures);
+      const passed = (result.verdict === 'Correct') === shouldAccept;
+      validationTests.push({ fixture, shouldAccept, passed, ...result });
+      console.log('Pronunciation validation:', fixture, '→', result.transcript, result.verdict, passed ? 'PASS' : 'FAIL');
+    }
+  }
   const externalRequests = requests.filter(url => !url.startsWith(baseUrl) && !url.startsWith('blob:') && !url.startsWith('data:'));
-  const report = { model: modelId, startup, microphone, results, focus, lookupTests, externalRequests, offline };
-  const reportName = 'speech-benchmark-' + modelId + (lookupOnly ? '-lookup' : focusOnly ? '-focus' : '') + (offline ? '-offline' : '') + '.json';
+  const report = { model: modelId, startup, microphone, results, focus, lookupTests, validationTests, externalRequests, offline };
+  const reportName = 'speech-benchmark-' + modelId + (lookupOnly ? '-lookup' : focusOnly ? '-focus' : selectedCodes ? '-selected' : '') + (validationFixtures ? '-pronunciations' : '') + (offline ? '-offline' : '') + '.json';
   await writeFile(resolve(output, reportName), JSON.stringify(report, null, 2) + '\n');
   console.log('Report saved to test-results/' + reportName);
   if (externalRequests.length) throw new Error('Unexpected external app requests: ' + externalRequests.join(', '));
