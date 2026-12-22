@@ -54,11 +54,20 @@ export class SpeechEngine {
       gain.gain.value = 0;
       recognizer = this.recognizer(context.sampleRate, grammar, callbacks.partial, callbacks.result);
       let stopped = false;
+      let pendingReplies = 0;
+      let flushComplete;
+      const received = () => {
+        pendingReplies--;
+        if (pendingReplies === 0) flushComplete?.();
+      };
+      recognizer.on('partialresult', received);
+      recognizer.on('result', received);
       node.port.onmessage = ({ data }) => {
         if (stopped) return;
         let sum = 0;
         for (const sample of data) sum += sample * sample;
         callbacks.level(Math.min(1, Math.sqrt(sum / data.length) * 4));
+        pendingReplies++;
         recognizer.acceptWaveformFloat(data, context.sampleRate);
       };
       source.connect(node).connect(gain).connect(context.destination);
@@ -71,11 +80,19 @@ export class SpeechEngine {
         node.disconnect();
         stream.getTracks().forEach(track => track.stop());
         await context.close();
-        recognizer.retrieveFinalResult();
-        // The worker returns a final result asynchronously. Allow it before disposal.
-        await new Promise(resolve => setTimeout(resolve, 700));
-        recognizer.remove();
-        callbacks.level(0);
+        let timeout;
+        try {
+          await new Promise((resolve, reject) => {
+            flushComplete = resolve;
+            timeout = setTimeout(() => reject(new Error('Speech recognition timed out.')), 30000);
+            pendingReplies++;
+            recognizer.retrieveFinalResult();
+          });
+        } finally {
+          clearTimeout(timeout);
+          recognizer.remove();
+          callbacks.level(0);
+        }
       };
       for (const track of stream.getTracks()) track.addEventListener('ended', callbacks.disconnected, { once: true });
       return { stop };
@@ -91,15 +108,29 @@ export class SpeechEngine {
     const context = new OfflineAudioContext(1, 1, 16000);
     const buffer = await context.decodeAudioData(await file.arrayBuffer());
     const recognizer = this.recognizer(buffer.sampleRate, grammar, callbacks.partial, callbacks.result);
+    let timeout;
     try {
       const channel = buffer.getChannelData(0);
+      // Vosk emits one partial or final event per submitted chunk and one for the flush.
+      // Wait for every reply so a slower model cannot lose the end of an utterance.
+      const expectedReplies = Math.ceil(channel.length / 2048) + 2;
+      let replies = 0;
+      const finished = new Promise((resolve, reject) => {
+        timeout = setTimeout(() => reject(new Error('Speech recognition timed out.')), 30000);
+        const received = () => {
+          if (++replies === expectedReplies) resolve();
+        };
+        recognizer.on('partialresult', received);
+        recognizer.on('result', received);
+      });
       for (let offset = 0; offset < channel.length; offset += 2048) {
         recognizer.acceptWaveformFloat(channel.subarray(offset, offset + 2048), buffer.sampleRate);
       }
       recognizer.acceptWaveformFloat(new Float32Array(16000), buffer.sampleRate);
       recognizer.retrieveFinalResult();
-      await new Promise(resolve => setTimeout(resolve, 1500));
+      await finished;
     } finally {
+      clearTimeout(timeout);
       recognizer.remove();
     }
   }

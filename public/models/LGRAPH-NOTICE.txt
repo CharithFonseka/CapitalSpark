@@ -1,0 +1,6 @@
+Optional Vosk US English model: vosk-model-en-us-0.22-lgraph
+Source: https://alphacephei.com/vosk/models/vosk-model-en-us-0.22-lgraph.zip
+License: Apache License 2.0 (see APACHE-2.0.txt).
+Original ZIP SHA-256: D9838B4AAA82A75C4A17F5ACA300EACA129AAAB2A7CBF951BAFBB500EB9C4334
+The model is based on the Appen Kaldi model; see its included README.
+The installer only repackages the official ZIP as a gzipped tar archive for Vosk Browser.

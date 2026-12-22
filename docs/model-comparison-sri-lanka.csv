@@ -1,0 +1,8 @@
+"spoken","should_accept","small_transcript","small_verdict","lgraph_transcript","lgraph_verdict"
+"Sri Jayawardenepura Kotte","True","[unk]","No recognized answer","st [unk] kotte","Correct"
+"Kotte","True","khartoum","Wrong","kotte","Correct"
+"Sri Jayewardenepura Kotte","True","[unk]","No recognized answer","st georges port kotte","Wrong"
+"Sri Jayawardhanapura Kotte","True","[unk]","No recognized answer","st [unk] kotte","Correct"
+"Sri Jayawardenapura Kotte","True","[unk]","No recognized answer","st [unk] kotte","Correct"
+"It is Kotte","True","it is khartoum","Wrong","it is kotte","Correct"
+"Colombo","False","[unk]","No recognized answer","[unk]","No recognized answer"

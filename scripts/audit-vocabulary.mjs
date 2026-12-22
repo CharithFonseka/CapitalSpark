@@ -2,7 +2,8 @@ import fs from 'node:fs';
 import { normalize } from '../src/answers.js';
 
 const graphPath = process.argv[2];
-if (!graphPath) throw new Error('Usage: node scripts/audit-vocabulary.mjs path/to/graph/Gr.fst');
+const outputPath = process.argv[3] || new URL('../public/vocabulary-report.json', import.meta.url);
+if (!graphPath) throw new Error('Usage: node scripts/audit-vocabulary.mjs path/to/graph/Gr.fst [output.json]');
 const graph = fs.readFileSync(graphPath);
 const countries = JSON.parse(fs.readFileSync(new URL('../public/countries.json', import.meta.url), 'utf8'));
 
@@ -23,7 +24,7 @@ const report = countries.map(country => ({
     missingWords: normalize(answer).split(' ').filter(word => !containsWord(word)),
   })),
 }));
-fs.writeFileSync(new URL('../public/vocabulary-report.json', import.meta.url), JSON.stringify(report, null, 2) + '\n');
+fs.writeFileSync(outputPath, JSON.stringify(report, null, 2) + '\n');
 const unsupported = report.filter(country => country.answers.every(answer => answer.missingWords.length));
 console.log(report.length + ' countries checked; ' + unsupported.length + ' have no complete answer in the graph vocabulary.');
 console.log(unsupported.map(country => country.name + ': ' + country.answers[0].missingWords.join(', ')).join('\n'));

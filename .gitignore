@@ -3,3 +3,4 @@ dist/
 *.log
 .vite/
 test-results/
+public/models/vosk-model-en-us-0.22-lgraph.tar.gz

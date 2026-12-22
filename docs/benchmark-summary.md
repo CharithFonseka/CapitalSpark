@@ -1,5 +1,7 @@
 # Initial browser benchmark results
 
+For the subsequent matched benchmark of the small and larger models, see [Offline Vosk English model comparison](model-comparison.md).
+
 Date: 21 December 2026. Environment: Windows, Chrome headless, Vosk Browser 0.0.8, Vosk small US English model 0.15, Vite production build served on localhost. Synthetic speech was generated with Microsoft's Zira Desktop voice at 16 kHz mono, one WAV for each of the 195 primary capital names.
 
 | Measure | Observed result |

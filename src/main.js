@@ -1,6 +1,7 @@
 import './style.css';
 import { buildGrammar, createMatcher } from './answers.js';
 import { SpeechEngine } from './speech.js';
+import { models } from './models.js';
 
 const $ = id => document.getElementById(id);
 const engine = new SpeechEngine();
@@ -8,6 +9,16 @@ let countries = [], vocabulary = new Map(), grammar, match, active = false, read
 let history = [], transcript = [], started = 0;
 const base = import.meta.env.BASE_URL;
 const current = () => countries.find(country => country.code === $('country').value);
+const requestedModel = new URLSearchParams(location.search).get('model');
+const modelId = Object.hasOwn(models, requestedModel) ? requestedModel : 'small';
+const selectedModel = models[modelId];
+for (const [id, model] of Object.entries(models)) $('model-select').add(new Option(model.name, id));
+$('model-select').value = modelId;
+$('model-select').addEventListener('change', () => {
+  const url = new URL(location.href);
+  url.searchParams.set('model', $('model-select').value);
+  location.href = url.href;
+});
 
 function controls() {
   for (const id of ['country', 'random', 'next']) $(id).disabled = active || !grammar;
@@ -16,6 +27,7 @@ function controls() {
   $('audio').disabled = !ready || active;
   $('run-file').disabled = !ready || active || !$('audio').files.length;
   $('stop').disabled = !recording;
+  $('model-select').disabled = active;
 }
 
 function displayCountry() {
@@ -46,7 +58,7 @@ async function load() {
       const response = await fetch(base + 'countries.json');
       if (!response.ok) throw new Error('Cannot load country dataset.');
       countries = (await response.json()).filter(country => country.enabled);
-      const vocabularyResponse = await fetch(base + 'vocabulary-report.json');
+      const vocabularyResponse = await fetch(base + selectedModel.vocabulary);
       if (!vocabularyResponse.ok) throw new Error('Cannot load model vocabulary report.');
       vocabulary = new Map((await vocabularyResponse.json()).map(record => [record.code, record]));
       const unsupported = new Set([...vocabulary.values()].flatMap(record => record.answers.filter(answer => answer.missingWords.length).map(answer => answer.phrase)));
@@ -58,7 +70,13 @@ async function load() {
       displayCountry();
       controls();
     }
-    const seconds = await engine.load(base + 'models/vosk-model-small-en-us-0.15.tar.gz', status => $('model-status').textContent = status);
+    if (selectedModel.optional) {
+      const response = await fetch(base + selectedModel.archive, { method: 'HEAD' });
+      if (!response.ok || response.headers.get('content-type')?.includes('text/html')) {
+        throw new Error('Install the optional model using the setup script before rebuilding.');
+      }
+    }
+    const seconds = await engine.load(base + selectedModel.archive, status => $('model-status').textContent = status);
     $('model-status').textContent = 'Model ready · ' + seconds.toFixed(1) + ' s · ' + countries.length + ' countries';
     ready = true;
   } catch (error) {

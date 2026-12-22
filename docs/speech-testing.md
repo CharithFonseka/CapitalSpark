@@ -6,7 +6,7 @@ This milestone tests local Vosk inference with all country and capital data, rat
 
 ## Recorded results
 
-See [initial browser benchmark and model decision](benchmark-summary.md) for measured results and the full CSV.
+See [initial browser benchmark and model decision](benchmark-summary.md) for the original small-model results and the [model comparison](model-comparison.md) for the matched 195-country benchmarks and dedicated Sri Lanka trials.
 
 ## Test types
 
@@ -25,7 +25,18 @@ npm run build
 npm run benchmark
 ```
 
-The benchmark opens an isolated headless Chrome profile, blocks HTTPS network requests at the test page, tests the actual microphone path with a fake audio device, and feeds one synthetic sample for each country into the speech lab. The JSON report is written to test-results/speech-benchmark.json. Set CHROME_PATH if Chrome is installed in a different location. Set BENCHMARK_LIMIT for a smaller smoke run, or FIXTURE_DIR to use another synthetic fixture directory. The browser profile and generated WAV files are test artifacts ignored by Git. The full benchmark takes several minutes.
+The benchmark opens an isolated headless Chrome profile, blocks HTTPS network requests at the test page, tests the actual microphone path with a fake audio device, and feeds one synthetic sample for each country into the speech lab. The JSON report is written to `test-results/speech-benchmark-small.json`. Set `CHROME_PATH` if Chrome is installed in a different location. Set `BENCHMARK_LIMIT` for a smaller country smoke run, or `FIXTURE_DIR` to use another synthetic fixture directory. The browser profile and generated WAV files are test artifacts ignored by Git. The full benchmark takes several minutes and includes seven additional Sri Lanka trials.
+
+To test the larger model against the same WAV files:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/install-lgraph-model.ps1
+npm run build
+$env:BENCHMARK_MODEL = 'lgraph'
+npm run benchmark
+```
+
+The larger model produces `test-results/speech-benchmark-lgraph.json`. Use `BENCHMARK_FOCUS_ONLY=1` to run just the Sri Lanka speech trials and simulated microphone, or set `BENCHMARK_MODEL=small` to select the original model. If reusing fixtures generated before the Sri Lanka extensions were added, run `scripts/generate-speech-fixtures.ps1 -OutputDirectory <fixture-directory> -FocusOnly` to generate the additional test cases while retaining the existing canonical capital file.
 
 ## Model vocabulary findings
 

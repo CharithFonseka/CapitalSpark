@@ -16,6 +16,18 @@ npm ci
 
 The country dataset, flags and approximately 40 MB Vosk model are already included in the repository. No runtime API key or model download is required.
 
+### Optional larger English model
+
+The speech lab also supports Vosk's `vosk-model-en-us-0.22-lgraph` dynamic-graph model. Install it once while connected, then run the app locally:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/install-lgraph-model.ps1
+npm run build
+npm run preview -- --port 4173
+```
+
+Select **US English 0.22 dynamic graph** from the Recognition model menu, or open `http://127.0.0.1:4173/?model=lgraph`. The small model remains the default for a fresh clone. The installer checks the downloaded archive's SHA-256, repackages it for Vosk Browser and generates its vocabulary report. It also accepts `-Archive C:\path\to\vosk-model-en-us-0.22-lgraph.zip` for installation from an existing local ZIP. The larger archive is approximately 125 MiB and is installed locally instead of stored as a large Git object. After the one-time installation and build, both model choices run without an internet connection.
+
 For development:
 
 ```bash
@@ -63,12 +75,12 @@ countries.json + vocabulary-report.json ── grammar + matcher ── test ver
 
 The full master set has 195 records and 195 local flag SVGs. See [Country dataset documentation](docs/country-data.md).
 
-For speech recognition, a **dictionary entry is necessary but insufficient for accurate recognition**. The included [vocabulary report](public/vocabulary-report.json) audits every answer against the embedded word symbols in the model. A warning is shown when a country's canonical answer or aliases contain missing words. Fourteen countries have no complete answer in the selected model vocabulary. In particular, the Sri Lanka capital and Kotte are missing. Unsupported phrases are withheld from the restricted grammar to avoid partial phrases becoming misleading matches. The full reference dataset stays available to the operator and future models.
+For speech recognition, a dictionary entry is necessary for the constrained grammar, and actual pronunciation accuracy still requires testing. The [small model vocabulary report](public/vocabulary-report.json) and [dynamic-graph vocabulary report](public/vocabulary-report-lgraph.json) audit every answer against the respective model's embedded word symbols. The small model lacks a complete answer for fourteen countries; the dynamic-graph model reduces that count to five. Sri Lanka's short alias Kotte is present in the larger model's dictionary. The longer capital names still contain an unavailable word. The interface shows a model-specific warning and withholds unsupported phrases from the grammar. All 195 countries remain available in the reference dataset.
 
 The audit is reproducible from the downloaded model graph:
 
 ```bash
-node scripts/audit-vocabulary.mjs /path/to/extracted/model/graph/Gr.fst
+node scripts/audit-vocabulary.mjs /path/to/extracted/model/graph/Gr.fst public/vocabulary-report-lgraph.json
 ```
 
 The prototype will help decide whether the small model is suitable, additional model vocabulary is required, or the documented local speech service fallback is needed. Model training and alternative backends are not included in this milestone.
@@ -82,7 +94,7 @@ npm test
 npm run build
 ```
 
-For browser recognition evidence and procedures, see [Speech recognition testing](docs/speech-testing.md) and the [initial benchmark results](docs/benchmark-summary.md). The full synthetic benchmark accepted 175 of 195 answers (89.74%); live child speech accuracy remains to be measured.
+For browser recognition evidence and procedures, see [Speech recognition testing](docs/speech-testing.md), the [initial benchmark results](docs/benchmark-summary.md) and the [side-by-side model comparison](docs/model-comparison.md). On the matched synthetic benchmark, the dynamic-graph model accepted 184 of 195 answers (94.36%), compared with 174 of 195 (89.23%) for the small model. Live child speech accuracy and live endpoint latency remain to be measured.
 
 ## Project structure
 

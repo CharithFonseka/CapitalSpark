@@ -41,3 +41,12 @@ test('vocabulary report covers the exact dataset', () => {
   assert.equal(report.find(country => country.code === 'lk').answers.every(answer => answer.missingWords.length > 0), true);
   assert.equal(report.find(country => country.code === 'jp').answers[0].missingWords.length, 0);
 });
+test('dynamic-graph vocabulary report covers all countries and supports Kotte', () => {
+  const report = JSON.parse(readFileSync(new URL('../public/vocabulary-report-lgraph.json', import.meta.url)));
+  assert.equal(report.length, 195);
+  assert.deepEqual(report.map(country => country.code).sort(), countries.map(country => country.code).sort());
+  const sriLanka = report.find(country => country.code === 'lk');
+  assert.equal(sriLanka.answers.find(answer => answer.answer === 'Kotte').missingWords.length, 0);
+  assert.ok(sriLanka.answers[0].missingWords.includes('jayawardenepura'));
+  assert.equal(report.filter(country => country.answers.every(answer => answer.missingWords.length)).length, 5);
+});

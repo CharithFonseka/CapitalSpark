@@ -99,6 +99,15 @@ h3 {
   min-width: 220px;
 }
 
+.status label {
+  margin-top: 0;
+}
+
+.status [role="status"] {
+  display: block;
+  margin-top: 10px;
+}
+
 .layout {
   display: grid;
   grid-template-columns: 1fr 1fr;
