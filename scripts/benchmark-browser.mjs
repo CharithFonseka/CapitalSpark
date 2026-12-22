@@ -14,7 +14,8 @@ if (!Object.hasOwn(models, modelId)) throw new Error('Unknown BENCHMARK_MODEL: '
 const vocabulary = JSON.parse(await readFile('public/' + models[modelId].vocabulary, 'utf8'));
 const limit = Number(process.env.BENCHMARK_LIMIT) || data.length;
 const focusOnly = process.env.BENCHMARK_FOCUS_ONLY === '1';
-const countries = focusOnly ? [] : data.slice(0, limit);
+const lookupOnly = process.env.BENCHMARK_LOOKUP_ONLY === '1';
+const countries = focusOnly || lookupOnly ? [] : data.slice(0, limit);
 const output = resolve('test-results');
 const profile = resolve(output, 'chrome-profile-' + Date.now());
 if (!existsSync(chrome)) throw new Error('Set CHROME_PATH to the installed Chrome executable.');
@@ -127,7 +128,7 @@ try {
     await call('DOM.setFileInputFiles', { nodeId, files: [file] });
     await evaluate("document.querySelector('#run-file').click()");
     await until(() => evaluate("!document.querySelector('#run-file').disabled"), 45000);
-    const result = await evaluate("({transcript:document.querySelector('#final').textContent, verdict:document.querySelector('#verdict').textContent, elapsed:document.querySelector('#elapsed').textContent})");
+    const result = await evaluate("({transcript:document.querySelector('#final').textContent, verdict:document.querySelector('#verdict').textContent, elapsed:document.querySelector('#elapsed').textContent, lookupAnswer:document.querySelector('#lookup-result').hidden ? '' : document.querySelector('#lookup-answer').textContent})");
     return { code: country.code, country: country.name, expected: country.capital, ...result };
   }
 
@@ -149,17 +150,46 @@ try {
     ['lk-colombo', 'Colombo', false]
   ];
   const focus = [];
-  for (const [fixture, spoken, shouldAccept] of focusCases) {
+  for (const [fixture, spoken, shouldAccept] of lookupOnly ? [] : focusCases) {
     const result = await recognize(sriLankaCountry, fixture);
     focus.push({ spoken, shouldAccept, ...result });
     console.log('Sri Lanka:', spoken, '→', result.transcript, '(' + result.verdict + ')');
   }
+  const lookupTests = [];
+  if (lookupOnly) {
+    const setMode = mode => evaluate("document.querySelector('#mode').value=" + JSON.stringify(mode) + ";document.querySelector('#mode').dispatchEvent(new Event('change'))");
+    await evaluate("document.querySelector('#speak-result').checked=false");
+    for (const [mode, code, fixture, expected] of [
+      ['lookup-capital', 'lk', 'country-lk', sriLankaCountry.capital],
+      ['lookup-capital', 'jp', 'country-jp', 'Tokyo'],
+      ['lookup-country', 'lk', 'lk-kotte', 'Sri Lanka'],
+      ['lookup-country', 'jp', 'jp', 'Japan'],
+      ['lookup-country', 'gb', 'gb', 'United Kingdom'],
+      ['quiz-country', 'lk', 'country-lk', 'Correct'],
+      ['quiz-country', 'jp', 'country-in', 'Wrong']
+    ]) {
+      await setMode(mode);
+      const result = await recognize(data.find(country => country.code === code), fixture);
+      const actual = mode.startsWith('lookup') ? result.lookupAnswer : result.verdict;
+      lookupTests.push({ ...result, mode, fixture, expected, actual });
+      console.log(mode, fixture, '→', actual, '(' + result.transcript + ')');
+    }
+    await setMode('lookup-country');
+    for (const [input, expected] of [['Sri Jayawardenepura Kotte', 'Sri Lanka'], ['Kotte', 'Sri Lanka'], ['Belmopan', 'Belize'], ['Colombo', '']]) {
+      const actual = await evaluate("document.querySelector('#lookup-text').value=" + JSON.stringify(input) + ";document.querySelector('#lookup-submit').click();document.querySelector('#lookup-result').hidden?'':document.querySelector('#lookup-answer').textContent");
+      lookupTests.push({ mode: 'typed lookup-country', fixture: input, expected, actual });
+    }
+    await setMode('lookup-capital');
+    const typed = await evaluate("document.querySelector('#lookup-text').value='Sri Lanka';document.querySelector('#lookup-submit').click();document.querySelector('#lookup-answer').textContent");
+    lookupTests.push({ mode: 'typed lookup-capital', fixture: 'Sri Lanka', expected: sriLankaCountry.capital, actual: typed });
+  }
   const externalRequests = requests.filter(url => !url.startsWith(baseUrl) && !url.startsWith('blob:') && !url.startsWith('data:'));
-  const report = { model: modelId, startup, microphone, results, focus, externalRequests };
-  const reportName = 'speech-benchmark-' + modelId + (focusOnly ? '-focus' : '') + '.json';
+  const report = { model: modelId, startup, microphone, results, focus, lookupTests, externalRequests };
+  const reportName = 'speech-benchmark-' + modelId + (lookupOnly ? '-lookup' : focusOnly ? '-focus' : '') + '.json';
   await writeFile(resolve(output, reportName), JSON.stringify(report, null, 2) + '\n');
   console.log('Report saved to test-results/' + reportName);
   if (externalRequests.length) throw new Error('Unexpected external app requests: ' + externalRequests.join(', '));
+  if (lookupTests.some(test => test.actual !== test.expected)) throw new Error('Lookup smoke test contained failures');
 } finally {
   socket?.close();
   browser.kill();

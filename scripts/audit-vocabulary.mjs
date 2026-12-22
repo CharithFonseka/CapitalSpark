@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { normalize } from '../src/answers.js';
+import { normalize, answerNames } from '../src/answers.js';
 
 const graphPath = process.argv[2];
 const outputPath = process.argv[3] || new URL('../public/vocabulary-report.json', import.meta.url);
@@ -15,16 +15,21 @@ function containsWord(word) {
   return graph.includes(Buffer.concat([length, bytes]));
 }
 
+const audit = names => names.map(answer => ({
+  answer,
+  phrase: normalize(answer),
+  missingWords: normalize(answer).split(' ').filter(word => !containsWord(word)),
+}));
+
 const report = countries.map(country => ({
   code: country.code,
   name: country.name,
-  answers: [country.capital, ...country.aliases].map(answer => ({
-    answer,
-    phrase: normalize(answer),
-    missingWords: normalize(answer).split(' ').filter(word => !containsWord(word)),
-  })),
+  answers: audit(answerNames(country)),
+  countryAnswers: audit(answerNames(country, 'country')),
 }));
 fs.writeFileSync(outputPath, JSON.stringify(report, null, 2) + '\n');
 const unsupported = report.filter(country => country.answers.every(answer => answer.missingWords.length));
 console.log(report.length + ' countries checked; ' + unsupported.length + ' have no complete answer in the graph vocabulary.');
 console.log(unsupported.map(country => country.name + ': ' + country.answers[0].missingWords.join(', ')).join('\n'));
+const unsupportedCountries = report.filter(country => country.countryAnswers.every(answer => answer.missingWords.length));
+console.log(unsupportedCountries.length + ' countries have no complete country-name answer in the graph vocabulary.');

@@ -1,6 +1,6 @@
 # CapitalSpark
 
-CapitalSpark is an offline-first, voice-based capital quiz designed for an exhibition. This repository currently implements milestone 1, the **speech recognition prototype**. The purpose is to test whether the model can identify capital names reliably before building the game, host controls, and separate audience display.
+CapitalSpark is an offline-first, voice-based country and capital quiz designed for an exhibition. This repository currently implements the **speech recognition prototype**, including quizzes and voice lookup in both directions.
 
 ## Quick start
 
@@ -46,11 +46,20 @@ On Windows, double-click **start.bat** after installation to build and launch th
 ## Using the speech lab
 
 1. Wait for **Model ready** and note the reported startup time.
-2. Choose one of the 195 countries. The expected answer, flag, aliases and vocabulary warning are displayed.
-3. Click **Start listening**, grant microphone permission, and speak the capital. The default listening window is 10 seconds. Stop early when finished or allow the timer to finish.
+2. Select a mode. In a quiz, choose one of the 195 countries or capitals. The expected answer, flag, aliases and model vocabulary warning appear.
+3. Click **Start listening**, grant microphone permission, and speak the answer or lookup name. The default listening window is 10 seconds. Stop early when finished or allow the timer to finish.
 4. Inspect the partial transcript, final transcript and diagnostic verdict. Use the microphone level meter to check the input. Refresh the microphone list after the first permission prompt to see device labels.
 5. Choose an existing WAV or other browser-decodable audio file to repeat a test with the same speech.
 6. Export the test history as CSV to compare models, pronunciations and microphone conditions. The history is held in memory until the page is closed or cleared.
+
+| Mode | Example input | Result |
+|---|---|---|
+| Quiz · Country to capital | Question: Japan, answer: Tokyo | Correct |
+| Quiz · Capital to country | Question: Tokyo, answer: Japan | Correct |
+| Voice lookup · Say country, get capital | Sri Lanka | Sri Jayawardenepura Kotte |
+| Voice lookup · Say capital, get country | Kotte | Sri Lanka |
+
+Voice lookup requires no question selection. It displays the corresponding name and flag, and can speak the result aloud using an installed local English voice. Use the dynamic-graph model for spoken Kotte. You can also type any country or accepted capital name to look it up even when a name is missing from the speech model vocabulary. Ambiguous spoken or typed names are flagged for clarification. A typed lookup of Colombo does not match Sri Lanka's accepted capital list.
 
 The prototype evaluates the transcript at the end of the listening window. It does not automatically resolve questions while the child speaks. It does not save microphone recordings or send audio anywhere. Do not include children's names or personal information in exported test data.
 
@@ -68,7 +77,7 @@ countries.json + vocabulary-report.json ── grammar + matcher ── test ver
 - Vosk Browser 0.0.8 runs the small US English model in a worker using WebAssembly.
 - The microphone input is processed in memory, with native mono audio and 16 kHz requested.
 - One recognizer is created per test and released after use. The model is reused.
-- The grammar contains the supported capital and alias phrases, common answer prefixes and unknown token.
+- The grammar adapts to the selected direction. It contains supported country or capital names and aliases, common answer prefixes and the unknown token.
 - Model files, data and SVG flags are served from the same local origin.
 
 ## Country data and model vocabulary

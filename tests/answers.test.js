@@ -1,7 +1,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { buildGrammar, createMatcher, normalize } from '../src/answers.js';
+import { answerNames, buildGrammar, createMatcher, createResolver, normalize } from '../src/answers.js';
 
 const countries = JSON.parse(readFileSync(new URL('../public/countries.json', import.meta.url)));
 const match = createMatcher(countries);
@@ -49,4 +49,36 @@ test('dynamic-graph vocabulary report covers all countries and supports Kotte', 
   assert.equal(sriLanka.answers.find(answer => answer.answer === 'Kotte').missingWords.length, 0);
   assert.ok(sriLanka.answers[0].missingWords.includes('jayawardenepura'));
   assert.equal(report.filter(country => country.answers.every(answer => answer.missingWords.length)).length, 5);
+});
+test('both lookup directions resolve all 195 canonical names and accepted aliases', () => {
+  for (const kind of ['country', 'capital']) {
+    const resolve = createResolver(countries, kind);
+    for (const country of countries) {
+      for (const name of answerNames(country, kind)) {
+        const result = resolve(name);
+        assert.equal(result.status, 'matched', name);
+        assert.deepEqual(result.matches, [country.code], name);
+      }
+    }
+  }
+});
+test('reverse quiz recognizes country aliases and rejects other or multiple countries', () => {
+  const countryMatch = createMatcher(countries, 'country');
+  assert.equal(countryMatch('Sri Lanka', 'lk').verdict, 'correct');
+  assert.equal(countryMatch('It is the United States of America', 'us').verdict, 'correct');
+  assert.equal(countryMatch('UK', 'gb').verdict, 'correct');
+  assert.equal(countryMatch('India', 'lk').verdict, 'wrong');
+  assert.equal(countryMatch('Sri Lanka or India', 'lk').verdict, 'wrong');
+  assert.equal(createResolver(countries)('Tokyo and London').status, 'ambiguous');
+  assert.equal(createResolver(countries)('Colombo').status, 'unmatched');
+  assert.equal(createResolver(countries)('Kotte').matches[0], 'lk');
+  assert.equal(createResolver(countries)('Cape Town and Pretoria').matches[0], 'za');
+});
+test('both models provide a country-name vocabulary report for every country', () => {
+  for (const filename of ['vocabulary-report.json', 'vocabulary-report-lgraph.json']) {
+    const report = JSON.parse(readFileSync(new URL('../public/' + filename, import.meta.url)));
+    assert.equal(report.length, 195);
+    assert.ok(report.every(country => country.countryAnswers.some(answer => !answer.missingWords.length)));
+    assert.ok(buildGrammar(countries, 'country').includes('sri lanka'));
+  }
 });

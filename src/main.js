@@ -1,14 +1,21 @@
 import './style.css';
-import { buildGrammar, createMatcher } from './answers.js';
+import { answerNames, buildGrammar, createMatcher, createResolver } from './answers.js';
 import { SpeechEngine } from './speech.js';
 import { models } from './models.js';
 
 const $ = id => document.getElementById(id);
 const engine = new SpeechEngine();
-let countries = [], vocabulary = new Map(), grammar, match, active = false, ready = false, recording, timer;
+let countries = [], vocabulary = new Map(), grammar, match, resolveName, active = false, ready = false, recording, timer;
 let history = [], transcript = [], started = 0;
 const base = import.meta.env.BASE_URL;
 const current = () => countries.find(country => country.code === $('country').value);
+const modes = {
+  'quiz-capital': { kind: 'capital', lookup: false, description: 'Choose a country and speak its capital.' },
+  'quiz-country': { kind: 'country', lookup: false, description: 'Choose a capital and speak its country.' },
+  'lookup-capital': { kind: 'country', lookup: true, description: 'Say or type a country name to find its capital.' },
+  'lookup-country': { kind: 'capital', lookup: true, description: 'Say or type a capital name to find its country.' }
+};
+const mode = () => modes[$('mode').value];
 const requestedModel = new URLSearchParams(location.search).get('model');
 const modelId = Object.hasOwn(models, requestedModel) ? requestedModel : 'small';
 const selectedModel = models[modelId];
@@ -28,25 +35,65 @@ function controls() {
   $('run-file').disabled = !ready || active || !$('audio').files.length;
   $('stop').disabled = !recording;
   $('model-select').disabled = active;
+  $('mode').disabled = active || !grammar;
+  $('lookup-submit').disabled = active || !resolveName;
+  $('lookup-text').disabled = active || !resolveName;
 }
 
 function displayCountry() {
   const country = current();
+  if (!country) return;
   $('country-name').textContent = country.name;
   $('capital').textContent = country.capital;
+  const countryAnswer = mode().kind === 'country';
+  $('question-prompt').textContent = countryAnswer ? country.capital : country.name;
+  $('expected-answer').textContent = countryAnswer ? country.name : country.capital;
   $('flag').src = base + country.flag;
   $('flag').alt = country.name + ' flag';
-  $('aliases').textContent = country.aliases.length ? 'Accepted alternatives: ' + country.aliases.join(', ') : '';
+  const aliases = answerNames(country, mode().kind).slice(1);
+  $('aliases').textContent = aliases.length ? 'Accepted alternatives: ' + aliases.join(', ') : '';
   $('notes').textContent = country.notes ?? '';
   const report = vocabulary.get(country.code);
-  const missing = report?.answers.filter(answer => answer.missingWords.length) ?? [];
-  const unsupported = report?.answers.every(answer => answer.missingWords.length);
+  const forms = countryAnswer ? report?.countryAnswers : report?.answers;
+  const missing = forms?.filter(answer => answer.missingWords.length) ?? [];
+  const unsupported = forms?.every(answer => answer.missingWords.length);
   $('coverage').textContent = unsupported
     ? 'Model vocabulary: no complete answer. Automatic recognition is unreliable for this country.'
     : missing.length
       ? 'Model vocabulary: some accepted forms unavailable (' + missing.map(answer => answer.answer).join(', ') + ').'
       : 'Model vocabulary: all accepted forms available.';
   $('coverage').classList.toggle('needs-review', Boolean(unsupported || missing.length));
+}
+
+function configureMode() {
+  const { kind, lookup, description } = mode();
+  const field = kind === 'country' ? 'countryAnswers' : 'answers';
+  const unsupported = new Set([...vocabulary.values()].flatMap(record =>
+    record[field].filter(answer => answer.missingWords.length).map(answer => answer.phrase)));
+  grammar = buildGrammar(countries, kind).filter(phrase => !unsupported.has(phrase));
+  match = createMatcher(countries, kind);
+  resolveName = createResolver(countries, kind);
+  $('mode-description').textContent = description;
+  $('question-controls').hidden = lookup;
+  $('lookup-controls').hidden = !lookup;
+  $('lookup-result').hidden = true;
+  $('lookup-instruction').textContent = description;
+  $('lookup-text').placeholder = kind === 'country' ? 'e.g. Sri Lanka' : 'e.g. Kotte';
+  $('grammar-description').textContent = 'Grammar includes available ' + (kind === 'country' ? 'country names' : 'capital names') + ', accepted aliases, common answer phrases and an unknown token.';
+  const selected = $('country').value || 'jp';
+  $('question-label').textContent = kind === 'country' ? 'Capital' : 'Country';
+  $('country').replaceChildren();
+  for (const country of countries) {
+    $('country').add(new Option(kind === 'country' ? country.capital : country.name, country.code));
+  }
+  $('country').value = selected;
+  displayCountry();
+  $('partial').textContent = '—';
+  $('final').textContent = '—';
+  $('elapsed').textContent = '';
+  $('verdict').className = 'verdict';
+  $('verdict').textContent = lookup ? 'Ready to look up a name' : 'Awaiting test';
+  controls();
 }
 
 async function load() {
@@ -61,14 +108,7 @@ async function load() {
       const vocabularyResponse = await fetch(base + selectedModel.vocabulary);
       if (!vocabularyResponse.ok) throw new Error('Cannot load model vocabulary report.');
       vocabulary = new Map((await vocabularyResponse.json()).map(record => [record.code, record]));
-      const unsupported = new Set([...vocabulary.values()].flatMap(record => record.answers.filter(answer => answer.missingWords.length).map(answer => answer.phrase)));
-      grammar = buildGrammar(countries).filter(phrase => !unsupported.has(phrase));
-      match = createMatcher(countries);
-      $('country').replaceChildren();
-      for (const country of countries) $('country').add(new Option(country.name, country.code));
-      $('country').value = 'jp';
-      displayCountry();
-      controls();
+      configureMode();
     }
     if (selectedModel.optional) {
       const response = await fetch(base + selectedModel.archive, { method: 'HEAD' });
@@ -100,6 +140,7 @@ async function devices() {
 }
 
 function begin() {
+  window.speechSynthesis?.cancel();
   active = true;
   transcript = [];
   started = performance.now();
@@ -108,6 +149,7 @@ function begin() {
   $('verdict').className = 'verdict';
   $('verdict').textContent = 'Listening / processing…';
   $('elapsed').textContent = '';
+  $('lookup-result').hidden = true;
   controls();
 }
 
@@ -126,17 +168,68 @@ const callbacks = {
 };
 
 function finish(source) {
-  const country = current();
   const recognized = transcript.join(' ');
-  const { verdict } = match(recognized, country.code);
   const seconds = ((performance.now() - started) / 1000).toFixed(2);
+  if (mode().lookup) {
+    finishLookup(recognized, source, seconds);
+    return;
+  }
+  const country = current();
+  const { verdict } = match(recognized, country.code);
   $('verdict').className = 'verdict ' + verdict;
   $('verdict').textContent = { correct: 'Correct', wrong: 'Wrong', unknown: 'No recognized answer' }[verdict];
   $('elapsed').textContent = 'Test elapsed: ' + seconds + ' seconds';
-  history.push([country.name, country.capital, recognized, verdict, source, seconds]);
+  history.push([country.name, mode().kind === 'country' ? country.name : country.capital, recognized, verdict, source, seconds, $('mode').value]);
   updateHistory();
   active = false;
   controls();
+}
+
+function speakLocal(text) {
+  if (!$('speak-result').checked) return;
+  const voice = window.speechSynthesis?.getVoices().find(item => item.localService && item.lang.startsWith('en'));
+  if (!voice) {
+    $('voice-status').textContent = 'No local English voice available. The result is displayed above.';
+    return;
+  }
+  $('voice-status').textContent = '';
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.voice = voice;
+  window.speechSynthesis.speak(utterance);
+}
+
+function finishLookup(recognized, source, seconds) {
+  const { status, matches } = resolveName(recognized);
+  const country = status === 'matched' ? countries.find(item => item.code === matches[0]) : undefined;
+  const returnCapital = mode().kind === 'country';
+  const answer = country ? (returnCapital ? country.capital : country.name) : '';
+  $('lookup-result').hidden = !country;
+  $('verdict').className = 'verdict ' + (country ? 'correct' : 'unknown');
+  $('verdict').textContent = country ? 'Match found' : status === 'ambiguous'
+    ? 'Multiple matches: ' + matches.map(code => countries.find(item => item.code === code).name).join(', ')
+    : 'No match. Try again or enter the name.';
+  if (country) {
+    $('lookup-flag').src = base + country.flag;
+    $('lookup-flag').alt = country.name + ' flag';
+    $('lookup-label').textContent = returnCapital ? 'Country · ' + country.name : 'Capital · ' + country.capital;
+    $('lookup-answer').textContent = answer;
+    $('lookup-detail').textContent = returnCapital ? 'Capital' : 'Country';
+    speakLocal(answer);
+  }
+  $('elapsed').textContent = 'Test elapsed: ' + seconds + ' seconds';
+  history.push([country?.name ?? '', answer, recognized, country ? 'found' : status, source, seconds, $('mode').value]);
+  updateHistory();
+  active = false;
+  controls();
+}
+
+function typedLookup() {
+  const name = $('lookup-text').value.trim();
+  if (!name || !mode().lookup) return;
+  begin();
+  transcript = [name];
+  $('final').textContent = name;
+  finish('text');
 }
 
 function failure(error) {
@@ -186,7 +279,7 @@ async function recognizeFile() {
 }
 
 function updateHistory() {
-  const correct = history.filter(row => row[3] === 'correct').length;
+  const correct = history.filter(row => row[3] === 'correct' || row[3] === 'found').length;
   $('summary').textContent = history.length ? correct + ' correct / ' + history.length + ' tests (' + Math.round(correct / history.length * 100) + '%)' : 'No tests yet.';
   $('history').replaceChildren();
   for (const row of [...history].reverse()) {
@@ -202,7 +295,7 @@ function updateHistory() {
 
 function exportHistory() {
   const quote = value => '"' + String(value).replaceAll('"', '""') + '"';
-  const csv = [['country', 'expected', 'recognized', 'verdict', 'source', 'elapsed_seconds'], ...history].map(row => row.map(quote).join(',')).join('\r\n');
+  const csv = [['country', 'answer', 'recognized', 'verdict', 'source', 'elapsed_seconds', 'mode'], ...history].map(row => row.map(quote).join(',')).join('\r\n');
   const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
   const a = document.createElement('a');
   a.href = url;
@@ -212,6 +305,9 @@ function exportHistory() {
 }
 
 $('country').addEventListener('change', displayCountry);
+$('mode').addEventListener('change', () => { window.speechSynthesis?.cancel(); configureMode(); });
+$('lookup-submit').onclick = typedLookup;
+$('lookup-text').addEventListener('keydown', event => { if (event.key === 'Enter') typedLookup(); });
 $('random').onclick = () => { $('country').selectedIndex = Math.floor(Math.random() * countries.length); displayCountry(); };
 $('next').onclick = () => { $('country').selectedIndex = ($('country').selectedIndex + 1) % countries.length; displayCountry(); };
 $('devices').onclick = devices;

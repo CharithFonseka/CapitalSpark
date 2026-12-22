@@ -8,6 +8,13 @@
         "phrase": "kabul",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Afghanistan",
+        "phrase": "afghanistan",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -22,6 +29,13 @@
       {
         "answer": "Tiranë",
         "phrase": "tirane",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Albania",
+        "phrase": "albania",
         "missingWords": []
       }
     ]
@@ -40,6 +54,13 @@
         "phrase": "alger",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Algeria",
+        "phrase": "algeria",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -51,6 +72,13 @@
         "phrase": "andorra la vella",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Andorra",
+        "phrase": "andorra",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -60,6 +88,13 @@
       {
         "answer": "Luanda",
         "phrase": "luanda",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Angola",
+        "phrase": "angola",
         "missingWords": []
       }
     ]
@@ -88,6 +123,13 @@
         "phrase": "saint johns",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Antigua and Barbuda",
+        "phrase": "antigua and barbuda",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -97,6 +139,13 @@
       {
         "answer": "Buenos Aires",
         "phrase": "buenos aires",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Argentina",
+        "phrase": "argentina",
         "missingWords": []
       }
     ]
@@ -117,6 +166,13 @@
           "erevan"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Armenia",
+        "phrase": "armenia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -126,6 +182,13 @@
       {
         "answer": "Canberra",
         "phrase": "canberra",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Australia",
+        "phrase": "australia",
         "missingWords": []
       }
     ]
@@ -142,6 +205,13 @@
       {
         "answer": "Wien",
         "phrase": "wien",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Austria",
+        "phrase": "austria",
         "missingWords": []
       }
     ]
@@ -162,6 +232,13 @@
           "bakı"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Azerbaijan",
+        "phrase": "azerbaijan",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -173,6 +250,13 @@
         "phrase": "nassau",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Bahamas",
+        "phrase": "bahamas",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -182,6 +266,13 @@
       {
         "answer": "Manama",
         "phrase": "manama",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Bahrain",
+        "phrase": "bahrain",
         "missingWords": []
       }
     ]
@@ -202,6 +293,13 @@
           "dacca"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Bangladesh",
+        "phrase": "bangladesh",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -213,6 +311,13 @@
         "phrase": "bridgetown",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Barbados",
+        "phrase": "barbados",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -222,6 +327,13 @@
       {
         "answer": "Minsk",
         "phrase": "minsk",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Belarus",
+        "phrase": "belarus",
         "missingWords": []
       }
     ]
@@ -245,6 +357,13 @@
         "phrase": "brussel",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Belgium",
+        "phrase": "belgium",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -257,6 +376,13 @@
         "missingWords": [
           "belmopan"
         ]
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Belize",
+        "phrase": "belize",
+        "missingWords": []
       }
     ]
   },
@@ -272,6 +398,13 @@
       {
         "answer": "Porto Novo",
         "phrase": "porto novo",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Benin",
+        "phrase": "benin",
         "missingWords": []
       }
     ]
@@ -290,6 +423,13 @@
         "phrase": "thimpu",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Bhutan",
+        "phrase": "bhutan",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -306,6 +446,13 @@
         "phrase": "la paz",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Bolivia",
+        "phrase": "bolivia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -317,6 +464,13 @@
         "phrase": "sarajevo",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Bosnia and Herzegovina",
+        "phrase": "bosnia and herzegovina",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -326,6 +480,13 @@
       {
         "answer": "Gaborone",
         "phrase": "gaborone",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Botswana",
+        "phrase": "botswana",
         "missingWords": []
       }
     ]
@@ -344,6 +505,13 @@
         "phrase": "brasilia",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Brazil",
+        "phrase": "brazil",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -357,6 +525,13 @@
           "begawan"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Brunei",
+        "phrase": "brunei",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -368,6 +543,13 @@
         "phrase": "sofia",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Bulgaria",
+        "phrase": "bulgaria",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -377,6 +559,13 @@
       {
         "answer": "Ouagadougou",
         "phrase": "ouagadougou",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Burkina Faso",
+        "phrase": "burkina faso",
         "missingWords": []
       }
     ]
@@ -392,6 +581,13 @@
           "gitega"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Burundi",
+        "phrase": "burundi",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -403,6 +599,18 @@
         "phrase": "praia",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Cabo Verde",
+        "phrase": "cabo verde",
+        "missingWords": []
+      },
+      {
+        "answer": "Cape Verde",
+        "phrase": "cape verde",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -412,6 +620,13 @@
       {
         "answer": "Phnom Penh",
         "phrase": "phnom penh",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Cambodia",
+        "phrase": "cambodia",
         "missingWords": []
       }
     ]
@@ -430,6 +645,13 @@
         "phrase": "yaounde",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Cameroon",
+        "phrase": "cameroon",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -441,6 +663,13 @@
         "phrase": "ottawa",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Canada",
+        "phrase": "canada",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -450,6 +679,13 @@
       {
         "answer": "Bangui",
         "phrase": "bangui",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Central African Republic",
+        "phrase": "central african republic",
         "missingWords": []
       }
     ]
@@ -475,6 +711,13 @@
           "djamena"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Chad",
+        "phrase": "chad",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -489,6 +732,13 @@
       {
         "answer": "Santiago de Chile",
         "phrase": "santiago de chile",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Chile",
+        "phrase": "chile",
         "missingWords": []
       }
     ]
@@ -507,6 +757,13 @@
         "phrase": "peking",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "China",
+        "phrase": "china",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -523,6 +780,13 @@
         "phrase": "bogota",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Colombia",
+        "phrase": "colombia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -532,6 +796,13 @@
       {
         "answer": "Moroni",
         "phrase": "moroni",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Comoros",
+        "phrase": "comoros",
         "missingWords": []
       }
     ]
@@ -550,6 +821,13 @@
         "phrase": "san jose",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Costa Rica",
+        "phrase": "costa rica",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -561,6 +839,20 @@
         "phrase": "yamoussoukro",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Côte d'Ivoire",
+        "phrase": "cote divoire",
+        "missingWords": [
+          "divoire"
+        ]
+      },
+      {
+        "answer": "Ivory Coast",
+        "phrase": "ivory coast",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -570,6 +862,13 @@
       {
         "answer": "Zagreb",
         "phrase": "zagreb",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Croatia",
+        "phrase": "croatia",
         "missingWords": []
       }
     ]
@@ -586,6 +885,13 @@
       {
         "answer": "La Habana",
         "phrase": "la habana",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Cuba",
+        "phrase": "cuba",
         "missingWords": []
       }
     ]
@@ -606,6 +912,13 @@
           "lefkosia"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Cyprus",
+        "phrase": "cyprus",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -624,6 +937,20 @@
           "praha"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Czechia",
+        "phrase": "czechia",
+        "missingWords": [
+          "czechia"
+        ]
+      },
+      {
+        "answer": "Czech Republic",
+        "phrase": "czech republic",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -633,6 +960,33 @@
       {
         "answer": "Kinshasa",
         "phrase": "kinshasa",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Democratic Republic of the Congo",
+        "phrase": "democratic republic of the congo",
+        "missingWords": []
+      },
+      {
+        "answer": "Democratic Republic of Congo",
+        "phrase": "democratic republic of congo",
+        "missingWords": []
+      },
+      {
+        "answer": "DR Congo",
+        "phrase": "dr congo",
+        "missingWords": []
+      },
+      {
+        "answer": "D R Congo",
+        "phrase": "d r congo",
+        "missingWords": []
+      },
+      {
+        "answer": "Congo Kinshasa",
+        "phrase": "congo kinshasa",
         "missingWords": []
       }
     ]
@@ -653,6 +1007,13 @@
           "københavn"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Denmark",
+        "phrase": "denmark",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -669,6 +1030,13 @@
         "phrase": "djibouti city",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Djibouti",
+        "phrase": "djibouti",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -682,6 +1050,13 @@
           "roseau"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Dominica",
+        "phrase": "dominica",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -693,6 +1068,13 @@
         "phrase": "santo domingo",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Dominican Republic",
+        "phrase": "dominican republic",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -702,6 +1084,13 @@
       {
         "answer": "Quito",
         "phrase": "quito",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Ecuador",
+        "phrase": "ecuador",
         "missingWords": []
       }
     ]
@@ -720,6 +1109,13 @@
         "phrase": "al qahira",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Egypt",
+        "phrase": "egypt",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -729,6 +1125,13 @@
       {
         "answer": "San Salvador",
         "phrase": "san salvador",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "El Salvador",
+        "phrase": "el salvador",
         "missingWords": []
       }
     ]
@@ -745,6 +1148,13 @@
       {
         "answer": "Ciudad de Paz",
         "phrase": "ciudad de paz",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Equatorial Guinea",
+        "phrase": "equatorial guinea",
         "missingWords": []
       }
     ]
@@ -765,6 +1175,13 @@
           "asmera"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Eritrea",
+        "phrase": "eritrea",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -774,6 +1191,13 @@
       {
         "answer": "Tallinn",
         "phrase": "tallinn",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Estonia",
+        "phrase": "estonia",
         "missingWords": []
       }
     ]
@@ -794,6 +1218,20 @@
           "lobamba"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Eswatini",
+        "phrase": "eswatini",
+        "missingWords": [
+          "eswatini"
+        ]
+      },
+      {
+        "answer": "Swaziland",
+        "phrase": "swaziland",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -812,6 +1250,13 @@
           "abeba"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Ethiopia",
+        "phrase": "ethiopia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -821,6 +1266,13 @@
       {
         "answer": "Suva",
         "phrase": "suva",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Fiji",
+        "phrase": "fiji",
         "missingWords": []
       }
     ]
@@ -834,6 +1286,13 @@
         "phrase": "helsinki",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Finland",
+        "phrase": "finland",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -843,6 +1302,13 @@
       {
         "answer": "Paris",
         "phrase": "paris",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "France",
+        "phrase": "france",
         "missingWords": []
       }
     ]
@@ -856,6 +1322,13 @@
         "phrase": "libreville",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Gabon",
+        "phrase": "gabon",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -865,6 +1338,13 @@
       {
         "answer": "Banjul",
         "phrase": "banjul",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Gambia",
+        "phrase": "gambia",
         "missingWords": []
       }
     ]
@@ -878,6 +1358,13 @@
         "phrase": "tbilisi",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Georgia",
+        "phrase": "georgia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -889,6 +1376,13 @@
         "phrase": "berlin",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Germany",
+        "phrase": "germany",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -898,6 +1392,13 @@
       {
         "answer": "Accra",
         "phrase": "accra",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Ghana",
+        "phrase": "ghana",
         "missingWords": []
       }
     ]
@@ -917,6 +1418,13 @@
         "missingWords": [
           "athina"
         ]
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Greece",
+        "phrase": "greece",
+        "missingWords": []
       }
     ]
   },
@@ -944,6 +1452,13 @@
         "phrase": "saint georges",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Grenada",
+        "phrase": "grenada",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -960,6 +1475,13 @@
         "phrase": "ciudad de guatemala",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Guatemala",
+        "phrase": "guatemala",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -969,6 +1491,13 @@
       {
         "answer": "Conakry",
         "phrase": "conakry",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Guinea",
+        "phrase": "guinea",
         "missingWords": []
       }
     ]
@@ -982,6 +1511,13 @@
         "phrase": "bissau",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Guinea-Bissau",
+        "phrase": "guinea bissau",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -991,6 +1527,13 @@
       {
         "answer": "Georgetown",
         "phrase": "georgetown",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Guyana",
+        "phrase": "guyana",
         "missingWords": []
       }
     ]
@@ -1009,6 +1552,13 @@
         "phrase": "port au prince",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Haiti",
+        "phrase": "haiti",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1020,6 +1570,13 @@
         "phrase": "tegucigalpa",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Honduras",
+        "phrase": "honduras",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1029,6 +1586,13 @@
       {
         "answer": "Budapest",
         "phrase": "budapest",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Hungary",
+        "phrase": "hungary",
         "missingWords": []
       }
     ]
@@ -1047,6 +1611,13 @@
         "phrase": "reykjavik",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Iceland",
+        "phrase": "iceland",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1063,6 +1634,13 @@
         "phrase": "delhi",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "India",
+        "phrase": "india",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1072,6 +1650,13 @@
       {
         "answer": "Jakarta",
         "phrase": "jakarta",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Indonesia",
+        "phrase": "indonesia",
         "missingWords": []
       }
     ]
@@ -1090,6 +1675,13 @@
         "phrase": "teheran",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Iran",
+        "phrase": "iran",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1106,6 +1698,13 @@
         "phrase": "bagdad",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Iraq",
+        "phrase": "iraq",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1115,6 +1714,13 @@
       {
         "answer": "Dublin",
         "phrase": "dublin",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Ireland",
+        "phrase": "ireland",
         "missingWords": []
       }
     ]
@@ -1133,6 +1739,13 @@
         "phrase": "west jerusalem",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Israel",
+        "phrase": "israel",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1149,6 +1762,13 @@
         "phrase": "roma",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Italy",
+        "phrase": "italy",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1158,6 +1778,13 @@
       {
         "answer": "Kingston",
         "phrase": "kingston",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Jamaica",
+        "phrase": "jamaica",
         "missingWords": []
       }
     ]
@@ -1171,6 +1798,13 @@
         "phrase": "tokyo",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Japan",
+        "phrase": "japan",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1180,6 +1814,13 @@
       {
         "answer": "Amman",
         "phrase": "amman",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Jordan",
+        "phrase": "jordan",
         "missingWords": []
       }
     ]
@@ -1193,6 +1834,13 @@
         "phrase": "astana",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Kazakhstan",
+        "phrase": "kazakhstan",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1202,6 +1850,13 @@
       {
         "answer": "Nairobi",
         "phrase": "nairobi",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Kenya",
+        "phrase": "kenya",
         "missingWords": []
       }
     ]
@@ -1220,6 +1875,13 @@
         "phrase": "tarawa",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Kiribati",
+        "phrase": "kiribati",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1229,6 +1891,13 @@
       {
         "answer": "Kuwait City",
         "phrase": "kuwait city",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Kuwait",
+        "phrase": "kuwait",
         "missingWords": []
       }
     ]
@@ -1242,6 +1911,13 @@
         "phrase": "bishkek",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Kyrgyzstan",
+        "phrase": "kyrgyzstan",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1251,6 +1927,13 @@
       {
         "answer": "Vientiane",
         "phrase": "vientiane",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Laos",
+        "phrase": "laos",
         "missingWords": []
       }
     ]
@@ -1267,6 +1950,13 @@
       {
         "answer": "Rīga",
         "phrase": "riga",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Latvia",
+        "phrase": "latvia",
         "missingWords": []
       }
     ]
@@ -1287,6 +1977,13 @@
           "beyrouth"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Lebanon",
+        "phrase": "lebanon",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1300,6 +1997,13 @@
           "maseru"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Lesotho",
+        "phrase": "lesotho",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1309,6 +2013,13 @@
       {
         "answer": "Monrovia",
         "phrase": "monrovia",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Liberia",
+        "phrase": "liberia",
         "missingWords": []
       }
     ]
@@ -1329,6 +2040,13 @@
           "tarabulus"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Libya",
+        "phrase": "libya",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1338,6 +2056,13 @@
       {
         "answer": "Vaduz",
         "phrase": "vaduz",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Liechtenstein",
+        "phrase": "liechtenstein",
         "missingWords": []
       }
     ]
@@ -1351,6 +2076,13 @@
         "phrase": "vilnius",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Lithuania",
+        "phrase": "lithuania",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1362,6 +2094,13 @@
         "phrase": "luxembourg city",
         "missingWords": []
       },
+      {
+        "answer": "Luxembourg",
+        "phrase": "luxembourg",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
       {
         "answer": "Luxembourg",
         "phrase": "luxembourg",
@@ -1385,6 +2124,13 @@
           "tananarive"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Madagascar",
+        "phrase": "madagascar",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1396,6 +2142,13 @@
         "phrase": "lilongwe",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Malawi",
+        "phrase": "malawi",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1405,6 +2158,13 @@
       {
         "answer": "Kuala Lumpur",
         "phrase": "kuala lumpur",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Malaysia",
+        "phrase": "malaysia",
         "missingWords": []
       }
     ]
@@ -1423,6 +2183,13 @@
         "phrase": "male",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Maldives",
+        "phrase": "maldives",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1432,6 +2199,13 @@
       {
         "answer": "Bamako",
         "phrase": "bamako",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Mali",
+        "phrase": "mali",
         "missingWords": []
       }
     ]
@@ -1450,6 +2224,13 @@
         "phrase": "la valletta",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Malta",
+        "phrase": "malta",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1463,6 +2244,13 @@
           "majuro"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Marshall Islands",
+        "phrase": "marshall islands",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1474,6 +2262,13 @@
         "phrase": "nouakchott",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Mauritania",
+        "phrase": "mauritania",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1483,6 +2278,13 @@
       {
         "answer": "Port Louis",
         "phrase": "port louis",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Mauritius",
+        "phrase": "mauritius",
         "missingWords": []
       }
     ]
@@ -1506,6 +2308,13 @@
         "phrase": "ciudad de mexico",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Mexico",
+        "phrase": "mexico",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1518,6 +2327,13 @@
         "missingWords": [
           "palikir"
         ]
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Micronesia",
+        "phrase": "micronesia",
+        "missingWords": []
       }
     ]
   },
@@ -1540,6 +2356,13 @@
         "phrase": "kishinev",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Moldova",
+        "phrase": "moldova",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1559,6 +2382,13 @@
       {
         "answer": "Monaco-Ville",
         "phrase": "monaco ville",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Monaco",
+        "phrase": "monaco",
         "missingWords": []
       }
     ]
@@ -1584,6 +2414,13 @@
           "ulanbaatar"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Mongolia",
+        "phrase": "mongolia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1593,6 +2430,13 @@
       {
         "answer": "Podgorica",
         "phrase": "podgorica",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Montenegro",
+        "phrase": "montenegro",
         "missingWords": []
       }
     ]
@@ -1606,6 +2450,13 @@
         "phrase": "rabat",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Morocco",
+        "phrase": "morocco",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1615,6 +2466,13 @@
       {
         "answer": "Maputo",
         "phrase": "maputo",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Mozambique",
+        "phrase": "mozambique",
         "missingWords": []
       }
     ]
@@ -1638,6 +2496,18 @@
         "phrase": "nay pyi daw",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Myanmar",
+        "phrase": "myanmar",
+        "missingWords": []
+      },
+      {
+        "answer": "Burma",
+        "phrase": "burma",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1647,6 +2517,13 @@
       {
         "answer": "Windhoek",
         "phrase": "windhoek",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Namibia",
+        "phrase": "namibia",
         "missingWords": []
       }
     ]
@@ -1669,6 +2546,13 @@
           "yaren"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Nauru",
+        "phrase": "nauru",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1685,6 +2569,13 @@
         "phrase": "katmandu",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Nepal",
+        "phrase": "nepal",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1694,6 +2585,13 @@
       {
         "answer": "Amsterdam",
         "phrase": "amsterdam",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Netherlands",
+        "phrase": "netherlands",
         "missingWords": []
       }
     ]
@@ -1707,6 +2605,13 @@
         "phrase": "wellington",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "New Zealand",
+        "phrase": "new zealand",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1716,6 +2621,13 @@
       {
         "answer": "Managua",
         "phrase": "managua",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Nicaragua",
+        "phrase": "nicaragua",
         "missingWords": []
       }
     ]
@@ -1729,6 +2641,13 @@
         "phrase": "niamey",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Niger",
+        "phrase": "niger",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1738,6 +2657,13 @@
       {
         "answer": "Abuja",
         "phrase": "abuja",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Nigeria",
+        "phrase": "nigeria",
         "missingWords": []
       }
     ]
@@ -1751,6 +2677,18 @@
         "phrase": "pyongyang",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "North Korea",
+        "phrase": "north korea",
+        "missingWords": []
+      },
+      {
+        "answer": "Democratic People’s Republic of Korea",
+        "phrase": "democratic peoples republic of korea",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1762,6 +2700,13 @@
         "phrase": "skopje",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "North Macedonia",
+        "phrase": "north macedonia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1771,6 +2716,13 @@
       {
         "answer": "Oslo",
         "phrase": "oslo",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Norway",
+        "phrase": "norway",
         "missingWords": []
       }
     ]
@@ -1791,6 +2743,13 @@
           "masqat"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Oman",
+        "phrase": "oman",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1800,6 +2759,13 @@
       {
         "answer": "Islamabad",
         "phrase": "islamabad",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Pakistan",
+        "phrase": "pakistan",
         "missingWords": []
       }
     ]
@@ -1814,6 +2780,13 @@
         "missingWords": [
           "ngerulmud"
         ]
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Palau",
+        "phrase": "palau",
+        "missingWords": []
       }
     ]
   },
@@ -1836,6 +2809,18 @@
         "phrase": "al quds al sharif",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Palestine",
+        "phrase": "palestine",
+        "missingWords": []
+      },
+      {
+        "answer": "State of Palestine",
+        "phrase": "state of palestine",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1852,6 +2837,13 @@
         "phrase": "ciudad de panama",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Panama",
+        "phrase": "panama",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1861,6 +2853,13 @@
       {
         "answer": "Port Moresby",
         "phrase": "port moresby",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Papua New Guinea",
+        "phrase": "papua new guinea",
         "missingWords": []
       }
     ]
@@ -1879,6 +2878,13 @@
         "phrase": "asuncion",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Paraguay",
+        "phrase": "paraguay",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1890,6 +2896,13 @@
         "phrase": "lima",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Peru",
+        "phrase": "peru",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1899,6 +2912,13 @@
       {
         "answer": "Manila",
         "phrase": "manila",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Philippines",
+        "phrase": "philippines",
         "missingWords": []
       }
     ]
@@ -1919,6 +2939,13 @@
           "warszawa"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Poland",
+        "phrase": "poland",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1935,6 +2962,13 @@
         "phrase": "lisboa",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Portugal",
+        "phrase": "portugal",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1946,6 +2980,13 @@
         "phrase": "doha",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Qatar",
+        "phrase": "qatar",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1955,6 +2996,23 @@
       {
         "answer": "Brazzaville",
         "phrase": "brazzaville",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Republic of the Congo",
+        "phrase": "republic of the congo",
+        "missingWords": []
+      },
+      {
+        "answer": "Republic of Congo",
+        "phrase": "republic of congo",
+        "missingWords": []
+      },
+      {
+        "answer": "Congo Brazzaville",
+        "phrase": "congo brazzaville",
         "missingWords": []
       }
     ]
@@ -1975,6 +3033,13 @@
           "bucuresti"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Romania",
+        "phrase": "romania",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -1991,6 +3056,13 @@
         "phrase": "moskva",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Russia",
+        "phrase": "russia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2000,6 +3072,13 @@
       {
         "answer": "Kigali",
         "phrase": "kigali",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Rwanda",
+        "phrase": "rwanda",
         "missingWords": []
       }
     ]
@@ -2015,6 +3094,13 @@
           "basseterre"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Saint Kitts and Nevis",
+        "phrase": "saint kitts and nevis",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2024,6 +3110,13 @@
       {
         "answer": "Castries",
         "phrase": "castries",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Saint Lucia",
+        "phrase": "saint lucia",
         "missingWords": []
       }
     ]
@@ -2037,6 +3130,13 @@
         "phrase": "kingstown",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Saint Vincent and the Grenadines",
+        "phrase": "saint vincent and the grenadines",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2046,6 +3146,13 @@
       {
         "answer": "Apia",
         "phrase": "apia",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Samoa",
+        "phrase": "samoa",
         "missingWords": []
       }
     ]
@@ -2064,6 +3171,13 @@
         "phrase": "city of san marino",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "San Marino",
+        "phrase": "san marino",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2080,6 +3194,13 @@
         "phrase": "sao tome",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "São Tomé and Príncipe",
+        "phrase": "sao tome and principe",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2091,6 +3212,13 @@
         "phrase": "riyadh",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Saudi Arabia",
+        "phrase": "saudi arabia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2100,6 +3228,13 @@
       {
         "answer": "Dakar",
         "phrase": "dakar",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Senegal",
+        "phrase": "senegal",
         "missingWords": []
       }
     ]
@@ -2120,6 +3255,13 @@
           "beograd"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Serbia",
+        "phrase": "serbia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2131,6 +3273,13 @@
         "phrase": "victoria",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Seychelles",
+        "phrase": "seychelles",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2140,6 +3289,13 @@
       {
         "answer": "Freetown",
         "phrase": "freetown",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Sierra Leone",
+        "phrase": "sierra leone",
         "missingWords": []
       }
     ]
@@ -2158,6 +3314,13 @@
         "phrase": "singapore city",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Singapore",
+        "phrase": "singapore",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2167,6 +3330,13 @@
       {
         "answer": "Bratislava",
         "phrase": "bratislava",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Slovakia",
+        "phrase": "slovakia",
         "missingWords": []
       }
     ]
@@ -2180,6 +3350,13 @@
         "phrase": "ljubljana",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Slovenia",
+        "phrase": "slovenia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2189,6 +3366,13 @@
       {
         "answer": "Honiara",
         "phrase": "honiara",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Solomon Islands",
+        "phrase": "solomon islands",
         "missingWords": []
       }
     ]
@@ -2208,6 +3392,13 @@
         "missingWords": [
           "muqdisho"
         ]
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Somalia",
+        "phrase": "somalia",
+        "missingWords": []
       }
     ]
   },
@@ -2230,6 +3421,13 @@
         "phrase": "bloemfontein",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "South Africa",
+        "phrase": "south africa",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2239,6 +3437,18 @@
       {
         "answer": "Seoul",
         "phrase": "seoul",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "South Korea",
+        "phrase": "south korea",
+        "missingWords": []
+      },
+      {
+        "answer": "Republic of Korea",
+        "phrase": "republic of korea",
         "missingWords": []
       }
     ]
@@ -2252,6 +3462,13 @@
         "phrase": "juba",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "South Sudan",
+        "phrase": "south sudan",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2261,6 +3478,13 @@
       {
         "answer": "Madrid",
         "phrase": "madrid",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Spain",
+        "phrase": "spain",
         "missingWords": []
       }
     ]
@@ -2308,6 +3532,13 @@
           "kotte"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Sri Lanka",
+        "phrase": "sri lanka",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2317,6 +3548,13 @@
       {
         "answer": "Khartoum",
         "phrase": "khartoum",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Sudan",
+        "phrase": "sudan",
         "missingWords": []
       }
     ]
@@ -2330,6 +3568,13 @@
         "phrase": "paramaribo",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Suriname",
+        "phrase": "suriname",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2339,6 +3584,13 @@
       {
         "answer": "Stockholm",
         "phrase": "stockholm",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Sweden",
+        "phrase": "sweden",
         "missingWords": []
       }
     ]
@@ -2355,6 +3607,13 @@
       {
         "answer": "Berne",
         "phrase": "berne",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Switzerland",
+        "phrase": "switzerland",
         "missingWords": []
       }
     ]
@@ -2375,6 +3634,13 @@
           "dimashq"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Syria",
+        "phrase": "syria",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2384,6 +3650,13 @@
       {
         "answer": "Dushanbe",
         "phrase": "dushanbe",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Tajikistan",
+        "phrase": "tajikistan",
         "missingWords": []
       }
     ]
@@ -2398,6 +3671,13 @@
         "missingWords": [
           "dodoma"
         ]
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Tanzania",
+        "phrase": "tanzania",
+        "missingWords": []
       }
     ]
   },
@@ -2426,6 +3706,13 @@
           "thep"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Thailand",
+        "phrase": "thailand",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2442,6 +3729,18 @@
         "phrase": "dili",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Timor-Leste",
+        "phrase": "timor leste",
+        "missingWords": []
+      },
+      {
+        "answer": "East Timor",
+        "phrase": "east timor",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2456,6 +3755,13 @@
       {
         "answer": "Lome",
         "phrase": "lome",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Togo",
+        "phrase": "togo",
         "missingWords": []
       }
     ]
@@ -2485,6 +3791,13 @@
           "nukualofa"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Tonga",
+        "phrase": "tonga",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2494,6 +3807,13 @@
       {
         "answer": "Port of Spain",
         "phrase": "port of spain",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Trinidad and Tobago",
+        "phrase": "trinidad and tobago",
         "missingWords": []
       }
     ]
@@ -2507,6 +3827,13 @@
         "phrase": "tunis",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Tunisia",
+        "phrase": "tunisia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2516,6 +3843,18 @@
       {
         "answer": "Ankara",
         "phrase": "ankara",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Türkiye",
+        "phrase": "turkiye",
+        "missingWords": []
+      },
+      {
+        "answer": "Turkey",
+        "phrase": "turkey",
         "missingWords": []
       }
     ]
@@ -2543,6 +3882,13 @@
           "asgabat"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Turkmenistan",
+        "phrase": "turkmenistan",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2556,6 +3902,13 @@
           "funafuti"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Tuvalu",
+        "phrase": "tuvalu",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2565,6 +3918,13 @@
       {
         "answer": "Kampala",
         "phrase": "kampala",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Uganda",
+        "phrase": "uganda",
         "missingWords": []
       }
     ]
@@ -2583,6 +3943,13 @@
         "phrase": "kiev",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Ukraine",
+        "phrase": "ukraine",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2594,6 +3961,23 @@
         "phrase": "abu dhabi",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "United Arab Emirates",
+        "phrase": "united arab emirates",
+        "missingWords": []
+      },
+      {
+        "answer": "UAE",
+        "phrase": "uae",
+        "missingWords": []
+      },
+      {
+        "answer": "U A E",
+        "phrase": "u a e",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2603,6 +3987,33 @@
       {
         "answer": "London",
         "phrase": "london",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "United Kingdom",
+        "phrase": "united kingdom",
+        "missingWords": []
+      },
+      {
+        "answer": "UK",
+        "phrase": "uk",
+        "missingWords": []
+      },
+      {
+        "answer": "U K",
+        "phrase": "u k",
+        "missingWords": []
+      },
+      {
+        "answer": "Great Britain",
+        "phrase": "great britain",
+        "missingWords": []
+      },
+      {
+        "answer": "Britain",
+        "phrase": "britain",
         "missingWords": []
       }
     ]
@@ -2631,6 +4042,43 @@
         "phrase": "washington d c",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "United States",
+        "phrase": "united states",
+        "missingWords": []
+      },
+      {
+        "answer": "United States of America",
+        "phrase": "united states of america",
+        "missingWords": []
+      },
+      {
+        "answer": "USA",
+        "phrase": "usa",
+        "missingWords": []
+      },
+      {
+        "answer": "U S A",
+        "phrase": "u s a",
+        "missingWords": []
+      },
+      {
+        "answer": "US",
+        "phrase": "us",
+        "missingWords": []
+      },
+      {
+        "answer": "U S",
+        "phrase": "u s",
+        "missingWords": []
+      },
+      {
+        "answer": "America",
+        "phrase": "america",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2640,6 +4088,13 @@
       {
         "answer": "Montevideo",
         "phrase": "montevideo",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Uruguay",
+        "phrase": "uruguay",
         "missingWords": []
       }
     ]
@@ -2660,6 +4115,13 @@
           "toshkent"
         ]
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Uzbekistan",
+        "phrase": "uzbekistan",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2669,6 +4131,13 @@
       {
         "answer": "Port Vila",
         "phrase": "port vila",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Vanuatu",
+        "phrase": "vanuatu",
         "missingWords": []
       }
     ]
@@ -2687,6 +4156,23 @@
         "phrase": "vatican",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Vatican City",
+        "phrase": "vatican city",
+        "missingWords": []
+      },
+      {
+        "answer": "Holy See",
+        "phrase": "holy see",
+        "missingWords": []
+      },
+      {
+        "answer": "Vatican",
+        "phrase": "vatican",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2696,6 +4182,13 @@
       {
         "answer": "Caracas",
         "phrase": "caracas",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Venezuela",
+        "phrase": "venezuela",
         "missingWords": []
       }
     ]
@@ -2712,6 +4205,13 @@
       {
         "answer": "Ha Noi",
         "phrase": "ha noi",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Vietnam",
+        "phrase": "vietnam",
         "missingWords": []
       }
     ]
@@ -2735,6 +4235,13 @@
         "phrase": "sanaa",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Yemen",
+        "phrase": "yemen",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2746,6 +4253,13 @@
         "phrase": "lusaka",
         "missingWords": []
       }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Zambia",
+        "phrase": "zambia",
+        "missingWords": []
+      }
     ]
   },
   {
@@ -2755,6 +4269,13 @@
       {
         "answer": "Harare",
         "phrase": "harare",
+        "missingWords": []
+      }
+    ],
+    "countryAnswers": [
+      {
+        "answer": "Zimbabwe",
+        "phrase": "zimbabwe",
         "missingWords": []
       }
     ]

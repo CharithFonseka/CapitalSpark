@@ -38,6 +38,22 @@ npm run benchmark
 
 The larger model produces `test-results/speech-benchmark-lgraph.json`. Use `BENCHMARK_FOCUS_ONLY=1` to run just the Sri Lanka speech trials and simulated microphone, or set `BENCHMARK_MODEL=small` to select the original model. If reusing fixtures generated before the Sri Lanka extensions were added, run `scripts/generate-speech-fixtures.ps1 -OutputDirectory <fixture-directory> -FocusOnly` to generate the additional test cases while retaining the existing canonical capital file.
 
+### Two-way quiz and lookup
+
+Both vocabulary reports include the recognized country-name forms alongside the capital forms. Each of the 195 countries has at least one complete country-name form in both models. The automated matching tests verify every country's canonical name and accepted aliases, as well as every capital and alias, in both lookup directions. Recognition accuracy depends on speech conditions.
+
+Run the targeted browser tests using the existing fixtures and installed dynamic-graph model:
+
+```powershell
+$env:BENCHMARK_MODEL = 'lgraph'
+$env:BENCHMARK_LOOKUP_ONLY = '1'
+npm run benchmark
+```
+
+This tests spoken country-to-capital lookup, capital-to-country lookup (including Kotte), the reverse quiz with valid and invalid answers, and typed lookup. The report is saved to `test-results/speech-benchmark-lgraph-lookup.json`. The fixture generator includes country-name voice samples. The headless benchmark checks the displayed lookup result and disables spoken output. To test audible output, enable the local voice checkbox in a browser with an installed English voice and speak or type a lookup name.
+
+The initial dynamic-graph smoke test passed all 12 cases (seven synthetic audio cases and five typed cases), with zero external app requests. The [lookup test results](two-way-lookup-results.csv) include the Sri Lanka, Kotte, Japan, Tokyo and London recognition cases, reverse quiz answers, and typed fallback for Belmopan. Colombo returned no match as intended.
+
 ## Model vocabulary findings
 
 14 of the 195 countries have no complete recognized phrase in the small model's dictionary:

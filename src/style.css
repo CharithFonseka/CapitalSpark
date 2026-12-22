@@ -366,3 +366,27 @@ footer {
   background: #fff0d4;
   color: #82520c;
 }
+
+[hidden] {
+  display: none !important;
+}
+
+#lookup-text {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+}
+
+.voice-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+}
+
+#lookup-detail {
+  margin-top: 4px;
+}

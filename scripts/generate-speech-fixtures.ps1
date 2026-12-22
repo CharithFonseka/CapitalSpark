@@ -23,6 +23,10 @@ try {
         'lk-jayawardenapura' = 'Sri Jayawardenapura Kotte'
         'lk-it-is-kotte' = 'It is Kotte'
         'lk-colombo' = 'Colombo'
+        'country-lk' = 'Sri Lanka'
+        'country-jp' = 'Japan'
+        'country-in' = 'India'
+        'country-gb' = 'United Kingdom'
     }
     foreach ($name in $focus.Keys) {
         $voice.SetOutputToWaveFile((Join-Path $folder.FullName ($name + '.wav')), $format)

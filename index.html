@@ -9,16 +9,31 @@
     <header><div class="brand"><span class="mark">CS</span><span>CapitalSpark</span></div><span class="tag">Offline speech prototype</span></header>
     <main>
       <section class="intro">
-        <div><p class="eyebrow">SPEECH LAB</p><h1>Can Vosk hear the capital?</h1><p>Choose a country and speak its capital. Inspect what the local model actually recognizes.</p></div>
+        <div><p class="eyebrow">SPEECH LAB</p><h1>Countries and capitals by voice</h1><p id="mode-description">Choose a country and speak its capital. Inspect what the local model actually recognizes.</p></div>
         <div class="status"><label for="model-select">Recognition model</label><select id="model-select"></select><span id="model-status" role="status">Loading country data…</span><button id="retry" hidden>Retry model</button></div>
       </section>
       <div class="layout">
         <section class="panel">
           <h2>Test question</h2>
-          <label for="country">Country</label><select id="country"></select>
-          <div class="question"><img id="flag" alt=""><div><span id="country-name"></span><strong id="capital"></strong></div></div>
-          <p class="muted" id="aliases"></p><p class="muted" id="notes"></p><p class="coverage" id="coverage" role="status"></p>
-          <div class="row"><button id="random">Random country</button><button id="next">Next country</button></div>
+          <label for="mode">Mode</label>
+          <select id="mode">
+            <option value="quiz-capital">Quiz · Country to capital</option>
+            <option value="quiz-country">Quiz · Capital to country</option>
+            <option value="lookup-capital">Voice lookup · Say country, get capital</option>
+            <option value="lookup-country">Voice lookup · Say capital, get country</option>
+          </select>
+          <div id="question-controls">
+            <label for="country" id="question-label">Country</label><select id="country"></select>
+            <div class="question"><img id="flag" alt=""><div><span id="question-prompt"></span><strong id="expected-answer"></strong><span id="country-name" hidden></span><span id="capital" hidden></span></div></div>
+            <p class="muted" id="aliases"></p><p class="muted" id="notes"></p><p class="coverage" id="coverage" role="status"></p>
+            <div class="row"><button id="random">Random question</button><button id="next">Next question</button></div>
+          </div>
+          <div id="lookup-controls" hidden>
+            <p class="muted" id="lookup-instruction"></p>
+            <label for="lookup-text">Type a name</label><div class="row"><input type="text" id="lookup-text" autocomplete="off"><button id="lookup-submit">Find</button></div>
+            <label class="voice-option"><input type="checkbox" id="speak-result" checked> Speak the result aloud using a local voice</label>
+            <p id="voice-status" class="muted"></p>
+          </div>
           <hr>
           <label for="mic">Microphone</label><div class="row"><select id="mic"><option value="">System default</option></select><button id="devices">Refresh</button></div>
           <label for="level">Microphone level</label><meter id="level" min="0" max="1" value="0"></meter>
@@ -28,10 +43,11 @@
         </section>
         <section class="panel">
           <h2>Recognition results</h2>
-          <p class="muted">Grammar includes available capitals and aliases, common answer phrases and an unknown token.</p>
+          <p class="muted" id="grammar-description">Grammar includes available capitals and aliases, common answer phrases and an unknown token.</p>
           <div class="result"><span>Partial transcript</span><p id="partial" aria-live="polite">—</p></div>
           <div class="result"><span>Final transcript</span><p id="final" aria-live="polite">—</p></div>
           <div class="verdict" id="verdict" role="status">Awaiting test</div>
+          <div class="question" id="lookup-result" hidden><img id="lookup-flag" alt=""><div><span id="lookup-label"></span><strong id="lookup-answer"></strong><span id="lookup-detail"></span></div></div>
           <p id="elapsed" class="muted"></p>
           <hr>
           <h3>Test an existing audio file</h3><p class="muted">Use a short WAV file for repeatable tests. Audio stays in memory.</p>
@@ -39,7 +55,7 @@
           <button id="run-file" disabled>Recognize file</button>
         </section>
       </div>
-      <section class="panel history"><div class="table-heading"><h2>Test history</h2><div class="row"><button id="export">Export CSV</button><button id="clear">Clear</button></div></div><p id="summary" class="muted">No tests yet.</p><div class="scroll"><table><thead><tr><th>Country</th><th>Expected</th><th>Recognized</th><th>Verdict</th><th>Source</th><th>Elapsed</th></tr></thead><tbody id="history"></tbody></table></div></section>
+      <section class="panel history"><div class="table-heading"><h2>Test history</h2><div class="row"><button id="export">Export CSV</button><button id="clear">Clear</button></div></div><p id="summary" class="muted">No tests yet.</p><div class="scroll"><table><thead><tr><th>Country</th><th>Answer</th><th>Recognized</th><th>Verdict</th><th>Source</th><th>Elapsed</th><th>Mode</th></tr></thead><tbody id="history"></tbody></table></div></section>
     </main>
     <footer>Local Vosk inference · No audio recording · Test history cleared when the page closes</footer>
     <script type="module" src="/src/main.js"></script>
