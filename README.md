@@ -57,6 +57,8 @@ Voice lookup requires no question selection. It displays the corresponding name 
 
 The prototype evaluates the transcript at the end of the listening window. It does not automatically resolve questions while the child speaks. It does not save microphone recordings or send audio anywhere. Do not include children's names or personal information in exported test data.
 
+The [offline Whisper comparison](docs/whisper-comparison.md) evaluates the same 195 capitals and Sri Lanka variants as the Vosk benchmark. The tested Whisper Small English model accepted 127 of 195 capitals, compared with 184 for Vosk dynamic graph.
+
 ## Implementation
 
 ```text

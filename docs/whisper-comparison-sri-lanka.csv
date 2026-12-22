@@ -1,0 +1,8 @@
+"spoken","should_accept","vosk_small_transcript","vosk_small_verdict","vosk_dynamic_transcript","vosk_dynamic_verdict","whisper_transcript","whisper_verdict"
+"Sri Jayawardenepura Kotte","True","[unk]","No recognized answer","st [unk] kotte","Correct","Sri Jayawardinapurakot","wrong"
+"Kotte","True","khartoum","Wrong","kotte","Correct","cot","wrong"
+"Sri Jayewardenepura Kotte","True","[unk]","No recognized answer","st georges port kotte","Wrong","Sri J. Wardeen Porakot Sri J. Wardeen Porakot","wrong"
+"Sri Jayawardhanapura Kotte","True","[unk]","No recognized answer","st [unk] kotte","Correct","Sree J. Awad Hanapurakot","wrong"
+"Sri Jayawardenapura Kotte","True","[unk]","No recognized answer","st [unk] kotte","Correct","Sree J. Awardinapurakot","wrong"
+"It is Kotte","True","it is khartoum","Wrong","it is kotte","Correct","It is caught.","wrong"
+"Colombo","False","[unk]","No recognized answer","[unk]","No recognized answer","Colombo Colombo","wrong"
