@@ -1,0 +1,8 @@
+"spoken","should_accept","baseline_transcript","baseline_verdict","adapted_transcript","adapted_verdict"
+"Sri Jayawardenepura Kotte","True","st [unk] kotte","Correct","sri jayawardena pura kotte","Correct"
+"Kotte","True","kotte","Correct","kotte","Correct"
+"Sri Jayewardenepura Kotte","True","st georges port kotte","Wrong","sri jayawardena pura kotte","Correct"
+"Sri Jayawardhanapura Kotte","True","st [unk] kotte","Correct","sri jayawardena pura kotte","Correct"
+"Sri Jayawardenapura Kotte","True","st [unk] kotte","Correct","sri jayawardena pura kotte","Correct"
+"It is Kotte","True","it is kotte","Correct","it is kotte","Correct"
+"Colombo","False","[unk]","No recognized answer","[unk]","No recognized answer"

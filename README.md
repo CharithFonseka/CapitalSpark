@@ -59,7 +59,7 @@ The prototype evaluates the transcript at the end of the listening window. It do
 
 The [offline Whisper comparison](docs/whisper-comparison.md) evaluates the same 195 capitals and Sri Lanka variants as the Vosk benchmark. The tested Whisper Small English model accepted 127 of 195 capitals, compared with 184 for Vosk dynamic graph.
 
-The [pronunciation adaptation](docs/pronunciation-adaptation.md) uses verified speech-only pronunciation sequences for difficult capital names. The matched native benchmark improved from 184/195 to 194/195, with six of six valid Sri Lanka variants accepted.
+The [pronunciation adaptation](docs/pronunciation-adaptation.md) uses verified speech-only pronunciation sequences for difficult capital names. Both native and browser benchmarks improved from 184/195 to 194/195 (99.49%), with six of six valid Sri Lanka variants accepted.
 
 ## Implementation
 
